@@ -33,6 +33,6 @@ jobs:
         run: |
           git config --local user.name "github-actions[bot]"
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/*.csv
+          git add Data/*.csv
           git diff --staged --quiet || git commit -m "chore: refresh last 3 days Bengaluru IT jobs"
           git push
