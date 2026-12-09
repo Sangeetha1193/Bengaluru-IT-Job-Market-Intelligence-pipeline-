@@ -1,0 +1,35 @@
+skill_id,skill_name
+1,Python
+2,SQL
+3,Java
+4,JavaScript
+5,TypeScript
+6,React
+7,Node.js
+8,AWS
+9,Azure
+10,GCP
+11,Docker
+12,Kubernetes
+13,Terraform
+14,CI/CD
+15,Spark
+16,Kafka
+17,Airflow
+18,Snowflake
+19,Databricks
+20,"Power BI"
+21,Tableau
+22,"Machine Learning"
+23,"Deep Learning"
+24,NLP/LLM
+25,Pandas
+26,Scikit-learn
+27,Git
+28,Linux
+29,Selenium
+30,Playwright
+31,"REST API"
+32,Microservices
+33,Agile/Scrum
+34,Cybersecurity
