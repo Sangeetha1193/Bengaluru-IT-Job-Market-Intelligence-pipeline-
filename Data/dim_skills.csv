@@ -18,10 +18,10 @@ skill_id,skill_name
 17,Airflow
 18,Snowflake
 19,Databricks
-20,"Power BI"
+20,Power BI
 21,Tableau
-22,"Machine Learning"
-23,"Deep Learning"
+22,Machine Learning
+23,Deep Learning
 24,NLP/LLM
 25,Pandas
 26,Scikit-learn
@@ -29,7 +29,7 @@ skill_id,skill_name
 28,Linux
 29,Selenium
 30,Playwright
-31,"REST API"
+31,REST API
 32,Microservices
 33,Agile/Scrum
 34,Cybersecurity
