@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+python-jobspy
+pandas
+numpy
+scikit-learn
+torch
+sentence-transformers
+sqlalchemy
+pymysql
+python-dotenv
