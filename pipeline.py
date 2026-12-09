@@ -57,37 +57,37 @@ SKILL_PATTERNS = {
     "Python": r"\bpython\b",
     "SQL": r"\bsql\b",
     "Java": r"\bjava\b(?!script)",
-    "JavaScript": r"\b(javascript|js)\b",
+    "JavaScript": r"\b(?:javascript|js)\b",
     "TypeScript": r"\btypescript\b",
-    "React": r"\breact(\.js)?\b",
-    "Node.js": r"\bnode(\.js)?\b",
-    "AWS": r"\b(aws|amazon web services)\b",
+    "React": r"\breact(?:\.js)?\b",
+    "Node.js": r"\bnode(?:\.js)?\b",
+    "AWS": r"\b(?:aws|amazon web services)\b",
     "Azure": r"\bazure\b",
-    "GCP": r"\b(gcp|google cloud)\b",
+    "GCP": r"\b(?:gcp|google cloud)\b",
     "Docker": r"\bdocker\b",
-    "Kubernetes": r"\b(kubernetes|k8s)\b",
+    "Kubernetes": r"\b(?:kubernetes|k8s)\b",
     "Terraform": r"\bterraform\b",
-    "CI/CD": r"\b(ci/cd|jenkins|github actions|gitlab ci)\b",
-    "Spark": r"\b(spark|pyspark)\b",
+    "CI/CD": r"\b(?:ci/cd|jenkins|github actions|gitlab ci)\b",
+    "Spark": r"\b(?:spark|pyspark)\b",
     "Kafka": r"\bkafka\b",
     "Airflow": r"\bairflow\b",
     "Snowflake": r"\bsnowflake\b",
     "Databricks": r"\bdatabricks\b",
     "Power BI": r"\bpower\s?bi\b",
     "Tableau": r"\btableau\b",
-    "Machine Learning": r"\b(machine learning|ml)\b",
-    "Deep Learning": r"\b(deep learning|pytorch|tensorflow)\b",
-    "NLP/LLM": r"\b(nlp|llm|generative ai|genai|langchain)\b",
+    "Machine Learning": r"\b(?:machine learning|ml)\b",
+    "Deep Learning": r"\b(?:deep learning|pytorch|tensorflow)\b",
+    "NLP/LLM": r"\b(?:nlp|llm|generative ai|genai|langchain)\b",
     "Pandas": r"\bpandas\b",
-    "Scikit-learn": r"\b(scikit-learn|sklearn)\b",
+    "Scikit-learn": r"\b(?:scikit-learn|sklearn)\b",
     "Git": r"\bgit\b",
     "Linux": r"\blinux\b",
     "Selenium": r"\bselenium\b",
     "Playwright": r"\bplaywright\b",
-    "REST API": r"\b(rest|restful|api)\b",
+    "REST API": r"\b(?:rest|restful|api)\b",
     "Microservices": r"\bmicroservices\b",
-    "Agile/Scrum": r"\b(agile|scrum|jira)\b",
-    "Cybersecurity": r"\b(siem|soc|owasp|penetration testing|cybersecurity)\b",
+    "Agile/Scrum": r"\b(?:agile|scrum|jira)\b",
+    "Cybersecurity": r"\b(?:siem|soc|owasp|penetration testing|cybersecurity)\b",
 }
 
 
@@ -127,18 +127,24 @@ def extract_work_mode(text: str) -> str:
 
 
 def scrape_jobs_frame() -> pd.DataFrame:
+    # GitHub Actions IPs are often blocked by LinkedIn/Glassdoor (403/429).
+    if os.getenv("GITHUB_ACTIONS"):
+        sites = ["naukri", "indeed"]
+    else:
+        sites = ["naukri", "indeed", "linkedin", "glassdoor"]
+
     all_jobs = []
     for role in IT_ROLES:
         print(f"Scraping: {role} in Bengaluru...")
         try:
             jobs = scrape_jobs(
-                site_name=["naukri", "indeed", "linkedin", "glassdoor"],
+                site_name=sites,
                 search_term=role,
                 location="Bengaluru, Karnataka",
                 results_wanted=50,
                 hours_old=72,
                 country_indeed="India",
-                linkedin_fetch_description=True,
+                fetch_description=True,
             )
             jobs["search_query"] = role
             all_jobs.append(jobs)
@@ -338,6 +344,9 @@ def train_salary_models(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def build_career_pathways(df: pd.DataFrame) -> pd.DataFrame:
+    # Embeddings are positional (0..n-1); reset so label indexes match tensor rows.
+    df = df.reset_index(drop=True)
+
     device = "cuda" if torch.cuda.is_available() else "cpu"
     print(f"Running PyTorch on: {device}")
 
