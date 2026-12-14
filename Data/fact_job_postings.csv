@@ -1,337 +1,576 @@
 posting_id,company_id,site,search_query,title,seniority,work_mode,role_cluster,skill_count,actual_salary_lpa,predicted_salary_lpa,date_posted,job_url
-1,1,indeed,Software Engineer,Backend Developer,Mid-Level,On-site,5,10,4.0,7.78,2026-12-13,https://in.indeed.com/viewjob?jk=b6183c09f1f6d96f
-2,2,indeed,Software Engineer,Sr. Software Developer,Senior,On-site,5,0,,9.01,2026-12-13,https://in.indeed.com/viewjob?jk=21234f471809122a
-3,3,indeed,Software Engineer,Android Developer,Mid-Level,On-site,5,3,12.0,10.46,2026-12-13,https://in.indeed.com/viewjob?jk=fac60580c1fc3602
-4,4,indeed,Software Engineer,Software Engineer,Mid-Level,On-site,5,1,,6.43,2026-12-13,https://in.indeed.com/viewjob?jk=48dd8f1ab65fa137
-5,5,indeed,Software Engineer,Software Engineer,Mid-Level,On-site,5,8,,9.78,2026-12-12,https://in.indeed.com/viewjob?jk=048b937450d7ba38
-6,6,indeed,Software Engineer,Software Application Developer,Mid-Level,On-site,5,5,8.0,8.73,2026-12-12,https://in.indeed.com/viewjob?jk=cc37b826df07b41b
-7,7,indeed,Software Engineer,Software Engineer,Mid-Level,On-site,5,13,,10.95,2026-12-12,https://in.indeed.com/viewjob?jk=26ba70c89d32de47
-8,8,indeed,Software Engineer,Java Backend Engineer,Mid-Level,On-site,5,5,14.0,9.53,2026-12-12,https://in.indeed.com/viewjob?jk=df1b72c13231419b
-9,9,indeed,Software Engineer,Full Stack AI Engineer,Mid-Level,On-site,5,6,,9.93,2026-12-12,https://in.indeed.com/viewjob?jk=58b25a6fd2419d64
-10,10,indeed,Software Engineer,Software Engineer,Mid-Level,On-site,4,7,,9.8,2026-12-12,https://in.indeed.com/viewjob?jk=7304256e4d946632
-11,11,indeed,Software Engineer,Web Developer (WordPress / E-commerce / App Development),Mid-Level,On-site,5,2,3.6,4.63,2026-12-12,https://in.indeed.com/viewjob?jk=ba82969ed7fc3ab9
-12,5,indeed,Software Engineer,Mobile Software Engineer,Mid-Level,On-site,5,6,,7.16,2026-12-12,https://in.indeed.com/viewjob?jk=d053f8f09e1d6b7e
-13,12,indeed,Software Engineer,Django Developer,Mid-Level,On-site,5,7,5.1,7.42,2026-12-11,https://in.indeed.com/viewjob?jk=eeb1b959178d3ad7
-14,13,indeed,Software Engineer,"Website Developer required in jakkur, Banglore",Mid-Level,On-site,5,2,4.2,4.63,2026-12-11,https://in.indeed.com/viewjob?jk=672fc81ff1531010
-15,14,indeed,Software Engineer,"Full-Stack Developer, Product Engineering",Mid-Level,On-site,5,8,12.0,10.73,2026-12-11,https://in.indeed.com/viewjob?jk=a58b34edb463be35
-16,15,indeed,Software Engineer,CAM Programmer,Mid-Level,On-site,5,0,,6.36,2026-12-11,https://in.indeed.com/viewjob?jk=9a52ff8391561391
-17,16,indeed,Software Engineer,Software Engineer I,Mid-Level,On-site,5,1,,6.43,2026-12-11,https://in.indeed.com/viewjob?jk=3900e1fdfa4868cd
-18,17,indeed,Software Engineer,Backend Developer,Mid-Level,On-site,5,15,12.38,11.16,2026-12-11,https://in.indeed.com/viewjob?jk=843fe7010cf4bb4b
-19,18,indeed,Software Engineer,Staff IT Software Engineer,Staff/Architect,On-site,5,10,,10.8,2026-12-11,https://in.indeed.com/viewjob?jk=d2e5e504f797f751
-20,19,indeed,Software Engineer,Junior Power Platform Developer,Junior,On-site,3,2,,12.18,2026-12-11,https://in.indeed.com/viewjob?jk=4f6ebe3d0fde8005
-21,20,indeed,Software Engineer,Application Developer-Azure Cloud FullStack,Mid-Level,On-site,5,9,16.37,13.66,2026-12-11,https://in.indeed.com/viewjob?jk=548e34938f9182fd
-22,21,indeed,Software Engineer,Specialist Software Engineer - Bigdata,Mid-Level,On-site,4,3,,8.52,2026-12-11,https://in.indeed.com/viewjob?jk=ba47ab10c122b2ac
-23,22,indeed,Software Engineer,Software Engineer (.Net Developer),Mid-Level,On-site,5,5,,7.6,2026-12-11,https://in.indeed.com/viewjob?jk=3eaf99fec489f7c5
-24,23,indeed,Software Engineer,"Staff Software Engineer, Google Global Infrastructure",Staff/Architect,On-site,5,1,,7.81,2026-12-11,https://in.indeed.com/viewjob?jk=d28af0c8cc66b283
-25,7,indeed,Software Engineer,Cloud Engineer,Mid-Level,Hybrid,5,7,,14.21,2026-12-11,https://in.indeed.com/viewjob?jk=f865b281f335dbea
-26,24,indeed,Software Engineer,Software Engineer II - Java/DevOps,Mid-Level,On-site,5,7,,9.37,2026-12-11,https://in.indeed.com/viewjob?jk=255479ba5bfead20
-27,25,indeed,Software Engineer,Front End Angular Developer,Mid-Level,On-site,5,4,3.5,5.55,2026-12-11,https://in.indeed.com/viewjob?jk=4b434112253d022a
-28,26,indeed,Software Engineer,CMS Developer,Mid-Level,On-site,5,8,,7.93,2026-12-11,https://in.indeed.com/viewjob?jk=49e223982b6af802
-29,19,indeed,Software Engineer,Specialist Functional Software Developer,Mid-Level,On-site,5,0,,6.36,2026-12-11,https://in.indeed.com/viewjob?jk=b58f1c4e2790de7b
-30,27,indeed,Software Engineer,SOFTWARE ENGINEER II,Mid-Level,Hybrid,0,1,,13.76,2026-12-11,https://in.indeed.com/viewjob?jk=4f40ad057228104f
-31,28,indeed,Software Engineer,Software Engineer WPF & C#,Mid-Level,On-site,3,3,,13.08,2026-12-11,https://in.indeed.com/viewjob?jk=3d834b3f3ea5034f
-32,7,indeed,Software Engineer,Software Engineer - C/C++,Mid-Level,On-site,5,3,,9.63,2026-12-11,https://in.indeed.com/viewjob?jk=c5da4d87bf13c300
-33,29,indeed,Software Engineer,Python/Django Developer,Mid-Level,On-site,5,12,5.5,7.34,2026-12-11,https://in.indeed.com/viewjob?jk=b71bab4aa03bdbf0
-34,30,indeed,Software Engineer,FullStack Developer (Java and Angular),Mid-Level,On-site,5,3,,9.27,2026-12-11,https://in.indeed.com/viewjob?jk=90f5925d8f3a6747
-35,31,indeed,Software Engineer,"Lead Software Engineer - Platform Engineering, ITC",Lead/Manager,On-site,5,1,,8.79,2026-12-11,https://in.indeed.com/viewjob?jk=a6cf828a65006e8c
-36,32,indeed,Software Engineer,Senior Software Engineer I,Senior,On-site,5,7,,10.14,2026-12-11,https://in.indeed.com/viewjob?jk=bb2b485408964b7e
-37,33,indeed,Software Engineer,Senior Full Stack Developer,Senior,Hybrid,5,4,,15.29,2026-12-11,https://in.indeed.com/viewjob?jk=d3419ecb9c953898
-38,34,indeed,Software Engineer,Software Engineer – ES Tools,Mid-Level,On-site,5,11,,8.8,2026-12-11,https://in.indeed.com/viewjob?jk=ac213dde3893046d
-39,28,indeed,Software Engineer,"Senior Software Engineer - Core Java , Linux",Senior,On-site,5,7,,13.48,2026-12-10,https://in.indeed.com/viewjob?jk=0120ff9f7adb9cfa
-40,35,indeed,Software Engineer,JR-235714 React Developer Middle,Junior,On-site,5,6,,7.23,2026-12-10,https://in.indeed.com/viewjob?jk=dc71d221e05ef71c
-41,31,indeed,Software Engineer,"Software Engineer II, ITC",Mid-Level,On-site,5,8,,8.6,2026-12-10,https://in.indeed.com/viewjob?jk=464abbbe8a9b43b1
-42,36,indeed,Software Engineer,Golang and Microservices Programmer,Mid-Level,Remote,5,9,13.0,16.22,2026-12-10,https://in.indeed.com/viewjob?jk=70ce4904242451cd
-43,37,indeed,Software Engineer,Mobile App Developers - Android Developer,Mid-Level,On-site,5,4,,9.5,2026-12-10,https://in.indeed.com/viewjob?jk=e23c4a27ed1e2594
-44,38,indeed,Software Engineer,Full Stack Developer ( Node Js & React Js ),Mid-Level,Remote,5,4,,16.93,2026-12-10,https://in.indeed.com/viewjob?jk=010c67a7761131f5
-45,37,indeed,Software Engineer,Mobile App Developer - IOS Developer,Mid-Level,On-site,5,4,,9.5,2026-12-10,https://in.indeed.com/viewjob?jk=af67d7c9491d1683
-46,39,indeed,Software Engineer,iOS Software Engineer,Mid-Level,Hybrid,5,3,,13.44,2026-12-10,https://in.indeed.com/viewjob?jk=5fc15458985a2b4c
-47,40,indeed,Software Engineer,Web Developer,Mid-Level,Hybrid,5,4,4.32,13.59,2026-12-10,https://in.indeed.com/viewjob?jk=fe69d8ac5e1470d1
-48,41,indeed,Software Engineer,Senior Software Developer (Java),Senior,Remote,5,11,18.5,16.62,2026-12-10,https://in.indeed.com/viewjob?jk=84e23af813f6acb8
-49,42,indeed,Software Engineer,.Net FullStack Developers,Mid-Level,On-site,5,7,,7.64,2026-12-10,https://in.indeed.com/viewjob?jk=ee0c9fc50b1b7018
-50,42,indeed,Software Engineer,Senior Specialist - Software Engineering,Senior,On-site,5,7,,9.67,2026-12-10,https://in.indeed.com/viewjob?jk=17fa73cf8dd85cbb
-51,43,indeed,Full Stack Developer,Lead Member of Technical Staff- Full Stack,Staff/Architect,Remote,5,7,,17.03,2026-12-11,https://in.indeed.com/viewjob?jk=a431c6944124649b
-52,44,indeed,Full Stack Developer,Senior Java Full Stack Developer,Senior,Hybrid,5,10,,14.06,2026-12-11,https://in.indeed.com/viewjob?jk=c2a53a293686a25b
-53,45,indeed,Full Stack Developer,Senior Software Engineer - Web Full Stack,Senior,Hybrid,5,8,,16.06,2026-12-11,https://in.indeed.com/viewjob?jk=d19f850bb961aa6c
-54,37,indeed,Full Stack Developer,.Net Fullstack with Azure OpenAI,Mid-Level,On-site,5,6,,7.6,2026-12-11,https://in.indeed.com/viewjob?jk=f6e45647b19d2ab1
-55,46,indeed,Full Stack Developer,Technical Lead,Lead/Manager,On-site,5,6,3.6,7.15,2026-12-11,https://in.indeed.com/viewjob?jk=c7ef153609fa6570
-56,47,indeed,Full Stack Developer,"AVP, Java Development",Mid-Level,On-site,5,13,,10.02,2026-12-11,https://in.indeed.com/viewjob?jk=4cc91945b1d51e01
-57,33,indeed,Full Stack Developer,Senior Technical Lead,Lead/Manager,On-site,5,3,,8.81,2026-12-11,https://in.indeed.com/viewjob?jk=b8143e231c57f3b1
-58,43,indeed,Full Stack Developer,Senior Member of Technical Staff- Back End,Staff/Architect,Hybrid,5,5,,15.17,2026-12-11,https://in.indeed.com/viewjob?jk=a8e999ce2e86b3bf
-59,43,indeed,Full Stack Developer,Senior Member of Technical Staff- Front End,Staff/Architect,Hybrid,5,5,,15.17,2026-12-11,https://in.indeed.com/viewjob?jk=ab21fc5fe705a8db
-60,48,indeed,Full Stack Developer,"Developer, Backend CPQ NM",Mid-Level,On-site,5,5,,9.86,2026-12-11,https://in.indeed.com/viewjob?jk=2a5655fc49119332
-61,49,indeed,Full Stack Developer,Senior Software Engineer,Senior,On-site,0,11,,11.36,2026-12-11,https://in.indeed.com/viewjob?jk=b443ec4380df6234
-62,49,indeed,Full Stack Developer,Senior Software Engineer,Senior,On-site,0,16,,14.67,2026-12-11,https://in.indeed.com/viewjob?jk=4f9f821a549f7c3b
-63,19,indeed,Full Stack Developer,Software Architect – Powertrain Systems,Staff/Architect,Hybrid,5,3,,14.75,2026-12-11,https://in.indeed.com/viewjob?jk=97318e8d257cdd50
-64,44,indeed,Full Stack Developer,Android Framework Developer,Mid-Level,Hybrid,5,2,,14.71,2026-12-11,https://in.indeed.com/viewjob?jk=9f9f2d03684051cf
-65,50,indeed,Full Stack Developer,Lead Software Engineer,Lead/Manager,On-site,0,12,,11.0,2026-12-11,https://in.indeed.com/viewjob?jk=e4edee24d066b7da
-66,51,indeed,Full Stack Developer,Software Engineer - Reltio Customer Master,Mid-Level,On-site,4,11,,9.17,2026-12-11,https://in.indeed.com/viewjob?jk=255011a27d40d9c3
-67,52,indeed,Full Stack Developer,Senior AI Engineer,Senior,Hybrid,5,10,,15.61,2026-12-11,https://in.indeed.com/viewjob?jk=1cdea3636cd8f213
-68,5,indeed,Full Stack Developer,Data Architect,Staff/Architect,Hybrid,4,8,,14.63,2026-12-11,https://in.indeed.com/viewjob?jk=1b4b088ed4ab83eb
-69,53,indeed,Full Stack Developer,Manager,Lead/Manager,Hybrid,5,17,,12.05,2026-12-11,https://in.indeed.com/viewjob?jk=8b21243676640b65
-70,41,indeed,Full Stack Developer,"Senior UX Designer – Full-Stack (UI, UX & Research)",Senior,On-site,5,0,,9.01,2026-12-10,https://in.indeed.com/viewjob?jk=f4b33e3bf924318c
-71,47,indeed,Full Stack Developer,TCOE Squad Member - Full Stack QE & FDE,Mid-Level,On-site,5,15,,10.74,2026-12-10,https://in.indeed.com/viewjob?jk=d8087e4841227277
-72,54,indeed,Full Stack Developer,Senior Software Developer (Java) -Job #TX7552_6-10 Yrs_ Hybrid~ Bengaluru,Senior,Remote,5,6,,17.22,2026-12-10,https://in.indeed.com/viewjob?jk=ce51a3f658d7143e
-73,33,indeed,Full Stack Developer,Technical Specialist,Mid-Level,On-site,5,8,,9.32,2026-12-10,https://in.indeed.com/viewjob?jk=91b7cfeb98de63f7
-74,55,indeed,Full Stack Developer,"Senior Frontend Engineer (React.js, Hybrid Mobile)",Senior,Hybrid,5,12,,13.96,2026-12-10,https://in.indeed.com/viewjob?jk=51ead97b06438b04
-75,42,indeed,Full Stack Developer,Senior Specialist - Software Engineering,Senior,On-site,5,10,,12.76,2026-12-10,https://in.indeed.com/viewjob?jk=5f24aa62b4b8c186
-76,33,indeed,Full Stack Developer,Sr Subject Matter Expert (DFS),Senior,On-site,5,12,,11.14,2026-12-10,https://in.indeed.com/viewjob?jk=2cea2005996b670f
-77,56,indeed,Full Stack Developer,Consultant- Business Systems,Mid-Level,Hybrid,3,4,,15.64,2026-12-10,https://in.indeed.com/viewjob?jk=b8b36229e91ed043
-78,47,indeed,Full Stack Developer,"Sr. Manager, C++ Development",Lead/Manager,On-site,5,10,,8.62,2026-12-10,https://in.indeed.com/viewjob?jk=25f594aeee92a159
-79,57,indeed,Data Engineer,Data Scientist,Mid-Level,Remote,0,8,16.0,15.72,2026-12-13,https://in.indeed.com/viewjob?jk=f18a2980fecaffb9
-80,7,indeed,Data Engineer,Cloud Engineer,Mid-Level,Hybrid,5,13,,13.09,2026-12-13,https://in.indeed.com/viewjob?jk=880305cd44a3da9a
-81,7,indeed,Data Engineer,Data Engineer,Mid-Level,Hybrid,4,1,,13.85,2026-12-12,https://in.indeed.com/viewjob?jk=81cb6956fc9786ac
-82,58,indeed,Data Engineer,Senior Delivery AI Data Engineer,Senior,Hybrid,4,16,,13.45,2026-12-12,https://in.indeed.com/viewjob?jk=024f8d689321555f
-83,59,indeed,Data Engineer,Senior Ab Initio / Snowflake Engineer,Senior,On-site,4,6,23.5,11.84,2026-12-12,https://in.indeed.com/viewjob?jk=7cb7e20672473db3
-84,60,indeed,Data Engineer,Senior Data Engineer- AWS,Senior,Remote,4,1,,17.68,2026-12-11,https://in.indeed.com/viewjob?jk=fb6acc7b9af8e139
-85,7,indeed,Data Engineer,Data Analyst,Mid-Level,On-site,4,13,,9.16,2026-12-11,https://in.indeed.com/viewjob?jk=ee860a031d2f08b5
-86,61,indeed,Data Engineer,Staff Data Platform Engineer,Staff/Architect,On-site,0,10,,12.18,2026-12-11,https://in.indeed.com/viewjob?jk=36020f7ac755afef
-87,62,indeed,Data Engineer,Data Engineer - Databricks and Microsoft Fabric,Mid-Level,On-site,4,8,,10.55,2026-12-11,https://in.indeed.com/viewjob?jk=5d0afbbe836fd790
-88,63,indeed,Data Engineer,ETL with OAS Developer/Engineer,Mid-Level,On-site,5,2,9.9,8.43,2026-12-11,https://in.indeed.com/viewjob?jk=337695589255e936
-89,64,indeed,Data Engineer,Senior AI Data Engineer,Senior,On-site,4,9,,13.33,2026-12-11,https://in.indeed.com/viewjob?jk=a66de5468d8a82b8
-90,65,indeed,Data Engineer,Data Engineer,Mid-Level,On-site,4,8,,9.03,2026-12-11,https://in.indeed.com/viewjob?jk=e7a3349e5b9dbb75
-91,20,indeed,Data Engineer,Azure Data Engineer,Mid-Level,On-site,4,11,17.5,11.3,2026-12-11,https://in.indeed.com/viewjob?jk=9403ea3319e167f4
-92,66,indeed,Data Engineer,Data Engineer (Charter-Cartesian),Mid-Level,On-site,4,9,,9.0,2026-12-11,https://in.indeed.com/viewjob?jk=ac362133d2a17fac
-93,67,indeed,Data Engineer,Senior Site Reliability Engineer – Backup and Data Protection,Senior,Hybrid,5,2,,15.23,2026-12-11,https://in.indeed.com/viewjob?jk=6d2ada0279da2838
-94,68,indeed,Data Engineer,Student Internship,Mid-Level,On-site,0,3,,10.41,2026-12-11,https://in.indeed.com/viewjob?jk=dce3b6854d4c47cc
-95,49,indeed,Data Engineer,Staff Data Engineer,Staff/Architect,On-site,0,2,,8.41,2026-12-11,https://in.indeed.com/viewjob?jk=f0021669ce3207d4
-96,69,indeed,Data Engineer,"Consultant, Data Science",Mid-Level,On-site,0,4,,10.48,2026-12-11,https://in.indeed.com/viewjob?jk=9fcc4cd082290788
-97,70,indeed,Data Engineer,IN_Senior Associate_Databricks Data Engineer_GCC_Advisory_Bangalore,Mid-Level,On-site,4,11,,10.65,2026-12-11,https://in.indeed.com/viewjob?jk=c99ee1950f64cebd
-98,49,indeed,Data Engineer,Senior Data Engineer,Senior,On-site,0,7,,12.74,2026-12-11,https://in.indeed.com/viewjob?jk=cf3805eedca29376
-99,21,indeed,Data Engineer,"Specialist Software Engineer - DATA, SSAS & Power BI",Mid-Level,On-site,3,5,,13.83,2026-12-11,https://in.indeed.com/viewjob?jk=cb68e0c5613ecaf1
-100,71,indeed,Data Engineer,Information Systems Engineer 3,Senior,On-site,3,0,,13.37,2026-12-11,https://in.indeed.com/viewjob?jk=1ddec7f4fc3d0c4d
-101,72,indeed,Data Engineer,Lead-Data Engineer,Lead/Manager,On-site,4,6,,9.68,2026-12-11,https://in.indeed.com/viewjob?jk=980864111e8a889f
-102,69,indeed,Data Engineer,"Advisor, Machine Learning Engineer",Mid-Level,On-site,0,15,,10.76,2026-12-11,https://in.indeed.com/viewjob?jk=f038d16eae8125b9
-103,73,indeed,Data Engineer,Python/Django Developer,Mid-Level,On-site,5,6,8.97,8.64,2026-12-11,https://in.indeed.com/viewjob?jk=861213d6eb608374
-104,74,indeed,Data Engineer,Product Manager,Lead/Manager,On-site,0,3,,10.24,2026-12-11,https://in.indeed.com/viewjob?jk=babb5c89644cdabd
-105,75,indeed,Data Engineer,Data Platform Engineer (6-9yrs)-BLR,Mid-Level,On-site,4,12,,10.05,2026-12-11,https://in.indeed.com/viewjob?jk=a8b01afb95876ca7
-106,76,indeed,Data Engineer,Data Engineer,Mid-Level,Hybrid,4,8,,14.77,2026-12-10,https://in.indeed.com/viewjob?jk=d575f5171ee80b25
-107,77,indeed,Data Engineer,Data Engineer,Mid-Level,Remote,4,4,17.5,17.52,2026-12-10,https://in.indeed.com/viewjob?jk=c53f86840fb4e142
-108,78,indeed,Data Engineer,Azure Databricks Data Engineer (4–8 Years),Senior,On-site,4,8,,12.4,2026-12-10,https://in.indeed.com/viewjob?jk=8df61d24afcf8376
-109,79,indeed,Data Engineer,Senior Associate Data Engineer,Senior,Remote,4,3,,17.34,2026-12-10,https://in.indeed.com/viewjob?jk=748358a0d16ff3c0
-110,80,indeed,Data Engineer,FSRC-RCT-DATA ENGINEER-MANAGER,Lead/Manager,On-site,4,10,,11.86,2026-12-10,https://in.indeed.com/viewjob?jk=c6f41c303241f6dc
-111,80,indeed,Data Engineer,FSRC-RCT-DATA ENGINEER-SENIOR,Senior,On-site,4,10,,13.5,2026-12-10,https://in.indeed.com/viewjob?jk=62d64f8968f59d68
-112,81,indeed,Data Engineer,"Data Engineer, Amazon Ads Sales Analytics (DIGI)",Mid-Level,On-site,4,3,,9.72,2026-12-10,https://in.indeed.com/viewjob?jk=ddb5bfe58bd246b3
-113,82,indeed,Data Engineer,"Sr. Specialist, Data & AI Forward Deployed Engineer",Senior,On-site,4,9,,13.59,2026-12-10,https://in.indeed.com/viewjob?jk=ed781fdf435a6b3d
-114,42,indeed,Data Engineer,Senior Specialist - Data Engineering,Senior,On-site,4,8,,12.68,2026-12-10,https://in.indeed.com/viewjob?jk=22ffa4aec5932bc7
-115,83,indeed,Data Engineer,AI Engineer II,Mid-Level,Hybrid,3,1,,16.36,2026-12-10,https://in.indeed.com/viewjob?jk=83c109e0a544a9f7
-116,84,indeed,Data Engineer,Azure Platform Engineer,Mid-Level,On-site,5,6,,10.08,2026-12-10,https://in.indeed.com/viewjob?jk=0ffdc1f18f3e33d0
-117,85,indeed,Data Engineer,Senior QA Engineer - Data (Databricks),Senior,On-site,4,8,,12.31,2026-12-10,https://in.indeed.com/viewjob?jk=f9e7d63281b5b6ba
-118,84,indeed,Data Engineer,Azure DevOps Engineer,Mid-Level,On-site,5,6,,10.08,2026-12-10,https://in.indeed.com/viewjob?jk=931df1a6990d5e33
-119,84,indeed,Data Engineer,AWS System Administration - CI/CD; Deployment Automation,Mid-Level,On-site,5,6,,9.07,2026-12-10,https://in.indeed.com/viewjob?jk=57d0d29ec9678c7a
-120,84,indeed,Data Engineer,Forward Deployed Engineer,Mid-Level,On-site,0,11,,9.82,2026-12-10,https://in.indeed.com/viewjob?jk=65bc51ebc98071de
-121,86,indeed,Data Engineer,Machine Learning Engineer,Mid-Level,On-site,0,9,,9.91,2026-12-10,https://in.indeed.com/viewjob?jk=0d92e01668861e6b
-122,87,indeed,Data Scientist,AI Engineer,Mid-Level,On-site,0,15,,11.39,2026-12-12,https://in.indeed.com/viewjob?jk=348f1cb7b93e431d
-123,87,indeed,Data Scientist,Staff AI Engineer,Staff/Architect,On-site,0,13,,11.92,2026-12-12,https://in.indeed.com/viewjob?jk=f8fc64d8879a2b20
-124,88,indeed,Data Scientist,Principal AI Architect,Staff/Architect,On-site,0,9,,11.45,2026-12-12,https://in.indeed.com/viewjob?jk=48c4a25f83ced7a5
-125,89,indeed,Data Scientist,AI/ML Engineer (5+years),Mid-Level,On-site,5,15,9.06,10.4,2026-12-12,https://in.indeed.com/viewjob?jk=8c6bf722f9f04353
-126,89,indeed,Data Scientist,AI/ML Engineer Lead (8 + years),Lead/Manager,Hybrid,5,11,13.36,13.63,2026-12-12,https://in.indeed.com/viewjob?jk=2b47afd176d14f77
-127,69,indeed,Data Scientist,"Consultant, Data Science",Mid-Level,On-site,0,4,,10.48,2026-12-11,https://in.indeed.com/viewjob?jk=edd655caba537ede
-128,69,indeed,Data Scientist,"Advisor, Machine Learning Engineer",Mid-Level,On-site,0,15,,10.76,2026-12-11,https://in.indeed.com/viewjob?jk=02cb17c391582dfb
-129,69,indeed,Data Scientist,"Senior Advisor, Machine Learning Engineer",Senior,On-site,0,7,,11.7,2026-12-11,https://in.indeed.com/viewjob?jk=febd5ce1d3d94cab
-130,80,indeed,Data Scientist,TTT-Data Scientist-Tax Senior,Senior,On-site,0,6,,12.94,2026-12-11,https://in.indeed.com/viewjob?jk=f5c0b19c5b35bfa9
-131,90,indeed,Data Scientist,"Evergreen - AI Engineer, AI FDE",Mid-Level,Remote,0,10,,15.65,2026-12-11,https://in.indeed.com/viewjob?jk=acf170bd891a741b
-132,49,indeed,Data Scientist,"IFM , Tech AI Manager",Lead/Manager,On-site,0,2,,10.17,2026-12-11,https://in.indeed.com/viewjob?jk=77ea3c44f61e6f8e
-133,81,indeed,Data Scientist,"Sr PMT - AI Tools, International Seller Services",Senior,On-site,0,2,,9.98,2026-12-11,https://in.indeed.com/viewjob?jk=e267e3f9ab1c8387
-134,91,indeed,Data Scientist,Data Scientist - GenAI Developer,Mid-Level,On-site,0,15,,10.27,2026-12-10,https://in.indeed.com/viewjob?jk=31b11c1a5122509c
-135,92,indeed,Data Scientist,Sr. Data Scientist (India),Senior,Remote,0,5,,17.03,2026-12-10,https://in.indeed.com/viewjob?jk=80ab882540089c13
-136,86,indeed,Data Scientist,AI & Ml Engineer,Mid-Level,On-site,0,9,,9.91,2026-12-10,https://in.indeed.com/viewjob?jk=f734df37f0ea6ba6
-137,93,indeed,Data Scientist,"Manager, Clinical Data Science",Lead/Manager,On-site,4,3,,9.73,2026-12-10,https://in.indeed.com/viewjob?jk=751bc983ae75bed4
-138,94,indeed,Data Scientist,AI and Machine Learning Engineering,Mid-Level,Hybrid,2,5,,14.87,2026-12-10,https://in.indeed.com/viewjob?jk=2630e2b01772989a
-139,26,indeed,Data Scientist,"Sr. Analyst, Domain Analytics, SCM 4B",Senior,Remote,2,0,,18.43,2026-12-10,https://in.indeed.com/viewjob?jk=97eac643c645fccf
-140,10,indeed,Data Analyst,BI Developer,Mid-Level,On-site,4,4,,8.78,2026-12-12,https://in.indeed.com/viewjob?jk=3545bcfb59c4531b
-141,81,indeed,Data Analyst,"Business Analyst Support, IES Titan",Mid-Level,On-site,3,1,,12.44,2026-12-12,https://in.indeed.com/viewjob?jk=ba3bc809c3440fb2
-142,95,indeed,Data Analyst,T&T | Cyber - DPT | Assistant Manager | Business Analyst | Bangalore,Lead/Manager,On-site,3,1,,13.56,2026-12-12,https://in.indeed.com/viewjob?jk=b61f1d856a626353
-143,87,indeed,Data Analyst,Marketing Analyst II,Mid-Level,On-site,4,5,,10.21,2026-12-12,https://in.indeed.com/viewjob?jk=2f2b2dd573f0a36f
-144,10,indeed,Data Analyst,Lead Business Intelligence Developer,Lead/Manager,On-site,4,7,,10.64,2026-12-12,https://in.indeed.com/viewjob?jk=09bbbeae994d269c
-145,5,indeed,Data Analyst,Senior Business Analyst,Senior,Hybrid,3,1,,16.64,2026-12-12,https://in.indeed.com/viewjob?jk=591229366fc5445a
-146,96,indeed,Data Analyst,Lead Valuation Control Analyst,Lead/Manager,On-site,3,0,,13.52,2026-12-12,https://in.indeed.com/viewjob?jk=d6ac39407b510568
-147,97,indeed,Data Analyst,Senior Analyst – RTR (Bank Reconciliation & Reporting – US)-1,Senior,On-site,3,1,,13.43,2026-12-12,https://in.indeed.com/viewjob?jk=4a249dfbf10c7f27
-148,98,indeed,Data Analyst,Product Analyst – MBR,Mid-Level,On-site,3,3,,12.83,2026-12-12,https://in.indeed.com/viewjob?jk=dd0473b1e255f737
-149,97,indeed,Data Analyst,Senior Analyst - Planning & Reporting,Senior,On-site,3,1,,13.44,2026-12-12,https://in.indeed.com/viewjob?jk=2d0c18ff70d5f396
-150,99,indeed,Data Analyst,Data Analyst,Mid-Level,On-site,3,7,,12.05,2026-12-11,https://in.indeed.com/viewjob?jk=37f00bd395258dcf
-151,100,indeed,Data Analyst,Senior Analyst - Digital Analytics,Senior,On-site,3,0,,13.37,2026-12-11,https://in.indeed.com/viewjob?jk=3c7d0fa8b6335eb5
-152,101,indeed,Data Analyst,Accounting and Reporting Analyst ( General Accounting),Mid-Level,Remote,3,0,,18.44,2026-12-11,https://in.indeed.com/viewjob?jk=511bc627fc5c0552
-153,62,indeed,Data Analyst,Inventory Analyst,Mid-Level,On-site,3,1,,12.23,2026-12-11,https://in.indeed.com/viewjob?jk=54d18fcba33986cb
-154,102,indeed,Data Analyst,Advanced Data Analyst- Configuration Management,Mid-Level,On-site,3,6,,13.31,2026-12-11,https://in.indeed.com/viewjob?jk=37666bd2636fbff1
-155,103,indeed,Data Analyst,Sr Analyst,Senior,Hybrid,3,0,,17.23,2026-12-11,https://in.indeed.com/viewjob?jk=e6b1ce429318d3b3
-156,104,indeed,Data Analyst,"Analyst II, Supply Chain",Mid-Level,On-site,3,3,,13.36,2026-12-11,https://in.indeed.com/viewjob?jk=2bed1cc01b2c8078
-157,105,indeed,Data Analyst,Service Operations Analyst,Mid-Level,Hybrid,3,0,,16.85,2026-12-11,https://in.indeed.com/viewjob?jk=a5f7ce43a941eeff
-158,106,indeed,Data Analyst,Risk & Controls Analyst,Mid-Level,On-site,3,0,,12.16,2026-12-11,https://in.indeed.com/viewjob?jk=6fedec7b231f11a1
-159,107,indeed,Data Analyst,"Product Support Analyst, Associate",Mid-Level,Remote,3,1,,17.41,2026-12-11,https://in.indeed.com/viewjob?jk=24ad46c7bd332079
-160,107,indeed,Data Analyst,"Product Support Analyst, Associate",Mid-Level,On-site,3,1,,12.41,2026-12-11,https://in.indeed.com/viewjob?jk=6ee79aeb26afd9cf
-161,80,indeed,Data Analyst,Analyst - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Bangalore,Mid-Level,On-site,3,3,,13.24,2026-12-11,https://in.indeed.com/viewjob?jk=3414ae03a69fa846
-162,108,indeed,Data Analyst,Market Analyst,Mid-Level,Remote,3,1,,17.57,2026-12-11,https://in.indeed.com/viewjob?jk=d8fa4ecfbc0742d6
-163,26,indeed,Data Analyst,Solution Analyst - Supply Chain - Procurement- 4B,Mid-Level,Remote,2,0,,18.09,2026-12-11,https://in.indeed.com/viewjob?jk=d1093f4d8c427b2c
-164,49,indeed,Data Analyst,Senior Business Intelligence & Analytics Specialist,Senior,Hybrid,0,7,,14.97,2026-12-11,https://in.indeed.com/viewjob?jk=f1ca14c245c083fc
-165,109,indeed,Data Analyst,Lead Finance Analyst,Lead/Manager,On-site,3,2,,13.56,2026-12-11,https://in.indeed.com/viewjob?jk=d28ad7f7e87188e1
-166,110,indeed,Data Analyst,Reporting Analyst – Talent Acquisition,Mid-Level,Remote,4,3,,17.36,2026-12-11,https://in.indeed.com/viewjob?jk=fbcc84bc770d94a3
-167,91,indeed,Data Analyst,Senior Analyst - Oracle Database,Senior,On-site,3,2,,13.51,2026-12-11,https://in.indeed.com/viewjob?jk=e9ed2299bd1f9835
-168,111,indeed,Data Analyst,Lead Business Analyst - Risk Management,Lead/Manager,On-site,3,4,,13.74,2026-12-11,https://in.indeed.com/viewjob?jk=535881e89ec0f46b
-169,111,indeed,Data Analyst,Lead / Senior Business Analyst - MDM & Life Science,Lead/Manager,On-site,3,1,,13.53,2026-12-11,https://in.indeed.com/viewjob?jk=35aa908cc6232c9f
-170,111,indeed,Data Analyst,Senior Business Analyst - Trading Platforms,Senior,On-site,3,1,,13.43,2026-12-11,https://in.indeed.com/viewjob?jk=47f92e38325c70b7
-171,111,indeed,Data Analyst,Lead / Senior Business Analyst - Energy Resources,Lead/Manager,On-site,3,2,,13.54,2026-12-11,https://in.indeed.com/viewjob?jk=74fd157776b95c21
-172,111,indeed,Data Analyst,Lead / Senior Business Analyst - EIS,Lead/Manager,On-site,3,1,,13.53,2026-12-11,https://in.indeed.com/viewjob?jk=ed8ec46ab79ebb99
-173,26,indeed,Data Analyst,Business Analyst - Enterprise Programs 4B,Mid-Level,Remote,2,0,,18.09,2026-12-11,https://in.indeed.com/viewjob?jk=5fae4d3f77818d15
-174,33,indeed,Data Analyst,Analyst (Non-Voice),Mid-Level,On-site,3,0,,12.16,2026-12-10,https://in.indeed.com/viewjob?jk=1bf2e47757073c72
-175,80,indeed,Data Analyst,Data Analyst - Data Modelling and BI,Mid-Level,On-site,4,3,,7.68,2026-12-10,https://in.indeed.com/viewjob?jk=984f824b53956017
-176,112,indeed,Data Analyst,Data Analyst,Mid-Level,On-site,4,0,,6.09,2026-12-10,https://in.indeed.com/viewjob?jk=5eb481f2ad457933
-177,7,indeed,Data Analyst,Business Analyst,Mid-Level,On-site,3,3,,13.26,2026-12-10,https://in.indeed.com/viewjob?jk=c37bac88be13d68b
-178,113,indeed,Data Analyst,Pricing Systems & Data Analyst,Mid-Level,Hybrid,3,1,,16.28,2026-12-10,https://in.indeed.com/viewjob?jk=69bd35b6e90d03a3
-179,114,indeed,Data Analyst,Mater Data Management Analyst,Mid-Level,On-site,3,0,,12.16,2026-12-10,https://in.indeed.com/viewjob?jk=7fae2e0be72f700d
-180,112,indeed,Data Analyst,Business Analyst,Mid-Level,On-site,3,2,,12.43,2026-12-10,https://in.indeed.com/viewjob?jk=af932ed8b97277d4
-181,23,indeed,Data Analyst,"Insights Analyst Lead, Google Cloud",Lead/Manager,On-site,4,5,,10.2,2026-12-10,https://in.indeed.com/viewjob?jk=54ff82bf587f2067
-182,115,indeed,Data Analyst,Data Analyst - Databricks,Mid-Level,Hybrid,4,7,,14.75,2026-12-10,https://in.indeed.com/viewjob?jk=c39befe7cb3eff0f
-183,116,indeed,Data Analyst,"Analyst, IT",Mid-Level,On-site,4,6,,8.19,2026-12-10,https://in.indeed.com/viewjob?jk=5184ca5c050d4c65
-184,28,indeed,Data Analyst,"Integrity – Lead Data Analyst, Oil & Gas",Lead/Manager,On-site,4,5,,9.16,2026-12-10,https://in.indeed.com/viewjob?jk=74ff84ca3061fee4
-185,86,indeed,Data Analyst,Financial Analyst-Cost Accounting,Mid-Level,On-site,3,0,,12.16,2026-12-10,https://in.indeed.com/viewjob?jk=fd79b783c2c02144
-186,117,indeed,Data Analyst,LEAD BUSINESS INTELLIGENCE DEVELOPER-INDIA,Lead/Manager,Hybrid,4,6,,14.85,2026-12-10,https://in.indeed.com/viewjob?jk=34e2a1ee805025d5
-187,115,indeed,Data Analyst,Tech Lead - Tech Business Analyst(Product Owner),Lead/Manager,On-site,3,5,,13.87,2026-12-10,https://in.indeed.com/viewjob?jk=0c77422a1ae12584
-188,118,indeed,DevOps Engineer,Oracle CPQ Devops Engineer,Mid-Level,On-site,5,4,,6.26,2026-12-12,https://in.indeed.com/viewjob?jk=db3750c7633011e8
-189,119,indeed,DevOps Engineer,DevOps Engineer,Mid-Level,On-site,5,11,,8.3,2026-12-11,https://in.indeed.com/viewjob?jk=f4d85598650132d0
-190,120,indeed,DevOps Engineer,Senior DevOps Engineer,Senior,On-site,5,5,22.5,16.22,2026-12-11,https://in.indeed.com/viewjob?jk=ba1c601a374a6be4
-191,26,indeed,DevOps Engineer,"Lead Engineer, DevOps 4C",Lead/Manager,Remote,2,10,,16.69,2026-12-11,https://in.indeed.com/viewjob?jk=9522bc72bd3c9f3a
-192,121,indeed,DevOps Engineer,Azure DevOps Engineer - Tieto Tech Consulting (m/f/d),Mid-Level,On-site,5,6,,9.1,2026-12-11,https://in.indeed.com/viewjob?jk=f851e4fb052ed01e
-193,84,indeed,DevOps Engineer,Platform Integration – CI/CD Platform Engineer,Mid-Level,On-site,3,1,,12.31,2026-12-11,https://in.indeed.com/viewjob?jk=9ee689720a0f75f2
-194,122,indeed,DevOps Engineer,Senior Test Automation Engineer - DevOps,Senior,On-site,5,5,,11.64,2026-12-11,https://in.indeed.com/viewjob?jk=ed3c6d8e8759085a
-195,111,indeed,DevOps Engineer,Lead Systems Engineer - Data DevOps/MLOps,Lead/Manager,On-site,4,15,,10.87,2026-12-11,https://in.indeed.com/viewjob?jk=11030cb64c8c7d4d
-196,123,indeed,DevOps Engineer,Platform Software Engineer (Java & Cloud/DevOps),Mid-Level,On-site,5,12,,9.47,2026-12-11,https://in.indeed.com/viewjob?jk=856da7cddc42bc9e
-197,124,indeed,DevOps Engineer,Manager Platform Engineering-IN,Lead/Manager,On-site,5,2,,9.48,2026-12-11,https://in.indeed.com/viewjob?jk=8ef51070dc5d14e2
-198,125,indeed,DevOps Engineer,Technical Lead,Lead/Manager,Hybrid,5,9,,14.61,2026-12-11,https://in.indeed.com/viewjob?jk=d833bcde535ff64c
-199,126,indeed,DevOps Engineer,DevOps Engineer,Mid-Level,On-site,5,5,,8.7,2026-12-10,https://in.indeed.com/viewjob?jk=e940fb5b38272721
-200,94,indeed,DevOps Engineer,Senior DevOps Engineer,Senior,Hybrid,2,8,,14.9,2026-12-10,https://in.indeed.com/viewjob?jk=cc23c71539d04077
-201,127,indeed,DevOps Engineer,Senior Staff Engineer/ Senior Devops Engineer / Forward Deployed Engineer/ FDE,Staff/Architect,On-site,5,4,,8.99,2026-12-10,https://in.indeed.com/viewjob?jk=9cf87994b61aab60
-202,128,indeed,Cloud Engineer,SITE RELIABILITY ENGINEER L4,Mid-Level,On-site,5,8,,9.23,2026-12-13,https://in.indeed.com/viewjob?jk=5f537bff755a3a52
-203,21,indeed,Cloud Engineer,Specialist Systems Engineer,Mid-Level,On-site,5,6,,9.03,2026-12-12,https://in.indeed.com/viewjob?jk=9c7432bcc54b3677
-204,123,indeed,Cloud Engineer,Core Infrastructure Engineer,Mid-Level,On-site,5,1,,6.53,2026-12-12,https://in.indeed.com/viewjob?jk=f4374bc1b00d7876
-205,129,indeed,Cloud Engineer,Lead II - DevOps Engineering,Lead/Manager,Hybrid,5,7,,13.56,2026-12-12,https://in.indeed.com/viewjob?jk=37bfb50cc01c9639
-206,130,indeed,Cloud Engineer,Lead UI Engineer,Lead/Manager,On-site,5,14,,11.1,2026-12-12,https://in.indeed.com/viewjob?jk=919f9f5817364564
-207,131,indeed,Cloud Engineer,Platform Engineer,Mid-Level,Hybrid,5,4,,14.52,2026-12-11,https://in.indeed.com/viewjob?jk=8d0f4d9f11bb8b89
-208,132,indeed,Cloud Engineer,Senior Platform Engineer,Senior,On-site,5,4,,13.67,2026-12-11,https://in.indeed.com/viewjob?jk=e9748d04a56c7802
-209,49,indeed,Cloud Engineer,Site Reliability Engineer 2,Mid-Level,On-site,0,4,,8.34,2026-12-11,https://in.indeed.com/viewjob?jk=a709c8509afe4bc8
-210,133,indeed,Cloud Engineer,Technical Support Engineer,Mid-Level,Hybrid,3,4,,16.22,2026-12-11,https://in.indeed.com/viewjob?jk=88374c6c47f335ec
-211,134,indeed,Cloud Engineer,Cloud Platforms Infrastructure Specialist,Mid-Level,On-site,5,8,,9.44,2026-12-11,https://in.indeed.com/viewjob?jk=19d403060b986125
-212,135,indeed,Cloud Engineer,Senior SME - DevOps ( DV2 ),Senior,Hybrid,5,8,,15.06,2026-12-11,https://in.indeed.com/viewjob?jk=4575d985de96b42b
-213,52,indeed,Cloud Engineer,Staff AI Engineer,Staff/Architect,On-site,5,10,,12.32,2026-12-11,https://in.indeed.com/viewjob?jk=688a62067106d8af
-214,24,indeed,Cloud Engineer,Lead Infrastructure Engineer-Network,Lead/Manager,On-site,5,2,,8.63,2026-12-11,https://in.indeed.com/viewjob?jk=3020edde59692d8a
-215,7,indeed,Cloud Engineer,Software Engineer,Mid-Level,On-site,5,17,,9.94,2026-12-11,https://in.indeed.com/viewjob?jk=c0c163e502dee9e8
-216,136,indeed,Cloud Engineer,Sr Software Engineer -DevSecOps,Senior,Remote,5,7,,16.46,2026-12-11,https://in.indeed.com/viewjob?jk=0a5ec2a916e51d92
-217,120,indeed,Cloud Engineer,BDM - IT SALES,Mid-Level,On-site,5,3,11.5,10.33,2026-12-11,https://in.indeed.com/viewjob?jk=6c99aafde1b127ff
-218,137,indeed,Cloud Engineer,Scrum Master,Mid-Level,On-site,3,1,,12.26,2026-12-11,https://in.indeed.com/viewjob?jk=59b076fce7f2fbc6
-219,138,indeed,Cloud Engineer,Infrastructure Specialist – System Administration,Mid-Level,Hybrid,5,5,,15.42,2026-12-11,https://in.indeed.com/viewjob?jk=6e4092763c23d7d6
-220,84,indeed,Cloud Engineer,Infrastructure Cloud Architect,Staff/Architect,On-site,5,1,,8.47,2026-12-10,https://in.indeed.com/viewjob?jk=741710bfe173dff7
-221,84,indeed,Cloud Engineer,Infrastructure Specialist,Mid-Level,Hybrid,5,2,,14.32,2026-12-10,https://in.indeed.com/viewjob?jk=f152fa3fe006d566
-222,139,indeed,Cloud Engineer,5G WIreless Engineer,Mid-Level,On-site,5,0,,6.36,2026-12-10,https://in.indeed.com/viewjob?jk=338bd81901d3c216
-223,113,indeed,Cloud Engineer,Lead Platform Engineer,Lead/Manager,Hybrid,3,6,,16.61,2026-12-10,https://in.indeed.com/viewjob?jk=887342a9b5ab6e3f
-224,94,indeed,Cloud Engineer,"Systems Engineer - GenAI, Automation and Storage",Mid-Level,Hybrid,2,4,,14.92,2026-12-10,https://in.indeed.com/viewjob?jk=7bf5e071d43def75
-225,28,indeed,Cloud Engineer,Gas Turbine Aerofoil Modelling Engineers,Mid-Level,On-site,5,0,,6.36,2026-12-10,https://in.indeed.com/viewjob?jk=9684dec39cec2013
-226,94,indeed,Cloud Engineer,Sr. Engineer Cloud Developer,Senior,Hybrid,2,7,,15.13,2026-12-10,https://in.indeed.com/viewjob?jk=fe9cfb27d33508d4
-227,94,indeed,Cloud Engineer,Sr. Engineer Cloud Developer,Senior,Hybrid,2,7,,15.13,2026-12-10,https://in.indeed.com/viewjob?jk=c68dcbfbe3dc044b
-228,140,indeed,Cloud Engineer,Cybersecurity Engineer,Mid-Level,On-site,5,6,,8.98,2026-12-10,https://in.indeed.com/viewjob?jk=9b99c5f84a96ccfe
-229,94,indeed,Cloud Engineer,Senior Cloud Developer,Senior,Remote,2,0,,18.43,2026-12-10,https://in.indeed.com/viewjob?jk=db7c73f7d0d6a9c8
-230,141,indeed,QA Automation Engineer,Sr. QA (Selenium & Python) - Immediate Joiners Only,Senior,Hybrid,5,6,,14.43,2026-12-13,https://in.indeed.com/viewjob?jk=dcf454c11dde59b1
-231,22,indeed,QA Automation Engineer,Lead QA Engineer,Lead/Manager,On-site,5,6,,8.49,2026-12-12,https://in.indeed.com/viewjob?jk=a5354b3cda001453
-232,44,indeed,QA Automation Engineer,Python QA Automation Engineer,Mid-Level,Hybrid,5,2,,14.31,2026-12-12,https://in.indeed.com/viewjob?jk=90a8d0f8c7b98f4d
-233,142,indeed,QA Automation Engineer,Senior SDET / QA Engineer – Agentic AI Platform,Senior,Remote,5,18,10.2,12.81,2026-12-12,https://in.indeed.com/viewjob?jk=dfb3f14e700e2910
-234,143,indeed,QA Automation Engineer,Systems Integration Engineer (OSS/BSS),Mid-Level,On-site,5,8,,8.34,2026-12-12,https://in.indeed.com/viewjob?jk=a1f37b3b00567e73
-235,14,indeed,QA Automation Engineer,Test Engineer (Automation),Mid-Level,On-site,5,11,9.0,9.16,2026-12-11,https://in.indeed.com/viewjob?jk=7922a6eabd3d58b5
-236,144,indeed,QA Automation Engineer,Senior QA Engineer,Senior,On-site,5,2,7.8,9.16,2026-12-11,https://in.indeed.com/viewjob?jk=1b2ace9c7fc06fad
-237,47,indeed,QA Automation Engineer,"Mgr, QA & Testing",Mid-Level,On-site,5,4,,8.28,2026-12-11,https://in.indeed.com/viewjob?jk=7b3dd19705b6879a
-238,145,indeed,QA Automation Engineer,QA Engineer,Mid-Level,Hybrid,5,5,,13.98,2026-12-11,https://in.indeed.com/viewjob?jk=15d26b1c561156d9
-239,146,indeed,QA Automation Engineer,Senior QA Engineer,Senior,On-site,5,17,,12.91,2026-12-11,https://in.indeed.com/viewjob?jk=b8f937152aacf626
-240,33,indeed,QA Automation Engineer,Test Lead,Lead/Manager,On-site,5,0,,8.5,2026-12-11,https://in.indeed.com/viewjob?jk=a751edc0a309e750
-241,147,indeed,QA Automation Engineer,SW Test Development Engineer 2,Mid-Level,On-site,5,8,,8.96,2026-12-11,https://in.indeed.com/viewjob?jk=3c66b6c0b53735f5
-242,148,indeed,QA Automation Engineer,"Staff / Sr. Staff Software Developement Engineer in Test, Endpoint",Staff/Architect,On-site,5,12,,10.47,2026-12-11,https://in.indeed.com/viewjob?jk=2846eef5b6d82453
-243,33,indeed,QA Automation Engineer,Senior Test Lead,Lead/Manager,On-site,5,7,,8.53,2026-12-11,https://in.indeed.com/viewjob?jk=1e51b74e1e3fb75e
-244,149,indeed,QA Automation Engineer,SDET II (Japan Market),Mid-Level,On-site,5,10,,10.12,2026-12-11,https://in.indeed.com/viewjob?jk=eb2ed39163e02e1f
-245,150,indeed,QA Automation Engineer,"Senior Software Engineer, Test",Senior,On-site,5,13,,12.28,2026-12-11,https://in.indeed.com/viewjob?jk=fda0706d52400152
-246,94,indeed,QA Automation Engineer,Network Validation & Optical Qualification Engineer,Mid-Level,On-site,2,2,,7.93,2026-12-11,https://in.indeed.com/viewjob?jk=aea2040f5dec3acb
-247,94,indeed,QA Automation Engineer,Senior Network Validation & Optical Qualification Engineer,Senior,On-site,2,2,,9.65,2026-12-11,https://in.indeed.com/viewjob?jk=cd60dbc1a1f3448e
-248,123,indeed,QA Automation Engineer,Senior Application Software Engineer,Senior,On-site,5,1,,9.05,2026-12-11,https://in.indeed.com/viewjob?jk=230ca03f4bdc7663
-249,151,indeed,QA Automation Engineer,"Associate Director, Software Engineering",Staff/Architect,Hybrid,5,7,,14.06,2026-12-11,https://in.indeed.com/viewjob?jk=659d926bcf2a6578
-250,152,indeed,QA Automation Engineer,Engineering Manager - AI Product Development,Lead/Manager,Hybrid,5,13,,13.26,2026-12-11,https://in.indeed.com/viewjob?jk=41aaffe665aca7e6
-251,48,indeed,QA Automation Engineer,"Sr Developer, Salesforce Customer Experience",Senior,On-site,5,4,,11.15,2026-12-11,https://in.indeed.com/viewjob?jk=5719f4196430d53c
-252,153,indeed,QA Automation Engineer,Reporting & Insights - Senior Consultant,Senior,On-site,4,11,,13.1,2026-12-11,https://in.indeed.com/viewjob?jk=ac9c0d2e10798478
-253,154,indeed,QA Automation Engineer,QA SDET,Mid-Level,On-site,5,10,12.5,10.72,2026-12-10,https://in.indeed.com/viewjob?jk=5ee21701ccf980c2
-254,155,indeed,QA Automation Engineer,Automation Test Professional - Playwright/Selenium/Python,Mid-Level,On-site,5,8,,9.22,2026-12-10,https://in.indeed.com/viewjob?jk=2a288c3bf2779067
-255,156,indeed,QA Automation Engineer,Lead System Engineer I,Lead/Manager,On-site,5,1,,8.79,2026-12-10,https://in.indeed.com/viewjob?jk=18c216114fd6d338
-256,157,indeed,QA Automation Engineer,QA Automation Engineer - Playwright/AWS – Bangalore | 6–12 yrs,Mid-Level,Hybrid,5,13,,13.01,2026-12-10,https://in.indeed.com/viewjob?jk=e851a2c9d539394c
-257,85,indeed,QA Automation Engineer,Senior Developer,Senior,On-site,5,10,,12.01,2026-12-10,https://in.indeed.com/viewjob?jk=d5f7051e27b5cb12
-258,26,indeed,QA Automation Engineer,Sr. Data Engineer 4B,Senior,Remote,2,6,,17.4,2026-12-10,https://in.indeed.com/viewjob?jk=71047e5a51a2287f
-259,158,indeed,Cybersecurity Analyst,Cyber Defense Analyst,Mid-Level,Hybrid,3,3,,16.66,2026-12-11,https://in.indeed.com/viewjob?jk=f9e4991be6c2de67
-260,147,indeed,Cybersecurity Analyst,Sr Cybersecurity Analyst,Senior,On-site,3,1,,13.44,2026-12-11,https://in.indeed.com/viewjob?jk=1616efeac2820e59
-261,158,indeed,Cybersecurity Analyst,Cyber Defense Specialist,Mid-Level,Hybrid,3,3,,16.66,2026-12-11,https://in.indeed.com/viewjob?jk=73d6912d9ac972e8
-262,32,indeed,Cybersecurity Analyst,"Senior , Application Analyst",Senior,On-site,3,1,,13.44,2026-12-11,https://in.indeed.com/viewjob?jk=7d81dc700e2fa7a4
-263,95,indeed,Cybersecurity Analyst,Cyber Assessments - Senior Consultant,Senior,On-site,3,3,,14.07,2026-12-11,https://in.indeed.com/viewjob?jk=1b7399da7023b135
-264,32,indeed,Cybersecurity Analyst,Manager,Lead/Manager,On-site,3,1,,13.56,2026-12-11,https://in.indeed.com/viewjob?jk=2888d825258458ce
-265,32,indeed,Cybersecurity Analyst,Senior Finance Application Analyst,Senior,On-site,3,2,,13.5,2026-12-11,https://in.indeed.com/viewjob?jk=18fd0d1731590c36
-266,111,indeed,Cybersecurity Analyst,Lead Business Analyst - Security and ServiceNow,Lead/Manager,On-site,3,2,,13.55,2026-12-11,https://in.indeed.com/viewjob?jk=88e7a1ec487702dd
-267,32,indeed,Cybersecurity Analyst,"Senior, Finance Application Analyst",Senior,On-site,3,2,,13.53,2026-12-11,https://in.indeed.com/viewjob?jk=3e5d159cf6bdc670
-268,159,indeed,Cybersecurity Analyst,Staff Software Engineer,Staff/Architect,Hybrid,5,11,,14.16,2026-12-11,https://in.indeed.com/viewjob?jk=0622c32017693343
-269,33,indeed,Cybersecurity Analyst,Team Lead,Lead/Manager,On-site,3,1,,13.56,2026-12-10,https://in.indeed.com/viewjob?jk=45992173f2aa6186
-270,160,indeed,Cybersecurity Analyst,IT Analyst II – Digital Workplace Solutions,Mid-Level,On-site,3,9,,12.64,2026-12-10,https://in.indeed.com/viewjob?jk=c39147a678618c68
-271,55,indeed,Cybersecurity Analyst,"Sr. Application Developer, Oracle ERP",Senior,Hybrid,3,4,,16.52,2026-12-10,https://in.indeed.com/viewjob?jk=af16d43c5c33e47b
-272,128,indeed,Project Manager,PMO EXECUTIVE L1,Mid-Level,On-site,1,0,,4.52,2026-12-13,https://in.indeed.com/viewjob?jk=30fe55d2e328811a
-273,161,indeed,Project Manager,Project Manager,Lead/Manager,On-site,1,0,,7.99,2026-12-12,https://in.indeed.com/viewjob?jk=4f4e799ac256eddd
-274,162,indeed,Project Manager,Construction Project Manager,Lead/Manager,On-site,1,0,6.28,7.99,2026-12-12,https://in.indeed.com/viewjob?jk=956670b55b059c22
-275,163,indeed,Project Manager,Senior Project Manager Purchasing,Lead/Manager,On-site,1,0,,7.99,2026-12-12,https://in.indeed.com/viewjob?jk=99cda61af793cbdd
-276,14,indeed,Project Manager,Project Manager – Client Delivery,Lead/Manager,On-site,1,0,11.5,7.99,2026-12-11,https://in.indeed.com/viewjob?jk=c896f38687362c7a
-277,33,indeed,Project Manager,Senior Project Manager,Lead/Manager,On-site,1,2,,8.18,2026-12-11,https://in.indeed.com/viewjob?jk=b47a0847ba775640
-278,164,indeed,Project Manager,Project Manager,Lead/Manager,On-site,1,1,,8.02,2026-12-11,https://in.indeed.com/viewjob?jk=87c74bb06eb1ac8f
-279,165,indeed,Project Manager,Project Status Manager,Lead/Manager,On-site,3,0,,13.52,2026-12-11,https://in.indeed.com/viewjob?jk=7529b731dd2fca50
-280,166,indeed,Project Manager,Project Coordinator,Mid-Level,On-site,1,0,4.2,4.52,2026-12-11,https://in.indeed.com/viewjob?jk=45b9f8eb6721fcf1
-281,167,indeed,Project Manager,Project Manager,Lead/Manager,On-site,1,0,4.5,7.99,2026-12-11,https://in.indeed.com/viewjob?jk=c36d997b036cb50c
-282,168,indeed,Project Manager,Project Manager,Lead/Manager,On-site,1,0,4.8,7.99,2026-12-11,https://in.indeed.com/viewjob?jk=fd7b46d77574c77e
-283,84,indeed,Project Manager,Senior Project Manager,Lead/Manager,On-site,1,0,,7.99,2026-12-11,https://in.indeed.com/viewjob?jk=01cada9122f30f79
-284,95,indeed,Project Manager,IFS SCM and Project Management Functional,Mid-Level,Hybrid,3,0,,16.85,2026-12-11,https://in.indeed.com/viewjob?jk=a5145b0990228514
-285,7,indeed,Project Manager,Product Lifecycle Supply Chain Project Manager,Lead/Manager,On-site,3,0,,13.52,2026-12-11,https://in.indeed.com/viewjob?jk=9d1603c54f947a6e
-286,33,indeed,Project Manager,Technical Project Manager,Lead/Manager,Hybrid,3,3,,16.71,2026-12-11,https://in.indeed.com/viewjob?jk=fe2adabcc4e369d6
-287,169,indeed,Project Manager,Assistant Manager – Civic Systems Capstone Projects,Lead/Manager,On-site,1,0,5.7,7.99,2026-12-11,https://in.indeed.com/viewjob?jk=6455cab62885006e
-288,170,indeed,Project Manager,Associate Manager Software Engineering (Project management),Lead/Manager,On-site,1,1,,8.02,2026-12-11,https://in.indeed.com/viewjob?jk=82419a3945143bbf
-289,171,indeed,Project Manager,Global Procurement - PMO Senior Specialist,Senior,Hybrid,1,0,,15.26,2026-12-11,https://in.indeed.com/viewjob?jk=82600722bd563bb3
-290,172,indeed,Project Manager,Senior Project Manager Design,Lead/Manager,On-site,1,1,,8.08,2026-12-11,https://in.indeed.com/viewjob?jk=8fb8af29dea563db
-291,173,indeed,Project Manager,Project Manager (Civil ),Lead/Manager,On-site,1,0,6.75,7.99,2026-12-11,https://in.indeed.com/viewjob?jk=f5346f19e7a5f429
-292,174,indeed,Project Manager,Senior Oracle Fusion Project Manager,Lead/Manager,On-site,1,2,,9.29,2026-12-11,https://in.indeed.com/viewjob?jk=cf17191a8273bb5a
-293,49,indeed,Project Manager,Assistant Project Manager-Civil,Lead/Manager,On-site,1,0,,7.99,2026-12-11,https://in.indeed.com/viewjob?jk=ff43e12650630287
-294,175,indeed,Project Manager,Project Coordinator,Mid-Level,On-site,1,1,,4.67,2026-12-11,https://in.indeed.com/viewjob?jk=9607327e72049c90
-295,176,indeed,Project Manager,Senior Interior Designer for Civil Projects,Senior,On-site,1,0,,7.83,2026-12-11,https://in.indeed.com/viewjob?jk=3694f7be24d81b57
-296,49,indeed,Project Manager,"Director, Facility Projects",Staff/Architect,On-site,1,0,,6.29,2026-12-11,https://in.indeed.com/viewjob?jk=f04b898765edc60c
-297,177,indeed,Project Manager,Senior Engineer- Mechanical Projects,Senior,On-site,1,0,5.72,7.83,2026-12-11,https://in.indeed.com/viewjob?jk=fdfe276919176728
-298,177,indeed,Project Manager,Engineer- Planning & Coordination (Electrical Projects),Mid-Level,On-site,1,0,3.48,4.52,2026-12-11,https://in.indeed.com/viewjob?jk=09ab67b7feab208e
-299,177,indeed,Project Manager,Senior Engineer -(MEP Projects),Senior,On-site,1,0,,7.83,2026-12-11,https://in.indeed.com/viewjob?jk=39d3897e20427b17
-300,19,indeed,Project Manager,Specialist Project Management,Mid-Level,On-site,1,0,,4.52,2026-12-11,https://in.indeed.com/viewjob?jk=5c6df5344eecd55a
-301,36,indeed,Project Manager,Agile Project Manager,Lead/Manager,Remote,1,1,18.0,17.61,2026-12-10,https://in.indeed.com/viewjob?jk=6cd3e14a73cac58c
-302,79,indeed,Project Manager,MS Project Manager,Lead/Manager,Hybrid,3,0,,17.58,2026-12-10,https://in.indeed.com/viewjob?jk=3cc5fa2293895b45
-303,178,indeed,Project Manager,Site Project Manager- Façade,Lead/Manager,On-site,1,0,9.0,7.99,2026-12-10,https://in.indeed.com/viewjob?jk=262a2dee732e878b
-304,117,indeed,Project Manager,SR PROJECT MGMT CONSULTANT II-INDIA,Senior,On-site,1,0,,7.83,2026-12-10,https://in.indeed.com/viewjob?jk=34ec5df740d8901f
-305,49,indeed,Project Manager,"Senior Programme Manager, India Capital Projects",Lead/Manager,On-site,1,1,,8.11,2026-12-10,https://in.indeed.com/viewjob?jk=b456b8b490af017d
-306,179,indeed,Project Manager,"Project Coordinator, Respiratory",Mid-Level,Remote,1,0,,17.99,2026-12-10,https://in.indeed.com/viewjob?jk=4a6b82a57fe6b9d3
-307,180,indeed,Project Manager,Procurement Manager,Lead/Manager,On-site,1,0,12.5,7.99,2026-12-13,https://in.indeed.com/viewjob?jk=2063d46bb4fece81
-308,181,indeed,Project Manager,General Manager,Lead/Manager,On-site,1,0,12.3,7.99,2026-12-12,https://in.indeed.com/viewjob?jk=23d807b5b1c24af5
-309,182,indeed,Project Manager,HVAC Project Engineer,Mid-Level,On-site,1,0,5.21,4.52,2026-12-12,https://in.indeed.com/viewjob?jk=a185cf9d6cff5b26
-310,183,indeed,Project Manager,Sales Executive,Mid-Level,On-site,1,0,4.5,4.52,2026-12-12,https://in.indeed.com/viewjob?jk=34be2a4ea8fe8041
-311,95,indeed,Project Manager,Associate - Content Management - Hyderabad/ Bengaluru,Mid-Level,On-site,3,1,,12.23,2026-12-11,https://in.indeed.com/viewjob?jk=1d4777f0abb2a2eb
-312,30,indeed,Project Manager,Program Director,Staff/Architect,Hybrid,3,0,,17.3,2026-12-11,https://in.indeed.com/viewjob?jk=f4b8d26a159f2acd
-313,184,indeed,Project Manager,Team lead - Residential sales,Lead/Manager,On-site,1,0,9.3,7.99,2026-12-11,https://in.indeed.com/viewjob?jk=193479f6b2abd274
-314,185,indeed,Project Manager,Sales Manager,Lead/Manager,Remote,1,0,20.5,18.69,2026-12-11,https://in.indeed.com/viewjob?jk=07eb0e62b9c3c85e
-315,186,indeed,Project Manager,"Associate Editorial Operations Administrator, Bangalore",Mid-Level,Hybrid,3,0,,16.85,2026-12-11,https://in.indeed.com/viewjob?jk=a34e31ff1610b746
-316,153,indeed,Project Manager,Budget project Coordinator - Associate,Mid-Level,Hybrid,1,0,,14.09,2026-12-11,https://in.indeed.com/viewjob?jk=9c7f53b6e4e6ea5c
-317,187,indeed,Project Manager,Project Engineer – Civil & Metal,Mid-Level,On-site,1,0,4.5,4.52,2026-12-11,https://in.indeed.com/viewjob?jk=8228a6dc3ede4605
-318,188,indeed,Project Manager,Project Engineer,Mid-Level,On-site,1,0,3.36,4.52,2026-12-11,https://in.indeed.com/viewjob?jk=fd0d90c5df15ed84
-319,189,indeed,Project Manager,Associate Project Manager - Delivery Management-,Lead/Manager,On-site,3,0,,13.52,2026-12-11,https://in.indeed.com/viewjob?jk=ac0445c5c2868847
-320,190,indeed,Project Manager,Supplier Development Program Manager,Lead/Manager,On-site,3,0,,13.52,2026-12-11,https://in.indeed.com/viewjob?jk=9f8890dd016cf9fb
-321,191,indeed,Project Manager,Associate - KYC (Immediate Joiners Only),Mid-Level,On-site,3,0,,12.16,2026-12-11,https://in.indeed.com/viewjob?jk=82b09987123256c5
-322,192,indeed,Project Manager,Customer Relationship Manager (CRM)/Executive- Real Estate,Lead/Manager,On-site,1,0,7.2,7.99,2026-12-11,https://in.indeed.com/viewjob?jk=e17b0c6bb0acb88e
-323,193,indeed,Project Manager,Social Media Manager,Lead/Manager,On-site,3,0,16.8,13.52,2026-12-11,https://in.indeed.com/viewjob?jk=abbdf73109b0cf44
-324,194,indeed,Project Manager,Business Development Manager (BDM),Lead/Manager,On-site,1,0,6.0,7.99,2026-12-11,https://in.indeed.com/viewjob?jk=f0232956cf1230c3
-325,195,indeed,Project Manager,Relationship Manager- Destination Weddings,Lead/Manager,On-site,1,0,6.25,7.99,2026-12-11,https://in.indeed.com/viewjob?jk=8904280f19955d89
-326,196,indeed,Project Manager,Assistant Project Manager â€“ Facade,Lead/Manager,On-site,1,0,,7.99,2026-12-11,https://in.indeed.com/viewjob?jk=96ee9b514bf93957
-327,197,indeed,Project Manager,Operations Assistant - Sales support,Mid-Level,Remote,1,0,,17.99,2026-12-11,https://in.indeed.com/viewjob?jk=fd531161ce78aac7
-328,106,indeed,Project Manager,Client Operations Collateral Management Analyst,Mid-Level,On-site,3,0,,12.16,2026-12-11,https://in.indeed.com/viewjob?jk=dd80f91b63be02ca
-329,198,indeed,Project Manager,Program Manager,Lead/Manager,On-site,1,1,,8.02,2026-12-11,https://in.indeed.com/viewjob?jk=1e9d8be99874088a
-330,199,indeed,Project Manager,Assistant Sales Manager (KEYA The Lake Terraces),Lead/Manager,On-site,1,0,7.2,7.99,2026-12-11,https://in.indeed.com/viewjob?jk=d721f0729956edca
-331,200,indeed,Project Manager,Project Coordinator - Bangalore,Mid-Level,On-site,1,0,,4.52,2026-12-10,https://in.indeed.com/viewjob?jk=111fbd8da670900d
-332,102,indeed,Project Manager,Admin and facility specialist,Mid-Level,On-site,3,0,,12.16,2026-12-10,https://in.indeed.com/viewjob?jk=3101f9e2e507cb15
-333,112,indeed,Project Manager,Project Manager,Lead/Manager,On-site,1,1,,8.02,2026-12-10,https://in.indeed.com/viewjob?jk=14b806530f60133a
-334,201,indeed,Project Manager,Key Account Manager - Chennai,Lead/Manager,On-site,3,0,,13.52,2026-12-10,https://in.indeed.com/viewjob?jk=24bb3d659b9e65bc
-335,94,indeed,Project Manager,Sustainability PM,Mid-Level,Hybrid,2,0,,14.69,2026-12-10,https://in.indeed.com/viewjob?jk=550ef5ce1a9794a0
-336,94,indeed,Project Manager,Social Environment Responsibility Program Manager,Lead/Manager,Hybrid,2,0,,15.88,2026-12-10,https://in.indeed.com/viewjob?jk=1fd582acdff8f15f
+1,1,indeed,Software Engineer,Software Engineer,Mid-Level,Hybrid,4,1,,20.51,2026-12-14,https://in.indeed.com/viewjob?jk=fea18a183978c3d2
+2,2,indeed,Software Engineer,Full Stack Developer,Mid-Level,On-site,5,9,10.59,11.34,2026-12-14,https://in.indeed.com/viewjob?jk=27edc6e0730ce52d
+3,3,indeed,Software Engineer,Software Engineer,Mid-Level,On-site,0,4,,16.39,2026-12-14,https://in.indeed.com/viewjob?jk=e047b9757724bade
+4,4,indeed,Software Engineer,Programmer Analyst,Mid-Level,On-site,4,4,5.5,10.16,2026-12-14,https://in.indeed.com/viewjob?jk=298d5b03e8a4305b
+5,5,indeed,Software Engineer,Software Engineer_Full_Stack,Mid-Level,On-site,5,6,,16.76,2026-12-14,https://in.indeed.com/viewjob?jk=a6cd0df27d07e96c
+6,6,indeed,Software Engineer,Full Stack Software Engineer – Cloud & SaaS,Mid-Level,On-site,5,10,,12.63,2026-12-14,https://in.indeed.com/viewjob?jk=adbf944182f2e349
+7,1,indeed,Software Engineer,Software Engineer - Chip Methodolody and Automation,Mid-Level,Hybrid,4,6,,12.34,2026-12-14,https://in.indeed.com/viewjob?jk=43802646cd9e614a
+8,7,indeed,Software Engineer,Sr. Frontend Engineer (React),Senior,On-site,5,2,8.9,13.13,2026-12-14,https://in.indeed.com/viewjob?jk=f0177a171a27f676
+9,8,indeed,Software Engineer,Sr. Frontend Engineer 4B,Senior,Remote,4,6,,12.59,2026-12-14,https://in.indeed.com/viewjob?jk=93635848f1888d19
+10,9,indeed,Software Engineer,Software Engineer,Mid-Level,On-site,1,13,,16.06,2026-12-14,https://in.indeed.com/viewjob?jk=62e620b82ea43eec
+11,10,indeed,Software Engineer,Senior Fullstack Developer,Senior,On-site,5,9,,15.44,2026-12-14,https://in.indeed.com/viewjob?jk=49e90dbd989bdce1
+12,11,indeed,Software Engineer,Software Package Developer,Mid-Level,On-site,5,2,,19.98,2026-12-14,https://in.indeed.com/viewjob?jk=a94107350278f388
+13,12,indeed,Software Engineer,Front End Angular Developer,Mid-Level,On-site,5,4,10.0,14.3,2026-12-14,https://in.indeed.com/viewjob?jk=cdc8e2ca49fe8865
+14,13,indeed,Software Engineer,"Staff Software Engineer, Apple",Staff/Architect,Hybrid,1,4,,29.11,2026-12-14,https://in.indeed.com/viewjob?jk=2b8b6e033c42641f
+15,14,indeed,Software Engineer,"Staff Software Engineer, Play Games Services",Staff/Architect,On-site,1,1,,28.03,2026-12-14,https://in.indeed.com/viewjob?jk=5a3dd1d9ea28cf8b
+16,15,indeed,Software Engineer,"Junior Full Stack Developer (Python, ML, Angular, and Node.js)",Junior,On-site,0,9,,14.68,2026-12-14,https://in.indeed.com/viewjob?jk=eb02a1d0ab32c1c3
+17,7,indeed,Software Engineer,Senior Full Stack Dot NET Developer,Senior,Remote,5,5,9.07,15.06,2026-12-14,https://in.indeed.com/viewjob?jk=30d7b909e9b69f87
+18,16,indeed,Software Engineer,Staff Software Development Engineer,Staff/Architect,Hybrid,1,7,,29.34,2026-12-14,https://in.indeed.com/viewjob?jk=ac30570e40d05885
+19,17,indeed,Software Engineer,Software (Technical) Support Engineer,Mid-Level,On-site,4,0,,11.65,2026-12-14,https://in.indeed.com/viewjob?jk=dc03007c3068b4d2
+20,18,indeed,Software Engineer,Sr. Java Full Stack Developer,Senior,On-site,5,10,21.0,18.95,2026-12-14,https://in.indeed.com/viewjob?jk=f99245b55d491d2b
+21,19,indeed,Software Engineer,Full-Stack Developer,Mid-Level,Remote,5,10,,11.33,2026-12-14,https://in.indeed.com/viewjob?jk=b68f0fe738e21d36
+22,20,indeed,Software Engineer,Senior Software Engineer,Senior,On-site,5,5,,16.31,2026-12-14,https://in.indeed.com/viewjob?jk=3cff46191e63e7bb
+23,21,indeed,Software Engineer,System Software Engineer,Mid-Level,Hybrid,4,0,,9.49,2026-12-14,https://in.indeed.com/viewjob?jk=248a14b9e30124f7
+24,22,indeed,Software Engineer,Sr Software Engineer - Security,Senior,Remote,1,7,,20.18,2026-12-14,https://in.indeed.com/viewjob?jk=949f842f4bdcc1f3
+25,13,indeed,Software Engineer,"Staff Software Engineer, Backend",Staff/Architect,Hybrid,1,6,,29.21,2026-12-14,https://in.indeed.com/viewjob?jk=8157b5a642ebd8b7
+26,23,indeed,Software Engineer,Staff / Senior Software Engineer- Python,Staff/Architect,On-site,5,9,,22.38,2026-12-14,https://in.indeed.com/viewjob?jk=201b845154b85cd7
+27,12,indeed,Software Engineer,.Net Developer,Mid-Level,On-site,5,10,12.5,13.32,2026-12-14,https://in.indeed.com/viewjob?jk=af1d03634385a3dc
+28,24,indeed,Software Engineer,Software Development Engineer Staff,Staff/Architect,Hybrid,4,4,,25.31,2026-12-14,https://in.indeed.com/viewjob?jk=c600374b8448f10d
+29,25,indeed,Software Engineer,Backend Java Developer,Mid-Level,Remote,5,5,9.0,10.85,2026-12-14,https://in.indeed.com/viewjob?jk=94aed435b70a4aac
+30,26,indeed,Software Engineer,Full Stack Developer(.Net+Angular),Mid-Level,On-site,5,10,12.5,13.65,2026-12-14,https://in.indeed.com/viewjob?jk=d84502d3bbfc4d36
+31,14,indeed,Software Engineer,"Software Engineer, PhD, Early Career, 2027",Mid-Level,On-site,1,5,,22.19,2026-12-14,https://in.indeed.com/viewjob?jk=5bd9b6b341471002
+32,27,indeed,Software Engineer,"Digital Technology Developer, Commerce Platform",Mid-Level,On-site,5,10,,11.23,2026-12-14,https://in.indeed.com/viewjob?jk=1060076688c18425
+33,28,indeed,Software Engineer,Cloud Engineering Specialist,Mid-Level,On-site,1,8,,13.82,2026-12-14,https://in.indeed.com/viewjob?jk=7323f266f39ed5b4
+34,29,indeed,Software Engineer,Senior Integration Software Engineer - Geophysics,Senior,Hybrid,4,8,,19.4,2026-12-14,https://in.indeed.com/viewjob?jk=f583b8b90d53e7b3
+35,30,indeed,Software Engineer,Backend Developer,Mid-Level,On-site,0,10,4.0,7.99,2026-12-13,https://in.indeed.com/viewjob?jk=b6183c09f1f6d96f
+36,5,indeed,Software Engineer,EAD2-JD003 Drive Software Developer,Mid-Level,On-site,5,0,,9.93,2026-12-13,https://in.indeed.com/viewjob?jk=ae2d81a829fceab3
+37,31,indeed,Software Engineer,Software Engineer II,Mid-Level,Hybrid,5,2,,19.02,2026-12-13,https://in.indeed.com/viewjob?jk=c97075aa5191f37d
+38,5,indeed,Software Engineer,"Backend Developer (FastAPI, Python, AWS, MongoDB)",Mid-Level,On-site,5,4,,18.03,2026-12-13,https://in.indeed.com/viewjob?jk=493c8ba63633e3a7
+39,32,indeed,Software Engineer,Software Developer,Mid-Level,On-site,5,8,,13.77,2026-12-13,https://in.indeed.com/viewjob?jk=496e65adb3e5fea5
+40,5,indeed,Software Engineer,Sr. Developer - Python,Senior,On-site,4,3,,18.01,2026-12-13,https://in.indeed.com/viewjob?jk=2e1741200ffc5e7a
+41,33,indeed,Software Engineer,Java Backend Engineer,Mid-Level,On-site,5,5,14.0,13.01,2026-12-12,https://in.indeed.com/viewjob?jk=df1b72c13231419b
+42,34,indeed,Software Engineer,Full Stack AI Engineer,Mid-Level,On-site,0,6,,16.13,2026-12-12,https://in.indeed.com/viewjob?jk=58b25a6fd2419d64
+43,35,indeed,Software Engineer,Software Engineer,Mid-Level,On-site,5,8,,15.59,2026-12-12,https://in.indeed.com/viewjob?jk=048b937450d7ba38
+44,9,indeed,Software Engineer,Software Engineer,Mid-Level,On-site,1,13,,18.78,2026-12-12,https://in.indeed.com/viewjob?jk=26ba70c89d32de47
+45,36,indeed,Software Engineer,Web Developer (WordPress / E-commerce / App Development),Mid-Level,On-site,5,2,3.6,15.77,2026-12-12,https://in.indeed.com/viewjob?jk=ba82969ed7fc3ab9
+46,37,indeed,Software Engineer,Software Engineer,Mid-Level,On-site,2,7,,13.52,2026-12-12,https://in.indeed.com/viewjob?jk=7304256e4d946632
+47,14,indeed,Software Engineer,"Staff Software Engineer, Google Global Infrastructure",Staff/Architect,On-site,1,1,,28.31,2026-12-11,https://in.indeed.com/viewjob?jk=d28af0c8cc66b283
+48,38,indeed,Software Engineer,FullStack Developer (Java and Angular),Mid-Level,On-site,5,3,,17.25,2026-12-11,https://in.indeed.com/viewjob?jk=90f5925d8f3a6747
+49,39,indeed,Software Engineer,Specialist Software Engineer - Bigdata,Mid-Level,On-site,2,3,,16.92,2026-12-11,https://in.indeed.com/viewjob?jk=ba47ab10c122b2ac
+50,40,indeed,Software Engineer,Job Title: Flutter Developer,Mid-Level,On-site,5,2,,12.6,2026-12-11,https://in.indeed.com/viewjob?jk=490137a93d71e331
+51,41,naukri,Software Engineer,Senior Software Engineer,Senior,On-site,1,11,,17.3,2026-12-14,https://www.naukri.com/job-listings-senior-software-engineer-optum-bengaluru-5-to-9-years-141226026614
+52,3,naukri,Software Engineer,Engineer,Mid-Level,On-site,4,0,3.0,11.65,2026-12-14,https://www.naukri.com/job-listings-engineer-quest-global-bengaluru-belagavi-2-to-4-years-141226026576
+53,42,naukri,Software Engineer,FullStack AI Engineer (Exp. in Frontend + Backend + AI is mandatory),Mid-Level,Hybrid,0,12,,14.22,2026-12-14,https://www.naukri.com/job-listings-fullstack-ai-engineer-exp-in-frontend-backend-ai-is-mandatory-damco-solutions-noida-faridabad-bengaluru-4-to-9-years-141226026365
+54,43,naukri,Software Engineer,Front End Developer,Mid-Level,On-site,5,4,17.5,15.94,2026-12-14,https://www.naukri.com/job-listings-front-end-developer-boost-tech-bengaluru-2-to-7-years-120326038238
+55,43,naukri,Software Engineer,Java Developer,Mid-Level,On-site,5,3,17.5,17.04,2026-12-14,https://www.naukri.com/job-listings-java-developer-boost-tech-bengaluru-3-to-8-years-010425018272
+56,41,naukri,Software Engineer,Software Engineer Lead,Lead/Manager,On-site,1,17,,18.88,2026-12-14,https://www.naukri.com/job-listings-software-engineer-lead-optum-chennai-bengaluru-6-to-10-years-141226025921
+57,44,naukri,Software Engineer,Software Development Engineer 1,Mid-Level,On-site,5,12,19.0,17.63,2026-12-14,https://www.naukri.com/job-listings-software-development-engineer-1-talentstream-bengaluru-2-to-5-years-141226025675
+58,45,naukri,Software Engineer,Palantir Developer,Mid-Level,On-site,2,5,,18.23,2026-12-14,https://www.naukri.com/job-listings-palantir-developer-hcltech-noida-pune-bengaluru-7-to-12-years-141226025555
+59,46,naukri,Software Engineer,Program Advisor - US,Mid-Level,On-site,4,0,,11.65,2026-12-14,https://www.naukri.com/job-listings-program-advisor-us-interview-kickstart-bengaluru-1-to-6-years-030626027573
+60,47,naukri,Software Engineer,Fullstack Developer,Mid-Level,Remote,0,20,,13.05,2026-12-14,https://www.naukri.com/job-listings-fullstack-developer-vriba-bengaluru-5-to-10-years-141226025442
+61,48,naukri,Software Engineer,Senior Software Engineer,Senior,On-site,1,1,37.5,30.53,2026-12-14,https://www.naukri.com/job-listings-senior-software-engineer-next-creation-software-bengaluru-8-to-13-years-141226025385
+62,49,naukri,Software Engineer,Duck Creek Billing Architect,Staff/Architect,Hybrid,4,7,37.5,31.24,2026-12-14,https://www.naukri.com/job-listings-duck-creek-billing-architect-manpowergroup-services-india-noida-pune-bengaluru-10-to-20-years-141226025244
+63,50,naukri,Software Engineer,Python Fullstack Developer,Mid-Level,On-site,5,12,,14.13,2026-12-14,https://www.naukri.com/job-listings-python-fullstack-developer-tenarai-technologies-private-limited-noida-pune-bengaluru-6-to-8-years-141226024995
+64,51,naukri,Software Engineer,Software Engineer,Mid-Level,On-site,4,2,,19.43,2026-12-14,https://www.naukri.com/job-listings-software-engineer-rxo-pune-bengaluru-mumbai-all-areas-4-to-6-years-141226024518
+65,52,naukri,Software Engineer,SSE- Full Stack,Mid-Level,On-site,5,5,,18.74,2026-12-14,https://www.naukri.com/job-listings-sse-full-stack-ehireo-global-solutions-bengaluru-4-to-8-years-141226024393
+66,53,naukri,Software Engineer,Api Tester,Mid-Level,On-site,5,12,,14.94,2026-12-14,https://www.naukri.com/job-listings-api-tester-infosys-noida-hyderabad-bengaluru-3-to-8-years-230926037523
+67,53,naukri,Software Engineer,Api Tester @Pan India,Mid-Level,On-site,5,4,,15.13,2026-12-14,https://www.naukri.com/job-listings-api-tester-pan-india-infosys-hyderabad-chennai-bengaluru-5-to-10-years-030426024539
+68,53,naukri,Software Engineer,Api Tester,Mid-Level,On-site,5,10,,11.96,2026-12-14,https://www.naukri.com/job-listings-api-tester-infosys-hyderabad-pune-bengaluru-3-to-8-years-250926034369
+69,54,naukri,Software Engineer,Tracxn - Technical Lead - Business Applications Engineering,Lead/Manager,On-site,4,0,,12.95,2026-12-14,https://www.naukri.com/job-listings-tracxn-technical-lead-business-applications-engineering-tracxn-bengaluru-5-to-8-years-141226023968
+70,55,naukri,Software Engineer,Way4 Payment Switch Tester,Mid-Level,On-site,4,0,,11.65,2026-12-14,https://www.naukri.com/job-listings-way4-switch-tester-expleo-pune-chennai-bengaluru-3-to-8-years-141226023901
+71,56,naukri,Software Engineer,Technical Manager Devops and AI,Lead/Manager,On-site,3,4,,20.81,2026-12-14,https://www.naukri.com/job-listings-technical-manager-devops-and-ai-agiliad-bengaluru-10-to-12-years-141226023836
+72,57,naukri,Software Engineer,Senior Software Engineer,Senior,On-site,5,8,16.5,16.4,2026-12-14,https://www.naukri.com/job-listings-senior-software-engineer-fedwin-technologies-bengaluru-6-to-9-years-141226023736
+73,58,naukri,Software Engineer,Technical Product Manager (Data & AI),Lead/Manager,On-site,0,6,,20.65,2026-12-14,https://www.naukri.com/job-listings-technical-product-manager-data-ai-evnek-bengaluru-12-to-20-years-141226922637
+74,59,naukri,Software Engineer,Senior Software Engineer - Embedded Linux / C++,Senior,On-site,5,2,,18.73,2026-12-14,https://www.naukri.com/job-listings-senior-software-engineer-embedded-linux-c-serendipity-corporate-services-bengaluru-7-to-10-years-141226921830
+75,60,naukri,Software Engineer,Forward Deployed Software Engineer,Mid-Level,On-site,2,2,,19.59,2026-12-14,https://www.naukri.com/job-listings-forward-deployed-software-engineer-kanary-staffing-chennai-bengaluru-6-to-8-years-141226021684
+76,61,naukri,Software Engineer,Data Scientist - Recommendation System,Mid-Level,On-site,2,5,,17.93,2026-12-14,https://www.naukri.com/job-listings-data-scientist-recommendation-system-fractal-analytics-chennai-bengaluru-mumbai-all-areas-7-to-12-years-141226021657
+77,53,naukri,Software Engineer,Java Kafka Developer,Mid-Level,On-site,5,4,,18.57,2026-12-14,https://www.naukri.com/job-listings-java-kafka-developer-infosys-kolkata-hyderabad-bengaluru-5-to-10-years-141226021589
+78,60,naukri,Software Engineer,MLOps  Engineer,Mid-Level,On-site,0,6,,16.94,2026-12-14,https://www.naukri.com/job-listings-mlops-engineer-kanary-staffing-hyderabad-chennai-bengaluru-6-to-10-years-141226021380
+79,62,naukri,Software Engineer,"C2H-SDET Automation Engineer (NodeJS, Javascript, Typescript Python)",Mid-Level,Hybrid,5,6,,16.88,2026-12-14,https://www.naukri.com/job-listings-c2h-sdet-automation-engineer-nodejs-javascript-typescript-python-pi-square-technologies-chennai-bengaluru-5-to-10-years-141226021316
+80,63,naukri,Software Engineer,Java Developer with AI,Mid-Level,On-site,5,7,10.0,17.73,2026-12-14,https://www.naukri.com/job-listings-java-developer-with-ai-the-glove-bangalore-rural-bengaluru-3-to-7-years-141226021197
+81,53,naukri,Software Engineer,LIMS Engineer (LabWare / LabVantage),Mid-Level,On-site,4,4,,18.01,2026-12-14,https://www.naukri.com/job-listings-lims-engineer-labware-labvantage-infosys-hyderabad-bengaluru-mumbai-all-areas-2-to-7-years-041226028964
+82,53,naukri,Software Engineer,LIMS Engineer (LabWare / LabVantage)_Infosys,Mid-Level,On-site,4,4,,18.01,2026-12-14,https://www.naukri.com/job-listings-lims-engineer-labware-labvantage-infosys-infosys-hyderabad-bengaluru-mumbai-all-areas-2-to-7-years-131226004766
+83,53,naukri,Software Engineer,Java Kafka Developer,Mid-Level,On-site,5,13,,16.71,2026-12-14,https://www.naukri.com/job-listings-java-kafka-developer-infosys-bengaluru-delhi-ncr-mumbai-all-areas-5-to-10-years-041226028214
+84,60,naukri,Software Engineer,MLOPS Engineer,Mid-Level,On-site,0,12,,13.61,2026-12-14,https://www.naukri.com/job-listings-mlops-engineer-kanary-staffing-hyderabad-pune-bengaluru-6-to-10-years-141226021123
+85,64,naukri,Software Engineer,Python Software Developer,Mid-Level,On-site,5,4,,17.36,2026-12-14,https://www.naukri.com/job-listings-python-software-developer-everforth-quinnox-bengaluru-mumbai-all-areas-6-to-10-years-141026034048
+86,65,naukri,Software Engineer,Walk-in || Java Developer,Mid-Level,On-site,5,4,,17.56,2026-12-14,https://www.naukri.com/job-listings-java-developer-hexaware-technologies-bengaluru-6-to-9-years-141226020741
+87,66,naukri,Software Engineer,Faculty (Professor) – AI & Data Science,Mid-Level,On-site,4,8,,18.08,2026-12-14,https://www.naukri.com/job-listings-faculty-professor-ai-data-science-mamatha-d-kulkarni-bengaluru-10-to-15-years-141226920720
+88,67,naukri,Software Engineer,BMS Pharma Engineer,Mid-Level,On-site,4,0,19.0,11.65,2026-12-14,https://www.naukri.com/job-listings-bms-pharma-engineer-schneider-electric-pune-bengaluru-5-to-10-years-141226020559
+89,68,naukri,Software Engineer,.NET Full Stack Engineer,Mid-Level,On-site,5,10,,15.37,2026-12-14,https://www.naukri.com/job-listings-net-full-stack-engineer-interviewpanel-bengaluru-5-to-10-years-141226020291
+90,69,naukri,Software Engineer,Insurity Developer,Mid-Level,On-site,5,4,26.25,19.68,2026-12-14,https://www.naukri.com/job-listings-insurity-developer-lib-cap-infotech-pune-chennai-bengaluru-6-to-11-years-181126027172
+91,63,naukri,Software Engineer,Senior Software Engineer,Senior,On-site,5,6,,15.55,2026-12-14,https://www.naukri.com/job-listings-senior-software-engineer-the-glove-bengaluru-5-to-8-years-141226019461
+92,70,naukri,Software Engineer,Python Software Developer,Mid-Level,On-site,2,10,,12.0,2026-12-14,https://www.naukri.com/job-listings-python-software-developer-evoke-hr-bengaluru-5-to-10-years-141226019419
+93,71,naukri,Software Engineer,Senior AI Developer,Senior,Hybrid,0,9,,18.16,2026-12-14,https://www.naukri.com/job-listings-senior-ai-developer-albemarle-corporation-bengaluru-5-to-8-years-141226019415
+94,72,naukri,Software Engineer,Software Engineer,Mid-Level,Hybrid,5,2,,15.15,2026-12-14,https://www.naukri.com/job-listings-software-engineer-persistent-bengaluru-5-to-8-years-141226019270
+95,73,naukri,Software Engineer,Agentic AI Architect,Staff/Architect,On-site,0,7,,24.53,2026-12-14,https://www.naukri.com/job-listings-agentic-ai-architect-trh-consultancy-services-bengaluru-9-to-14-years-141226918932
+96,73,naukri,Software Engineer,Java GCP Full Stack Engineer,Mid-Level,On-site,5,5,,16.74,2026-12-14,https://www.naukri.com/job-listings-java-gcp-full-stack-engineer-trh-consultancy-services-bengaluru-7-to-12-years-141226918917
+97,74,naukri,Software Engineer,Director of Software Engineering (GCP),Staff/Architect,On-site,4,3,,23.89,2026-12-14,https://www.naukri.com/job-listings-director-of-software-engineering-gcp-neo-aid-solution-bengaluru-17-to-26-years-101226018487
+98,75,naukri,Software Engineer,Artificial Intelligence Architect,Staff/Architect,On-site,0,4,,23.24,2026-12-14,https://www.naukri.com/job-listings-artificial-intelligence-architect-peoplexm-technologies-bengaluru-10-to-12-years-141226018863
+99,76,naukri,Software Engineer,Senior Software Engineer Baseboard Management Controller,Senior,On-site,4,3,,17.45,2026-12-14,https://www.naukri.com/job-listings-senior-software-engineer-baseboard-management-controller-arm-embedded-technologies-bengaluru-5-to-10-years-141226018811
+100,77,naukri,Software Engineer,Maths Instructor,Mid-Level,On-site,4,1,,21.7,2026-12-14,https://www.naukri.com/job-listings-maths-instructor-nxtwave-disruptive-technologies-mangaluru-bengaluru-0-to-5-years-141226018757
+101,78,indeed,Full Stack Developer,Aws Developer,Mid-Level,On-site,5,5,22.5,18.52,2026-12-14,https://in.indeed.com/viewjob?jk=23071468fc5ca383
+102,79,indeed,Full Stack Developer,Solution Builder (Technical Builder) - BLR,Mid-Level,On-site,0,7,,16.07,2026-12-14,https://in.indeed.com/viewjob?jk=20960eb65f353f96
+103,80,indeed,Full Stack Developer,Lead Member of Technical Staff- Full Stack,Staff/Architect,Remote,5,7,,25.41,2026-12-11,https://in.indeed.com/viewjob?jk=a431c6944124649b
+104,81,indeed,Full Stack Developer,Lead Software Engineer,Lead/Manager,On-site,0,12,,16.66,2026-12-11,https://in.indeed.com/viewjob?jk=e4edee24d066b7da
+105,80,indeed,Full Stack Developer,Senior Member of Technical Staff- Back End,Staff/Architect,Hybrid,5,5,,27.14,2026-12-11,https://in.indeed.com/viewjob?jk=a8e999ce2e86b3bf
+106,80,indeed,Full Stack Developer,Senior Member of Technical Staff- Front End,Staff/Architect,Hybrid,5,5,,27.14,2026-12-11,https://in.indeed.com/viewjob?jk=ab21fc5fe705a8db
+107,82,indeed,Full Stack Developer,Senior Software Engineer-AI Solution Developer (Data Engineer + AI),Senior,On-site,5,2,,18.73,2026-12-11,https://in.indeed.com/viewjob?jk=5dd9e5ad1af262a8
+108,83,indeed,Full Stack Developer,Manager,Lead/Manager,Hybrid,0,17,,18.98,2026-12-11,https://in.indeed.com/viewjob?jk=8b21243676640b65
+109,84,naukri,Full Stack Developer,Lien Specialist,Mid-Level,Remote,4,0,4.25,6.25,2026-12-14,https://www.naukri.com/job-listings-lien-specialist-altisource-bengaluru-2-to-7-years-141226026182
+110,61,naukri,Full Stack Developer,Full,Mid-Level,On-site,0,10,,13.82,2026-12-14,https://www.naukri.com/job-listings-full-fractal-analytics-pune-bengaluru-delhi-ncr-5-to-9-years-141226025904
+111,85,naukri,Full Stack Developer,Java Full stack Engineer,Mid-Level,Remote,5,6,,15.33,2026-12-14,https://www.naukri.com/job-listings-java-full-stack-engineer-conoscenza-technology-solutions-bengaluru-5-to-10-years-141226025725
+112,86,naukri,Full Stack Developer,Senior .Net Developer,Senior,Remote,5,2,,18.54,2026-12-14,https://www.naukri.com/job-listings-senior-net-developer-innova-solutions-noida-hyderabad-bengaluru-8-to-13-years-090426012824
+113,87,naukri,Full Stack Developer,Work From Home | Data Entry Operator,Junior,Remote,4,0,6.0,7.13,2026-12-14,https://www.naukri.com/job-listings-work-from-home-data-entry-operator-undisclosed-recruiter-hyderabad-bengaluru-mumbai-all-areas-0-to-4-years-021226018959
+114,59,naukri,Full Stack Developer,Senior Java Backend Developer -Vibe Coding,Senior,On-site,5,6,,19.93,2026-12-14,https://www.naukri.com/job-listings-senior-java-backend-developer-vibe-coding-serendipity-corporate-services-bengaluru-7-to-12-years-141226922624
+115,45,naukri,Full Stack Developer,Technical Specialist HCL Tech Hiring | Face-to-Face Interview Drive,Mid-Level,On-site,5,7,,15.12,2026-12-14,https://www.naukri.com/job-listings-technical-specialist-hcl-tech-hiring-face-to-face-interview-drive-hcltech-hyderabad-chennai-bengaluru-7-to-11-years-141226021875
+116,59,naukri,Full Stack Developer,Senior Salesforce Developer,Senior,On-site,4,3,,15.99,2026-12-14,https://www.naukri.com/job-listings-senior-salesforce-developer-serendipity-corporate-services-bengaluru-7-to-12-years-141226921744
+117,88,naukri,Full Stack Developer,IT Full Stack Developer,Mid-Level,On-site,5,4,9.0,13.33,2026-12-14,https://www.naukri.com/job-listings-it-full-stack-developer-orient-exchange-and-financial-services-bengaluru-1-to-3-years-141226021391
+118,89,naukri,Full Stack Developer,Mendix Developer,Mid-Level,On-site,5,2,,18.2,2026-12-14,https://www.naukri.com/job-listings-mendix-developer-careernet-pune-chennai-bengaluru-10-to-13-years-141226020728
+119,69,naukri,Full Stack Developer,React JS+ Next JS Developer,Mid-Level,On-site,5,3,18.75,14.33,2026-12-14,https://www.naukri.com/job-listings-react-js-next-js-developer-lib-cap-infotech-kolkata-pune-bengaluru-6-to-11-years-270126028339
+120,69,naukri,Full Stack Developer,Java React Full stack Developer _6-11 Yrs,Mid-Level,On-site,5,6,18.75,15.8,2026-12-14,https://www.naukri.com/job-listings-java-react-full-stack-developer-6-11-yrs-lib-cap-infotech-pune-chennai-bengaluru-6-to-11-years-051225033592
+121,59,naukri,Full Stack Developer,Senior Salesforce Developer,Senior,On-site,4,1,,19.62,2026-12-14,https://www.naukri.com/job-listings-senior-salesforce-developer-serendipity-corporate-services-bengaluru-7-to-12-years-141226918927
+122,73,naukri,Full Stack Developer,Java Full Stack Developer,Mid-Level,On-site,5,3,,16.93,2026-12-14,https://www.naukri.com/job-listings-java-full-stack-developer-trh-consultancy-services-bengaluru-7-to-12-years-141226918925
+123,90,naukri,Full Stack Developer,ServiceNow Developer,Mid-Level,On-site,4,2,,17.47,2026-12-14,https://www.naukri.com/job-listings-servicenow-developer-reve-cloud-inc-bengaluru-6-to-11-years-141226918897
+124,91,naukri,Full Stack Developer,Senior Software Engineer,Senior,On-site,5,4,,16.5,2026-12-14,https://www.naukri.com/job-listings-senior-software-engineer-echidna-software-bengaluru-6-to-8-years-141226018710
+125,92,naukri,Full Stack Developer,Java Full Stack Developer,Mid-Level,On-site,5,12,20.0,18.38,2026-12-14,https://www.naukri.com/job-listings-java-full-stack-developer-pride-global-bengaluru-9-to-14-years-141226018659
+126,93,indeed,Data Engineer,Associate Data Engineer,Mid-Level,On-site,2,8,,19.2,2026-12-14,https://in.indeed.com/viewjob?jk=7b8b103f40e80cce
+127,93,indeed,Data Engineer,Data Engineer,Mid-Level,On-site,2,9,,14.31,2026-12-14,https://in.indeed.com/viewjob?jk=2006c2faef8c8729
+128,94,indeed,Data Engineer,Junior Technical Data Engineer,Junior,On-site,4,1,,21.65,2026-12-14,https://in.indeed.com/viewjob?jk=94e669ff98265dd4
+129,95,indeed,Data Engineer,Data Engineer,Mid-Level,On-site,4,0,,11.65,2026-12-14,https://in.indeed.com/viewjob?jk=895fa877a0fab94e
+130,93,indeed,Data Engineer,Senior Data Engineer,Senior,On-site,2,8,,19.29,2026-12-14,https://in.indeed.com/viewjob?jk=2c686190ee184a33
+131,45,indeed,Data Engineer,Sr Administrator (Support & Operations),Senior,On-site,1,7,,20.09,2026-12-14,https://in.indeed.com/viewjob?jk=06485d2cccdad961
+132,45,indeed,Data Engineer,Administrator (Support & Operations),Mid-Level,Remote,2,6,,13.25,2026-12-14,https://in.indeed.com/viewjob?jk=1a333cb5a974e76d
+133,96,indeed,Data Engineer,GCP & Databricks,Mid-Level,On-site,2,6,15.0,16.96,2026-12-14,https://in.indeed.com/viewjob?jk=ebc65340b83aa570
+134,97,indeed,Data Engineer,Senior Data Engineer,Senior,Remote,2,5,,17.89,2026-12-14,https://in.indeed.com/viewjob?jk=4414e9f401975365
+135,98,indeed,Data Engineer,Business Analyst,Mid-Level,On-site,2,7,11.25,12.71,2026-12-14,https://in.indeed.com/viewjob?jk=580f03c453d8a553
+136,9,indeed,Data Engineer,Customer Success Engineer,Mid-Level,On-site,1,2,,22.9,2026-12-14,https://in.indeed.com/viewjob?jk=e81fecd5d984d9a7
+137,99,indeed,Data Engineer,Business Analyst,Mid-Level,On-site,2,9,,14.14,2026-12-14,https://in.indeed.com/viewjob?jk=ba4a876d76795be3
+138,100,indeed,Data Engineer,Senior Data Architect,Staff/Architect,On-site,2,10,,25.2,2026-12-14,https://in.indeed.com/viewjob?jk=00ca51ba154c6711
+139,101,indeed,Data Engineer,AI & Cybersecurity Automation Engineer,Mid-Level,On-site,0,8,,14.13,2026-12-14,https://in.indeed.com/viewjob?jk=82250fe1731206a0
+140,9,indeed,Data Engineer,Customer Success Engineer,Mid-Level,On-site,1,2,,22.9,2026-12-14,https://in.indeed.com/viewjob?jk=df7d39a805745365
+141,102,indeed,Data Engineer,Test Data Management Analyst,Mid-Level,On-site,2,7,,12.03,2026-12-14,https://in.indeed.com/viewjob?jk=46928d6fdd276009
+142,98,indeed,Data Engineer,Snowflake Tech Lead,Lead/Manager,On-site,2,13,15.5,15.69,2026-12-14,https://in.indeed.com/viewjob?jk=3d0851b5dfc654c6
+143,11,indeed,Data Engineer,Senior Data Modeller,Senior,On-site,2,7,,18.54,2026-12-14,https://in.indeed.com/viewjob?jk=1ed9096ea6963be0
+144,14,indeed,Data Engineer,"Program Manager II, Business Systems, Google Cloud",Lead/Manager,On-site,1,7,,23.2,2026-12-14,https://in.indeed.com/viewjob?jk=c9209a39ffa17382
+145,24,indeed,Data Engineer,Senior Staff Engineer - Network Telemetry & Data Platforms,Staff/Architect,Hybrid,2,7,,28.05,2026-12-14,https://in.indeed.com/viewjob?jk=df63d98e1c6027d9
+146,103,indeed,Data Engineer,SAP Logistics Technical Analyst,Mid-Level,Hybrid,4,0,,9.49,2026-12-14,https://in.indeed.com/viewjob?jk=c5f016cedec4276f
+147,45,indeed,Data Engineer,Sr Engineer (Support & Operations),Senior,On-site,4,1,,23.33,2026-12-14,https://in.indeed.com/viewjob?jk=8e68fb008557e944
+148,104,indeed,Data Engineer,Staff AI Engineer,Staff/Architect,On-site,0,20,,25.18,2026-12-14,https://in.indeed.com/viewjob?jk=cc52996a12569008
+149,105,indeed,Data Engineer,Data Scientist,Mid-Level,Remote,0,8,16.0,15.11,2026-12-13,https://in.indeed.com/viewjob?jk=f18a2980fecaffb9
+150,106,indeed,Data Engineer,Specialist - Data Engineer ||,Mid-Level,Remote,2,11,,13.76,2026-12-13,https://in.indeed.com/viewjob?jk=9272105bdf6381f3
+151,5,indeed,Data Engineer,Machine Learning Engineer,Mid-Level,On-site,4,5,,16.23,2026-12-13,https://in.indeed.com/viewjob?jk=512c55b3409fc447
+152,106,indeed,Data Engineer,Specialist - Data Engineering,Mid-Level,On-site,4,2,,19.29,2026-12-13,https://in.indeed.com/viewjob?jk=99809417533c218c
+153,9,indeed,Data Engineer,Cloud Engineer,Mid-Level,Hybrid,1,13,,16.56,2026-12-13,https://in.indeed.com/viewjob?jk=880305cd44a3da9a
+154,107,indeed,Data Engineer,Qlik Sense Developer,Mid-Level,On-site,2,8,,14.64,2026-12-13,https://in.indeed.com/viewjob?jk=ec1a335f9564026c
+155,107,indeed,Data Engineer,Sr. Tableau Developer,Senior,On-site,2,7,12.8,15.3,2026-12-13,https://in.indeed.com/viewjob?jk=78bf5a5b4f6b2b3e
+156,9,indeed,Data Engineer,Data Engineer,Mid-Level,Hybrid,2,1,,20.05,2026-12-12,https://in.indeed.com/viewjob?jk=81cb6956fc9786ac
+157,108,indeed,Data Engineer,Senior Delivery AI Data Engineer,Senior,Hybrid,2,16,,16.36,2026-12-12,https://in.indeed.com/viewjob?jk=024f8d689321555f
+158,109,indeed,Data Engineer,Lead UI Engineer,Lead/Manager,On-site,5,14,,17.83,2026-12-12,https://in.indeed.com/viewjob?jk=919f9f5817364564
+159,110,indeed,Data Engineer,Sr Engineer,Senior,On-site,4,1,,23.33,2026-12-12,https://in.indeed.com/viewjob?jk=276c9ff2242ae5fb
+160,111,indeed,Data Engineer,Senior Ab Initio / Snowflake Engineer,Senior,On-site,2,6,23.5,21.69,2026-12-12,https://in.indeed.com/viewjob?jk=7cb7e20672473db3
+161,112,indeed,Data Engineer,Data Engineer,Mid-Level,On-site,2,8,,15.21,2026-12-11,https://in.indeed.com/viewjob?jk=e7a3349e5b9dbb75
+162,113,indeed,Data Engineer,Data Engineer (Charter-Cartesian),Mid-Level,On-site,2,9,,11.86,2026-12-11,https://in.indeed.com/viewjob?jk=ac362133d2a17fac
+163,114,indeed,Data Engineer,Senior Site Reliability Engineer – Backup and Data Protection,Senior,Hybrid,1,2,,22.66,2026-12-11,https://in.indeed.com/viewjob?jk=6d2ada0279da2838
+164,115,indeed,Data Engineer,Information Systems Engineer 3,Senior,On-site,4,0,,15.95,2026-12-11,https://in.indeed.com/viewjob?jk=1ddec7f4fc3d0c4d
+165,116,indeed,Data Engineer,Senior Data Engineer,Senior,On-site,2,11,,18.16,2026-12-11,https://in.indeed.com/viewjob?jk=8fea3512b7e473d9
+166,117,indeed,Data Engineer,Lead Data Platforms Engineer,Lead/Manager,Remote,1,8,,19.6,2026-12-11,https://in.indeed.com/viewjob?jk=dc263169101a2265
+167,118,naukri,Data Engineer,SAP CFIN Consultant,Mid-Level,On-site,4,0,,11.65,2026-12-14,https://www.naukri.com/job-listings-sap-cfin-consultant-capgemini-mumbai-pune-bengaluru-4-to-8-years-141226026445
+168,119,naukri,Data Engineer,"Manager, ERP Financial Systems and Integration (SAP or Oracle)",Lead/Manager,On-site,4,1,,23.33,2026-12-14,https://www.naukri.com/job-listings-manager-erp-financial-systems-and-integration-sap-or-oracle-aanseacore-bengaluru-10-to-15-years-141226025645
+169,61,naukri,Data Engineer,Azure,Mid-Level,On-site,2,7,,14.75,2026-12-14,https://www.naukri.com/job-listings-azure-fractal-analytics-bengaluru-6-to-9-years-141226025610
+170,120,naukri,Data Engineer,Anaplan Consultant,Mid-Level,Hybrid,4,0,,9.49,2026-12-14,https://www.naukri.com/job-listings-anaplan-consultant-xforia-technologies-pune-bangalore-rural-gurugram-4-to-9-years-141226025485
+171,121,naukri,Data Engineer,Sap PPQM Consultant,Mid-Level,On-site,4,0,,11.65,2026-12-14,https://www.naukri.com/job-listings-sap-ppqm-consultant-pwc-india-hyderabad-bengaluru-4-to-8-years-141226025175
+172,122,naukri,Data Engineer,Senior Data Quality Engineer (ETL/Bigdata Testing),Senior,On-site,2,4,,18.89,2026-12-14,https://www.naukri.com/job-listings-senior-data-quality-engineer-etl-bigdata-testing-epam-systems-bengaluru-5-to-10-years-141226024933
+173,123,naukri,Data Engineer,Snowflake Developer / Data Engineer,Mid-Level,On-site,2,4,22.5,20.12,2026-12-14,https://www.naukri.com/job-listings-snowflake-developer-data-engineer-procyon-technostructure-bengaluru-5-to-10-years-141226024891
+174,49,naukri,Data Engineer,Job Opportunity || Data Science Architect || Bangalore || Fulltime,Staff/Architect,On-site,2,10,,22.85,2026-12-14,https://www.naukri.com/job-listings-opportunity-data-science-architect-bangalore-fulltime-manpowergroup-services-india-bengaluru-12-to-20-years-141226024510
+175,53,naukri,Data Engineer,Etl Tester,Mid-Level,On-site,2,11,,14.58,2026-12-14,https://www.naukri.com/job-listings-etl-tester-infosys-hyderabad-pune-bengaluru-3-to-8-years-180926037442
+176,124,naukri,Data Engineer,Data Architect,Staff/Architect,On-site,2,5,,25.2,2026-12-14,https://www.naukri.com/job-listings-data-architect-hucon-solutions-hyderabad-chennai-bengaluru-9-to-14-years-141226023958
+177,125,naukri,Data Engineer,Gcp Data Engineer,Mid-Level,On-site,2,4,,18.24,2026-12-14,https://www.naukri.com/job-listings-gcp-data-engineer-tekskills-bengaluru-5-to-10-years-141226022869
+178,126,naukri,Data Engineer,Azure Data Engineer,Mid-Level,On-site,2,3,37.5,15.63,2026-12-14,https://www.naukri.com/job-listings-azure-data-engineer-luminite-services-hyderabad-pune-chennai-bengaluru-mumbai-all-areas-6-to-10-years-141226021576
+179,127,naukri,Data Engineer,Senior Power Bi Developer,Senior,On-site,2,5,22.5,19.61,2026-12-14,https://www.naukri.com/job-listings-senior-power-bi-developer-shell-infotech-gurugram-bengaluru-10-to-15-years-141226021435
+180,124,naukri,Data Engineer,"GCP Lead Data Engineer ( Bigquery,Cloud Dataflow,)",Lead/Manager,On-site,2,2,,21.69,2026-12-14,https://www.naukri.com/job-listings-gcp-lead-data-engineer-bigquery-cloud-dataflow-hucon-solutions-hyderabad-chennai-bengaluru-6-to-11-years-121125033128
+181,53,naukri,Data Engineer,Workday Adaptive Planning & Integrations Specialist,Mid-Level,On-site,4,1,,19.38,2026-12-14,https://www.naukri.com/job-listings-workday-adaptive-planning-integrations-specialist-infosys-chennai-bengaluru-3-to-5-years-141226021214
+182,53,naukri,Data Engineer,Gen AI,Mid-Level,On-site,0,8,,14.8,2026-12-14,https://www.naukri.com/job-listings-gen-ai-infosys-hyderabad-bengaluru-mumbai-all-areas-5-to-10-years-231126006122
+183,53,naukri,Data Engineer,Gen AI,Mid-Level,On-site,0,4,,15.68,2026-12-14,https://www.naukri.com/job-listings-gen-ai-infosys-chennai-bengaluru-mumbai-all-areas-2-to-5-years-290826009069
+184,53,naukri,Data Engineer,Gen AI,Mid-Level,On-site,0,5,,14.77,2026-12-14,https://www.naukri.com/job-listings-gen-ai-infosys-hyderabad-bengaluru-mumbai-all-areas-5-to-9-years-290826009129
+185,53,naukri,Data Engineer,AVEVA PI,Mid-Level,On-site,4,4,,17.08,2026-12-14,https://www.naukri.com/job-listings-aveva-pi-infosys-bengaluru-delhi-ncr-mumbai-all-areas-5-to-10-years-041226028777
+186,128,naukri,Data Engineer,Big Data scala,Mid-Level,On-site,4,0,,11.65,2026-12-14,https://www.naukri.com/job-listings-big-data-scala-hallmark-systems-pune-chennai-bengaluru-7-to-12-years-141226021151
+187,129,naukri,Data Engineer,Manager,Lead/Manager,On-site,0,8,27.5,23.04,2026-12-14,https://www.naukri.com/job-listings-manager-virtuoso-staffing-solutions-kolkata-gurugram-bengaluru-7-to-11-years-141226020831
+188,124,naukri,Data Engineer,Senior Azure Cloud Database Administrator,Senior,Hybrid,2,5,,19.86,2026-12-14,https://www.naukri.com/job-listings-senior-azure-cloud-database-administrator-hucon-solutions-bengaluru-15-to-22-years-241025011440
+189,130,naukri,Data Engineer,Etl Tester,Mid-Level,On-site,2,7,14.0,14.94,2026-12-14,https://www.naukri.com/job-listings-etl-tester-deloitte-shared-services-india-bengaluru-12-to-16-years-141226019979
+190,69,naukri,Data Engineer,Temenos Data Hub  4-12 Yrs,Senior,On-site,4,0,27.5,15.95,2026-12-14,https://www.naukri.com/job-listings-temenos-data-hub-4-12-yrs-lib-cap-infotech-chennai-bengaluru-5-to-10-years-141126006980
+191,131,naukri,Data Engineer,SmartStream TLM Developer,Mid-Level,On-site,4,0,,11.65,2026-12-14,https://www.naukri.com/job-listings-smartstream-tlm-developer-maveric-bengaluru-5-to-10-years-250926004029
+192,68,naukri,Data Engineer,Data Engineer Staff,Staff/Architect,On-site,2,5,,25.06,2026-12-14,https://www.naukri.com/job-listings-data-engineer-staff-interviewpanel-bengaluru-9-to-14-years-141226019516
+193,63,naukri,Data Engineer,CLoud Data lead,Lead/Manager,On-site,2,3,,20.44,2026-12-14,https://www.naukri.com/job-listings-cloud-data-lead-the-glove-hyderabad-bengaluru-mumbai-all-areas-12-to-16-years-141226019041
+194,132,naukri,Data Engineer,Data Engineer,Mid-Level,On-site,2,5,,18.76,2026-12-14,https://www.naukri.com/job-listings-data-engineer-altimetrik-bengaluru-6-to-10-years-091226022449
+195,62,naukri,Data Engineer,Oracle Epm Consultant,Mid-Level,On-site,2,0,,10.09,2026-12-14,https://www.naukri.com/job-listings-oracle-epm-consultant-pi-square-technologies-hyderabad-pune-bengaluru-8-to-13-years-141226018465
+196,133,naukri,Data Engineer,Sr. Snowflake Exper,Senior,Hybrid,4,2,,19.99,2026-12-14,https://www.naukri.com/job-listings-sr-snowflake-exper-ntt-data-inc-gurugram-bengaluru-12-to-22-years-141226018458
+197,134,naukri,Data Engineer,"Director, AI Platform, Architecture & Governance",Staff/Architect,On-site,0,4,,26.13,2026-12-14,https://www.naukri.com/job-listings-director-ai-platform-architecture-governance-onity-group-pune-bengaluru-mumbai-all-areas-15-to-20-years-141226018193
+198,135,naukri,Data Engineer,Senior Data Center Network Engineer (EVPN-VXLAN / BGP / Spine-Leaf),Senior,On-site,4,3,21.5,19.25,2026-12-14,https://www.naukri.com/job-listings-senior-data-center-network-engineer-evpn-vxlan-bgp-spine-leaf-astreya-bengaluru-8-to-12-years-031126000309
+199,136,naukri,Data Engineer,Technical Manager Databricks,Lead/Manager,On-site,2,7,,21.15,2026-12-14,https://www.naukri.com/job-listings-technical-manager-databricks-pwc-acceleration-center-india-hyderabad-bengaluru-10-to-15-years-030926029811
+200,59,naukri,Data Engineer,Senior ML Engineer,Senior,On-site,2,11,,19.78,2026-12-14,https://www.naukri.com/job-listings-senior-ml-engineer-serendipity-corporate-services-bengaluru-5-to-7-years-141226916287
+201,59,naukri,Data Engineer,Azure DevOps Engineer,Mid-Level,On-site,1,8,,17.24,2026-12-14,https://www.naukri.com/job-listings-azure-devops-engineer-serendipity-corporate-services-mumbai-pune-bengaluru-4-to-8-years-141226916239
+202,59,naukri,Data Engineer,Tech Lead - ML Engineering,Lead/Manager,On-site,2,11,,20.32,2026-12-14,https://www.naukri.com/job-listings-tech-lead-ml-engineering-serendipity-corporate-services-bengaluru-6-to-11-years-141226916237
+203,89,naukri,Data Engineer,Snowflake Data Engineer,Mid-Level,On-site,2,6,,13.16,2026-12-14,https://www.naukri.com/job-listings-snowflake-data-engineer-careernet-bengaluru-5-to-8-years-141226015492
+204,134,naukri,Data Engineer,"Director, AI Platform, Architecture & Governance",Staff/Architect,On-site,0,4,,26.13,2026-12-14,https://www.naukri.com/job-listings-director-ai-platform-architecture-governance-onity-group-pune-bengaluru-mumbai-all-areas-15-to-20-years-141226015343
+205,137,naukri,Data Engineer,"Data Ops Egr- Python,Snowflake,ETL, DBT, AWSTerraform - Nightshift",Mid-Level,On-site,2,10,,14.27,2026-12-14,https://www.naukri.com/job-listings-data-ops-egr-python-snowflake-etl-dbt-awsterraform-nightshift-mastek-bengaluru-9-to-14-years-260826014405
+206,138,naukri,Data Engineer,Lead Data Engineer Databricks,Lead/Manager,On-site,2,7,,19.45,2026-12-14,https://www.naukri.com/job-listings-lead-data-engineer-databricks-themathcompany-bengaluru-8-to-12-years-141226014897
+207,139,naukri,Data Engineer,Technical Architect / Manager / Lead - DBMS,Staff/Architect,On-site,4,6,,23.56,2026-12-14,https://www.naukri.com/job-listings-technical-architect-manager-lead-dbms-benovymed-healthcare-bengaluru-7-to-10-years-141226914479
+208,140,naukri,Data Engineer,Cloud & Infrastructure Security Architect,Staff/Architect,Hybrid,1,13,,25.28,2026-12-14,https://www.naukri.com/job-listings-cloud-infrastructure-security-architect-tiger-analytics-india-consulting-private-limited-hyderabad-chennai-bengaluru-13-to-20-years-141226013954
+209,141,naukri,Data Engineer,"Consultant, Data Quality Analytics",Mid-Level,On-site,2,1,,19.69,2026-12-14,https://www.naukri.com/job-listings-consultant-data-quality-analytics-dell-technologies-bengaluru-12-to-15-years-141226013199
+210,142,naukri,Data Engineer,Data Engineer,Mid-Level,On-site,2,8,20.0,17.05,2026-12-14,https://www.naukri.com/job-listings-data-engineer-varite-bengaluru-5-to-8-years-141226013137
+211,97,indeed,Data Scientist,Data Scientist,Mid-Level,Remote,4,5,,17.35,2026-12-14,https://in.indeed.com/viewjob?jk=4c3d06c98129605c
+212,143,indeed,Data Scientist,AI/ML Engineer,Mid-Level,On-site,0,9,12.0,13.98,2026-12-14,https://in.indeed.com/viewjob?jk=c7596f9c3787bc52
+213,144,indeed,Data Scientist,Sr Data Scientist,Senior,Hybrid,4,0,,14.68,2026-12-14,https://in.indeed.com/viewjob?jk=41a4ea91638e395e
+214,145,indeed,Data Scientist,Senior AI Engineer,Senior,Hybrid,0,4,,20.4,2026-12-14,https://in.indeed.com/viewjob?jk=e18a23b2aa3d3fca
+215,146,indeed,Data Scientist,Oracle AI Developer,Mid-Level,Remote,0,8,22.0,14.38,2026-12-14,https://in.indeed.com/viewjob?jk=05202e6176c080fb
+216,147,indeed,Data Scientist,Oracle AI Developer,Mid-Level,Remote,0,8,19.5,14.38,2026-12-14,https://in.indeed.com/viewjob?jk=1a47bb55f9890a39
+217,148,indeed,Data Scientist,Oracle AI Developer,Mid-Level,Remote,0,8,10.0,14.38,2026-12-14,https://in.indeed.com/viewjob?jk=1fe2ce8b0047652f
+218,41,indeed,Data Scientist,Lead AI/ML Engineer,Lead/Manager,On-site,0,16,,18.75,2026-12-14,https://in.indeed.com/viewjob?jk=30196c111fbf81c3
+219,149,indeed,Data Scientist,"AI Engineer, AI FDE",Mid-Level,Remote,0,10,,16.48,2026-12-14,https://in.indeed.com/viewjob?jk=5fa4657c3aa7935f
+220,24,indeed,Data Scientist,Principal Product Manager - Conversational AI,Staff/Architect,Hybrid,0,1,,26.75,2026-12-14,https://in.indeed.com/viewjob?jk=dacc75bcd5578642
+221,79,indeed,Data Scientist,AI/ML Technical Architect/Senior Technical Architect,Staff/Architect,On-site,0,11,,24.58,2026-12-14,https://in.indeed.com/viewjob?jk=6a02039673c62199
+222,150,indeed,Data Scientist,AI Engineer,Mid-Level,On-site,0,15,,14.33,2026-12-12,https://in.indeed.com/viewjob?jk=348f1cb7b93e431d
+223,151,indeed,Data Scientist,AI/ML Engineer (5+years),Mid-Level,On-site,0,15,9.06,14.23,2026-12-12,https://in.indeed.com/viewjob?jk=8c6bf722f9f04353
+224,151,indeed,Data Scientist,AI/ML Engineer Lead (8 + years),Lead/Manager,Hybrid,0,11,13.36,15.63,2026-12-12,https://in.indeed.com/viewjob?jk=2b47afd176d14f77
+225,150,indeed,Data Scientist,Staff AI Engineer,Staff/Architect,On-site,0,13,,22.87,2026-12-12,https://in.indeed.com/viewjob?jk=f8fc64d8879a2b20
+226,152,indeed,Data Scientist,TTT-Data Scientist-Tax Senior,Senior,On-site,0,6,,18.79,2026-12-11,https://in.indeed.com/viewjob?jk=f5c0b19c5b35bfa9
+227,153,naukri,Data Scientist,Data Scientist (Experience in Traditional Machine Learning)_Bangalore,Mid-Level,On-site,0,9,21.0,17.72,2026-12-14,https://www.naukri.com/job-listings-data-scientist-experience-in-traditional-machine-learning-bangalore-adecco-india-bengaluru-2-to-5-years-141226026602
+228,154,naukri,Data Scientist,Business Analyst,Mid-Level,On-site,4,2,,19.43,2026-12-14,https://www.naukri.com/job-listings-business-analyst-photon-bengaluru-4-to-8-years-141226025999
+229,108,naukri,Data Scientist,Delivery AI Scientist,Mid-Level,On-site,0,3,7.5,14.66,2026-12-14,https://www.naukri.com/job-listings-delivery-ai-scientist-boston-consulting-group-gurugram-bengaluru-2-to-3-years-141226025714
+230,155,naukri,Data Scientist,"Data Scientist- NLP, CV, Gen AI",Mid-Level,On-site,0,2,,16.92,2026-12-14,https://www.naukri.com/job-listings-data-scientist-nlp-cv-gen-ai-novotree-minds-consulting-bengaluru-mumbai-all-areas-2-to-7-years-011226020686
+231,53,naukri,Data Scientist,GEN AI,Mid-Level,On-site,0,13,,14.9,2026-12-14,https://www.naukri.com/job-listings-gen-ai-infosys-chennai-bengaluru-mumbai-all-areas-2-to-7-years-250626039646
+232,53,naukri,Data Scientist,"Generative AI, Rag, Python",Mid-Level,On-site,0,3,,14.19,2026-12-14,https://www.naukri.com/job-listings-generative-ai-rag-python-infosys-bengaluru-mumbai-all-areas-5-to-10-years-261026027906
+233,69,naukri,Data Scientist,Business Analyst Cards issuing Domain 6 To 12 Yrs,Mid-Level,On-site,4,1,24.0,21.94,2026-12-14,https://www.naukri.com/job-listings-business-analyst-cards-issuing-domain-6-to-12-yrs-lib-cap-infotech-pune-chennai-bengaluru-6-to-11-years-280726035918
+234,69,naukri,Data Scientist,Murex Business Analyst _FO,Mid-Level,On-site,4,0,30.0,11.65,2026-12-14,https://www.naukri.com/job-listings-murex-business-analyst-fo-lib-cap-infotech-gurugram-chennai-bengaluru-8-to-12-years-250125008010
+235,156,naukri,Data Scientist,Senior Data Scientist,Senior,On-site,2,4,,18.74,2026-12-14,https://www.naukri.com/job-listings-senior-data-scientist-automation-anywhere-bengaluru-4-to-7-years-141226019984
+236,155,naukri,Data Scientist,Lead Data Scientist-Gen AI,Lead/Manager,On-site,0,6,,21.16,2026-12-14,https://www.naukri.com/job-listings-lead-data-scientist-gen-ai-novotree-minds-consulting-mumbai-bengaluru-8-to-12-years-141226018214
+237,157,naukri,Data Scientist,Senior Data Scientist Consultant,Senior,Hybrid,0,4,20.0,19.7,2026-12-14,https://www.naukri.com/job-listings-senior-data-scientist-consultant-molecular-connections-bengaluru-5-to-6-years-141226013536
+238,158,naukri,Data Scientist,Data Engineer-Microsoft Azure Data Services,Mid-Level,On-site,2,8,,17.68,2026-12-14,https://www.naukri.com/job-listings-data-engineer-microsoft-azure-data-services-nr-consulting-bengaluru-5-to-10-years-141226012902
+239,159,naukri,Data Scientist,Azure Data Engineer,Mid-Level,On-site,2,4,,16.21,2026-12-14,https://www.naukri.com/job-listings-azure-data-engineer-tata-consultancy-services-hyderabad-chennai-bengaluru-8-to-10-years-081226053363
+240,160,indeed,Data Analyst,Service Master Data Analyst - (FTC 12 Months),Mid-Level,On-site,4,1,,17.26,2026-12-14,https://in.indeed.com/viewjob?jk=dca02d1f4b38a798
+241,161,indeed,Data Analyst,"Sales Analyst - MIS , Excel, SQL",Mid-Level,On-site,4,3,8.5,12.46,2026-12-14,https://in.indeed.com/viewjob?jk=ba5f2ca7079f414e
+242,8,indeed,Data Analyst,"Sr. Analyst, BI, Reporting and Data Visualization 4A",Senior,Remote,4,2,,13.34,2026-12-14,https://in.indeed.com/viewjob?jk=b75898340a8f9811
+243,162,indeed,Data Analyst,Corporate Planning & Management-Bengaluru-Analyst-Business Intelligence,Mid-Level,On-site,4,3,,16.84,2026-12-14,https://in.indeed.com/viewjob?jk=4c30268acab1912d
+244,163,indeed,Data Analyst,Market Data Operations Analyst,Mid-Level,On-site,2,0,,10.09,2026-12-14,https://in.indeed.com/viewjob?jk=c1e4a041462d3c82
+245,162,indeed,Data Analyst,Corporate Planning & Management-Bengaluru-Analyst-Divisional CFO,Mid-Level,On-site,4,4,,13.15,2026-12-14,https://in.indeed.com/viewjob?jk=05f7dce746ac3c08
+246,164,indeed,Data Analyst,Analyst - Liquidity Stress Testing and Reporting,Mid-Level,On-site,4,1,,17.26,2026-12-14,https://in.indeed.com/viewjob?jk=7dfd107119f48c53
+247,165,indeed,Data Analyst,Financial Reporting Analyst,Mid-Level,On-site,4,0,,11.65,2026-12-14,https://in.indeed.com/viewjob?jk=8a74d754a134a20d
+248,166,indeed,Data Analyst,Financial Analyst,Mid-Level,On-site,4,0,,11.65,2026-12-14,https://in.indeed.com/viewjob?jk=53c7dbabe208a8fc
+249,167,indeed,Data Analyst,"business analyst – business finance, strategy, and ir",Mid-Level,On-site,4,1,,19.38,2026-12-14,https://in.indeed.com/viewjob?jk=cc005a46ed6550af
+250,102,indeed,Data Analyst,AI Coding and Data Quality Engineering Analyst,Mid-Level,On-site,2,8,,11.11,2026-12-14,https://in.indeed.com/viewjob?jk=ad1a0df9c5a0ed2c
+251,8,indeed,Data Analyst,"Sr. Analyst, Domain Analytics, Supply Chain, Procurement 4A",Senior,Remote,4,0,,12.19,2026-12-14,https://in.indeed.com/viewjob?jk=561ae763e5f07c78
+252,168,indeed,Data Analyst,Staff Business Analyst,Staff/Architect,On-site,4,0,,16.01,2026-12-14,https://in.indeed.com/viewjob?jk=85a8a5ca63df02d4
+253,102,indeed,Data Analyst,UI and BI Test Analyst,Mid-Level,On-site,2,13,,16.0,2026-12-14,https://in.indeed.com/viewjob?jk=d98ba59be198242a
+254,169,indeed,Data Analyst,"Senior Analyst, Sales Excellence",Senior,On-site,4,1,,17.51,2026-12-14,https://in.indeed.com/viewjob?jk=9b9e2a672f730631
+255,170,indeed,Data Analyst,Senior Associate Pricing Analyst (Asia Pacific),Senior,Hybrid,4,0,,14.68,2026-12-14,https://in.indeed.com/viewjob?jk=88e54bc84549b116
+256,171,indeed,Data Analyst,Senior Process Analyst - Financial Reporting,Senior,On-site,4,0,,15.95,2026-12-14,https://in.indeed.com/viewjob?jk=c1ed7eb531c8e9d7
+257,172,indeed,Data Analyst,SOURCING & PROCUREMENT ANALYST III,Senior,Hybrid,4,0,,14.68,2026-12-14,https://in.indeed.com/viewjob?jk=7970bbec919f57cc
+258,173,indeed,Data Analyst,Agile Product Owner Lead Analyst,Lead/Manager,On-site,4,1,,28.23,2026-12-14,https://in.indeed.com/viewjob?jk=b824c830cb61b995
+259,174,indeed,Data Analyst,Sr Analyst III Infrastructure Services,Senior,On-site,4,1,,21.27,2026-12-14,https://in.indeed.com/viewjob?jk=1d4038fea83c2048
+260,8,indeed,Data Analyst,"Analyst, Intelligent Data Management 5B",Mid-Level,Remote,4,3,,14.92,2026-12-14,https://in.indeed.com/viewjob?jk=2b9b053c5dd6feb5
+261,8,indeed,Data Analyst,"Analyst, Domain Analytics, Supply Chain, Procurement 5B",Mid-Level,Remote,4,0,,6.25,2026-12-14,https://in.indeed.com/viewjob?jk=b1132522e1d9e22e
+262,106,indeed,Data Analyst,Senior Power BI,Senior,On-site,2,1,,18.56,2026-12-13,https://in.indeed.com/viewjob?jk=a05bb5910efb7c96
+263,175,indeed,Data Analyst,"ICQA Research Analyst, ICQA",Mid-Level,On-site,4,1,,19.38,2026-12-13,https://in.indeed.com/viewjob?jk=f7643aec731567d5
+264,37,indeed,Data Analyst,BI Developer,Mid-Level,On-site,2,4,,14.19,2026-12-12,https://in.indeed.com/viewjob?jk=3545bcfb59c4531b
+265,176,indeed,Data Analyst,T&T | Cyber - DPT | Assistant Manager | Business Analyst | Bangalore,Lead/Manager,On-site,4,1,,25.77,2026-12-12,https://in.indeed.com/viewjob?jk=b61f1d856a626353
+266,175,indeed,Data Analyst,"Business Analyst Support, IES Titan",Mid-Level,On-site,4,1,,19.38,2026-12-12,https://in.indeed.com/viewjob?jk=ba3bc809c3440fb2
+267,150,indeed,Data Analyst,Marketing Analyst II,Mid-Level,On-site,2,5,,16.95,2026-12-12,https://in.indeed.com/viewjob?jk=2f2b2dd573f0a36f
+268,37,indeed,Data Analyst,Lead Business Intelligence Developer,Lead/Manager,On-site,2,7,,19.52,2026-12-12,https://in.indeed.com/viewjob?jk=09bbbeae994d269c
+269,177,indeed,Data Analyst,Lead Valuation Control Analyst,Lead/Manager,On-site,4,0,,12.95,2026-12-12,https://in.indeed.com/viewjob?jk=d6ac39407b510568
+270,178,indeed,Data Analyst,Senior Analyst – RTR (Bank Reconciliation & Reporting – US)-1,Senior,On-site,4,1,,23.33,2026-12-12,https://in.indeed.com/viewjob?jk=4a249dfbf10c7f27
+271,35,indeed,Data Analyst,Senior Business Analyst,Senior,Hybrid,4,1,,23.4,2026-12-12,https://in.indeed.com/viewjob?jk=591229366fc5445a
+272,178,indeed,Data Analyst,Senior Analyst - Planning & Reporting,Senior,On-site,4,1,,20.3,2026-12-12,https://in.indeed.com/viewjob?jk=2d0c18ff70d5f396
+273,179,indeed,Data Analyst,Risk & Controls Analyst,Mid-Level,On-site,4,0,,11.65,2026-12-11,https://in.indeed.com/viewjob?jk=6fedec7b231f11a1
+274,180,indeed,Data Analyst,Reporting Analyst – Talent Acquisition,Mid-Level,Remote,2,3,,14.33,2026-12-11,https://in.indeed.com/viewjob?jk=fbcc84bc770d94a3
+275,8,indeed,Data Analyst,Solution Analyst - Supply Chain - Procurement- 4B,Mid-Level,Remote,4,0,,6.25,2026-12-11,https://in.indeed.com/viewjob?jk=d1093f4d8c427b2c
+276,152,indeed,Data Analyst,Analyst - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Bangalore,Mid-Level,On-site,4,3,,19.41,2026-12-11,https://in.indeed.com/viewjob?jk=3414ae03a69fa846
+277,181,indeed,Data Analyst,Lead Business Analyst - Risk Management,Lead/Manager,On-site,4,4,,19.64,2026-12-11,https://in.indeed.com/viewjob?jk=535881e89ec0f46b
+278,181,indeed,Data Analyst,Lead / Senior Business Analyst - EIS,Lead/Manager,On-site,4,1,,28.23,2026-12-11,https://in.indeed.com/viewjob?jk=ed8ec46ab79ebb99
+279,182,naukri,Data Analyst,Senior Manager - Growth at An IT Service Company,Lead/Manager,On-site,4,0,30.0,12.95,2026-12-14,https://www.naukri.com/job-listings-senior-manager-growth-at-an-it-service-company-talentzo-delhi-bengaluru-6-to-10-years-141226026587
+280,118,naukri,Data Analyst,Qualified Chartered Accountant- Bangalore,Mid-Level,On-site,4,0,14.0,11.65,2026-12-14,https://www.naukri.com/job-listings-qualified-chartered-accountant-bangalore-capgemini-bengaluru-5-to-10-years-141226025998
+281,140,naukri,Data Analyst,Revenue Operations - Senior Lead,Lead/Manager,On-site,4,1,,25.73,2026-12-14,https://www.naukri.com/job-listings-revenue-operations-senior-lead-tiger-analytics-hyderabad-chennai-bengaluru-5-to-9-years-110826016438
+282,89,naukri,Data Analyst,Digital Data Analyst,Mid-Level,On-site,2,3,,16.2,2026-12-14,https://www.naukri.com/job-listings-digital-data-analyst-careernet-bengaluru-6-to-8-years-091226049133
+283,89,naukri,Data Analyst,LoanIQ  Senior Business Analyst  AVP,Senior,On-site,4,0,24.5,15.95,2026-12-14,https://www.naukri.com/job-listings-loaniq-senior-business-analyst-avp-careernet-pune-bengaluru-mumbai-all-areas-5-to-10-years-141226025460
+284,44,naukri,Data Analyst,Regional Payroll Specialist,Mid-Level,On-site,4,0,15.0,11.65,2026-12-14,https://www.naukri.com/job-listings-regional-payroll-specialist-talentstream-bengaluru-5-to-8-years-141226025407
+285,183,naukri,Data Analyst,Data Protection Analyst,Mid-Level,On-site,2,0,,10.09,2026-12-14,https://www.naukri.com/job-listings-data-protection-analyst-fidelity-national-financial-fnf-bengaluru-4-to-8-years-141226025258
+286,184,naukri,Data Analyst,Customer Support Manager / Executive,Lead/Manager,On-site,4,1,,21.94,2026-12-14,https://www.naukri.com/job-listings-customer-support-manager-executive-united-infracore-limited-bengaluru-5-to-10-years-141226924356
+287,185,naukri,Data Analyst,Entrepreneurship Expert,Mid-Level,On-site,3,0,7.75,5.85,2026-12-14,https://www.naukri.com/job-listings-entrepreneurship-expert-entrepreneurship-development-institute-of-india-edii-mandya-bangalore-rural-5-to-6-years-141226024096
+288,186,naukri,Data Analyst,SENIOR TECHNICAL LEAD - Threat Intelligence,Lead/Manager,On-site,4,5,,23.13,2026-12-14,https://www.naukri.com/job-listings-senior-technical-lead-threat-intelligence-happiest-minds-technologies-bengaluru-8-to-11-years-141226023395
+289,187,naukri,Data Analyst,Data Management Executive-  Fresher,Junior,On-site,2,0,,9.62,2026-12-14,https://www.naukri.com/job-listings-data-management-executive-fresher-indihire-consultants-bengaluru-0-to-0-years-141226023075
+290,188,naukri,Data Analyst,SAP CAR UDF,Mid-Level,On-site,4,0,,11.65,2026-12-14,https://www.naukri.com/job-listings-sap-car-udf-logic-planet-pune-bengaluru-mumbai-all-areas-5-to-8-years-141226023025
+291,189,naukri,Data Analyst,"Career Mentor, Students & Freshers - Analytics / KPO / Research",Mid-Level,Remote,4,0,,6.25,2026-12-14,https://www.naukri.com/job-listings-career-mentor-students-freshers-analytics-kpo-research-happinesscue-mumbai-delhi-ncr-bengaluru-5-to-10-years-141226922207
+292,189,naukri,Data Analyst,Growth & Leadership Mentor - Analytics / KPO / Research,Mid-Level,Remote,4,0,,6.25,2026-12-14,https://www.naukri.com/job-listings-growth-leadership-mentor-analytics-kpo-research-happinesscue-mumbai-delhi-ncr-bengaluru-10-to-15-years-141226922165
+293,190,naukri,Data Analyst,Corporate Sales Manager -  Bangalore / Gurgaon,Lead/Manager,On-site,4,0,,12.95,2026-12-14,https://www.naukri.com/job-listings-corporate-sales-manager-bangalore-gurgaon-delhivery-gurugram-bengaluru-5-to-10-years-141126014078
+294,191,naukri,Data Analyst,"Fraud Analyst Voice Process UK Shift , Salary 6.5 L/A",Mid-Level,On-site,4,0,5.75,11.65,2026-12-14,https://www.naukri.com/job-listings-fraud-analyst-voice-process-uk-shift-salary-6-5-l-a-ignites-human-capital-bengaluru-0-to-5-years-151026014856
+295,192,naukri,Data Analyst,Product Intern,Junior,On-site,4,0,,11.46,2026-12-14,https://www.naukri.com/job-listings-product-intern-catalys-mumbai-delhi-ncr-bengaluru-0-to-1-years-141226918876
+296,193,naukri,Data Analyst,SR VBA Analyst-Bangalore--ONLY Bangalore Locals,Senior,On-site,4,1,12.5,17.51,2026-12-14,https://www.naukri.com/job-listings-sr-vba-analyst-bangalore-only-bangalore-locals-imaginators-try-going-beyond-bengaluru-5-to-8-years-301026028219
+297,194,naukri,Data Analyst,MIS Backend Professional,Mid-Level,On-site,4,1,,17.26,2026-12-14,https://www.naukri.com/job-listings-mis-backend-professional-chetana-hoskeri-shetru-bengaluru-0-to-2-years-141226918131
+298,136,naukri,Data Analyst,SAP CPI/PO- Senior Associate,Senior,On-site,4,0,,15.95,2026-12-14,https://www.naukri.com/job-listings-sap-cpi-po-senior-associate-pwc-acceleration-center-india-hyderabad-chennai-bengaluru-5-to-10-years-060826011882
+299,195,naukri,Data Analyst,Deputy Manager - HR Planning and Analytics,Lead/Manager,On-site,4,3,,18.86,2026-12-14,https://www.naukri.com/job-listings-deputy-manager-hr-planning-and-analytics-tvs-credit-services-ltd-bengaluru-5-to-8-years-170926032243
+300,192,naukri,Data Analyst,Jr. Data Analyst,Junior,On-site,2,1,,22.07,2026-12-14,https://www.naukri.com/job-listings-jr-data-analyst-catalys-mumbai-delhi-ncr-bengaluru-2-to-7-years-141226917047
+301,59,naukri,Data Analyst,Salesforce Marketing Cloud Professional,Mid-Level,On-site,4,1,,19.38,2026-12-14,https://www.naukri.com/job-listings-salesforce-marketing-cloud-professional-serendipity-corporate-services-bengaluru-delhi-ncr-4-to-6-years-141226916298
+302,59,naukri,Data Analyst,Salesforce Marketing Cloud Professional,Mid-Level,On-site,4,1,,19.38,2026-12-14,https://www.naukri.com/job-listings-salesforce-marketing-cloud-professional-serendipity-corporate-services-mumbai-bengaluru-delhi-ncr-4-to-6-years-141226916283
+303,192,naukri,Data Analyst,Product Intern,Junior,On-site,4,0,,11.46,2026-12-14,https://www.naukri.com/job-listings-product-intern-catalys-mumbai-delhi-ncr-bengaluru-0-to-5-years-141226915311
+304,172,naukri,Data Analyst,Vendor Master DATA Analyst,Mid-Level,On-site,2,2,,16.37,2026-12-14,https://www.naukri.com/job-listings-vendor-master-data-analyst-te-connectivity-bengaluru-5-to-8-years-141226015163
+305,172,naukri,Data Analyst,Material Master DATA Analyst,Mid-Level,On-site,2,2,,16.37,2026-12-14,https://www.naukri.com/job-listings-material-master-data-analyst-te-connectivity-bengaluru-5-to-8-years-141226014829
+306,196,naukri,Data Analyst,Sales Manager - Luxury Sales,Lead/Manager,On-site,4,0,6.75,12.95,2026-12-14,https://www.naukri.com/job-listings-sales-manager-luxury-sales-tile-italia-mosaics-bengaluru-3-to-8-years-191126012170
+307,197,naukri,Data Analyst,Teradata SQL Mainframe Developer,Mid-Level,On-site,2,1,20.0,19.69,2026-12-14,https://www.naukri.com/job-listings-teradata-sql-mainframe-developer-exl-gurugram-chennai-bengaluru-5-to-10-years-141226012230
+308,198,naukri,Data Analyst,Training Operations Coordinator,Mid-Level,Hybrid,4,0,10.0,9.49,2026-12-14,https://www.naukri.com/job-listings-training-operations-coordinator-allegis-global-solutions-ags-bengaluru-5-to-10-years-141226011917
+309,155,naukri,Data Analyst,Principal Data Scientist,Staff/Architect,On-site,2,3,,23.87,2026-12-14,https://www.naukri.com/job-listings-principal-data-scientist-novotree-minds-consulting-bengaluru-6-to-9-years-191126012036
+310,199,naukri,Data Analyst,"Data Scientist (ML, GenAI & Risk Analytics)",Mid-Level,On-site,0,9,,13.95,2026-12-14,https://www.naukri.com/job-listings-data-scientist-ml-genai-risk-analytics-straive-hyderabad-gurugram-bengaluru-5-to-7-years-141226011564
+311,200,naukri,Data Analyst,MLR Submissions - Senior Executive,Senior,On-site,4,0,,15.95,2026-12-14,https://www.naukri.com/job-listings-mlr-submissions-senior-executive-omnicom-media-group-bengaluru-3-to-6-years-141226011299
+312,45,indeed,DevOps Engineer,Technical Specialist,Mid-Level,On-site,5,3,,17.31,2026-12-14,https://in.indeed.com/viewjob?jk=95ee66db04454fba
+313,24,indeed,DevOps Engineer,Staff Site Reliability Engineer,Staff/Architect,Hybrid,1,9,,27.85,2026-12-14,https://in.indeed.com/viewjob?jk=98a18e028ad563b7
+314,201,indeed,DevOps Engineer,Applications Management-Senior DevOps Engineer,Senior,Hybrid,1,12,26.47,16.84,2026-12-14,https://in.indeed.com/viewjob?jk=4b806995a9b9df79
+315,202,indeed,DevOps Engineer,DevOps Engineer – Claude AI Platform - R D,Mid-Level,On-site,1,12,,15.18,2026-12-14,https://in.indeed.com/viewjob?jk=492ec30e1fe60801
+316,106,indeed,DevOps Engineer,Specialist - Platform Engineer with CICD,Mid-Level,On-site,1,5,,19.64,2026-12-13,https://in.indeed.com/viewjob?jk=6fa8ec91c6c4721c
+317,203,indeed,DevOps Engineer,DevOps Engineer,Mid-Level,On-site,1,11,,15.52,2026-12-11,https://in.indeed.com/viewjob?jk=f4d85598650132d0
+318,204,indeed,DevOps Engineer,Senior Test Automation Engineer - DevOps,Senior,On-site,5,5,,17.55,2026-12-11,https://in.indeed.com/viewjob?jk=ed3c6d8e8759085a
+319,205,indeed,DevOps Engineer,Technical Lead,Lead/Manager,Hybrid,1,9,,17.43,2026-12-11,https://in.indeed.com/viewjob?jk=d833bcde535ff64c
+320,206,naukri,DevOps Engineer,Senior DevOps Engineer (SRE Focus),Senior,On-site,1,11,,16.06,2026-12-14,https://www.naukri.com/job-listings-senior-devops-engineer-sre-focus-hilabs-bengaluru-4-to-7-years-141226026561
+321,207,naukri,DevOps Engineer,Devops Engineer,Mid-Level,On-site,1,6,13.5,12.16,2026-12-14,https://www.naukri.com/job-listings-devops-engineer-godswill-management-consultants-chennai-coimbatore-bengaluru-3-to-5-years-141226026528
+322,53,naukri,DevOps Engineer,Devops Engineer,Mid-Level,On-site,1,9,,12.25,2026-12-14,https://www.naukri.com/job-listings-devops-engineer-infosys-hyderabad-chennai-bengaluru-5-to-10-years-141226021487
+323,28,naukri,DevOps Engineer,Devops Engineer,Mid-Level,On-site,1,1,,25.42,2026-12-14,https://www.naukri.com/job-listings-devops-engineer-bt-group-bengaluru-3-to-6-years-141226021468
+324,53,naukri,DevOps Engineer,DevOps Engineer,Mid-Level,On-site,1,11,,13.36,2026-12-14,https://www.naukri.com/job-listings-devops-engineer-infosys-bengaluru-delhi-ncr-mumbai-all-areas-5-to-8-years-041226028100
+325,208,naukri,DevOps Engineer,DevOps Engineer (Python or Golang coding),Mid-Level,On-site,1,5,25.0,21.93,2026-12-14,https://www.naukri.com/job-listings-devops-engineer-python-or-golang-coding-movate-technologies-bengaluru-6-to-12-years-141226010430
+326,53,naukri,DevOps Engineer,Devops Engineer,Mid-Level,On-site,1,11,,13.36,2026-12-14,https://www.naukri.com/job-listings-devops-engineer-infosys-hyderabad-chennai-bengaluru-5-to-10-years-041226027623
+327,53,naukri,DevOps Engineer,"Atlassian, Jira (Immediate Joiners",Mid-Level,On-site,4,1,,21.94,2026-12-14,https://www.naukri.com/job-listings-atlassian-jira-immediate-joiners-infosys-hyderabad-chennai-bengaluru-5-to-10-years-251126030444
+328,209,naukri,DevOps Engineer,DevOps Platform Engineer,Mid-Level,Hybrid,1,12,,17.18,2026-12-14,https://www.naukri.com/job-listings-devops-platform-engineer-intverse-it-solutions-hyderabad-pune-bengaluru-6-to-11-years-141226009610
+329,210,naukri,DevOps Engineer,Sr Software Engineer_ GCP Devops Engineer,Senior,Hybrid,1,8,,18.59,2026-12-14,https://www.naukri.com/job-listings-sr-software-engineer-gcp-devops-engineer-tredence-analytics-solutions-private-limited-bengaluru-4-to-8-years-141226009281
+330,210,naukri,DevOps Engineer,Sr Software Engineer_ Azure DevOps Engineer,Senior,Hybrid,1,8,,18.29,2026-12-14,https://www.naukri.com/job-listings-sr-software-engineer-azure-devops-engineer-tredence-analytics-solutions-private-limited-bengaluru-4-to-8-years-141226009158
+331,53,naukri,DevOps Engineer,Atlassian/Jira Administrator (Immediate Joiners),Mid-Level,On-site,4,1,,21.94,2026-12-14,https://www.naukri.com/job-listings-atlassian-jira-administrator-immediate-joiners-infosys-hyderabad-chennai-bengaluru-5-to-10-years-251126030747
+332,53,naukri,DevOps Engineer,Devops Engineer_Infosys,Mid-Level,On-site,1,10,,12.3,2026-12-14,https://www.naukri.com/job-listings-devops-engineer-infosys-infosys-hyderabad-chennai-bengaluru-5-to-8-years-031226048847
+333,53,naukri,DevOps Engineer,Devops Engineer_2026,Mid-Level,On-site,1,10,,12.3,2026-12-14,https://www.naukri.com/job-listings-devops-engineer-2026-infosys-pune-bengaluru-5-to-8-years-031226048856
+334,53,naukri,DevOps Engineer,Devops Engineer_Infosys,Mid-Level,On-site,1,10,,12.3,2026-12-14,https://www.naukri.com/job-listings-devops-engineer-infosys-infosys-pune-bengaluru-5-to-8-years-031226048850
+335,159,naukri,DevOps Engineer,Cloud Devops Engineer,Mid-Level,On-site,1,5,,15.59,2026-12-14,https://www.naukri.com/job-listings-cloud-devops-engineer-tata-consultancy-services-bengaluru-6-to-8-years-141226007800
+336,211,naukri,DevOps Engineer,Cloud Microservices Platform Engineer,Mid-Level,On-site,1,10,,14.11,2026-12-14,https://www.naukri.com/job-listings-cloud-microservices-platform-engineer-net-connect-bengaluru-12-to-15-years-141226006851
+337,211,naukri,DevOps Engineer,Walk in -15 Dec - Application Developer - AWS Cloud FullStack,Mid-Level,On-site,5,8,,14.56,2026-12-14,https://www.naukri.com/job-listings-walk-in-15-dec-application-developer-aws-cloud-fullstack-net-connect-bengaluru-3-to-6-years-141226006778
+338,211,naukri,DevOps Engineer,Engineer,Mid-Level,On-site,5,7,,13.74,2026-12-14,https://www.naukri.com/job-listings-engineer-net-connect-bengaluru-6-to-9-years-141226006752
+339,53,naukri,DevOps Engineer,Java Full Stack Developer,Mid-Level,On-site,5,13,,16.41,2026-12-14,https://www.naukri.com/job-listings-java-full-stack-developer-infosys-hyderabad-chennai-bengaluru-5-to-10-years-171126032499
+340,212,naukri,DevOps Engineer,Application Developer-AWS Cloud FullStack,Mid-Level,On-site,5,10,,17.87,2026-12-14,https://www.naukri.com/job-listings-application-developer-aws-cloud-fullstack-ibm-india-pvt-limited-bengaluru-7-to-9-years-141226904128
+341,212,naukri,DevOps Engineer,Software Developer,Mid-Level,On-site,5,2,,19.98,2026-12-14,https://www.naukri.com/job-listings-software-developer-ibm-india-pvt-limited-bengaluru-2-to-7-years-141226904111
+342,212,naukri,DevOps Engineer,Application Developer-AWS Cloud FullStack,Mid-Level,On-site,5,10,,17.87,2026-12-14,https://www.naukri.com/job-listings-application-developer-aws-cloud-fullstack-ibm-india-pvt-limited-bengaluru-6-to-7-years-141226904092
+343,212,naukri,DevOps Engineer,Application Consultant-DevOps,Mid-Level,On-site,4,0,,11.65,2026-12-14,https://www.naukri.com/job-listings-application-consultant-devops-ibm-india-pvt-limited-bengaluru-7-to-9-years-141226903987
+344,213,naukri,DevOps Engineer,Devops Fullstack Engineer,Mid-Level,Hybrid,1,12,,15.18,2026-12-14,https://www.naukri.com/job-listings-devops-fullstack-engineer-excelra-hyderabad-bengaluru-delhi-ncr-5-to-10-years-121126013207
+345,214,naukri,DevOps Engineer,Senior Machine Learning Engineer Data Science & MLOps,Senior,On-site,2,16,,18.6,2026-12-14,https://www.naukri.com/job-listings-senior-machine-learning-engineer-data-science-mlops-kloudportal-technology-solutions-pune-chennai-bengaluru-4-to-9-years-141226902837
+346,215,naukri,DevOps Engineer,Devops Engineer,Mid-Level,On-site,5,6,,16.46,2026-12-13,https://www.naukri.com/job-listings-devops-engineer-onzestt-services-bengaluru-6-to-11-years-131226003579
+347,216,naukri,DevOps Engineer,Lead Engineer (Devops & Platform Engineering),Lead/Manager,On-site,5,12,,17.39,2026-12-13,https://www.naukri.com/job-listings-lead-engineer-devops-platform-engineering-7-eleven-corporate-services-bengaluru-9-to-11-years-131226003093
+348,217,naukri,DevOps Engineer,Devops Engineer,Mid-Level,On-site,1,6,6.5,12.16,2026-12-13,https://www.naukri.com/job-listings-devops-engineer-dhruv-technology-system-solution-bengaluru-8-to-12-years-131226003017
+349,217,naukri,DevOps Engineer,Senior Devops Engineer,Senior,Hybrid,1,7,16.0,17.84,2026-12-12,https://www.naukri.com/job-listings-senior-devops-engineer-dhruv-technology-system-solution-bengaluru-8-to-12-years-121226009811
+350,218,naukri,DevOps Engineer,Azure Devops Engineer,Mid-Level,On-site,1,6,,13.45,2026-12-12,https://www.naukri.com/job-listings-azure-devops-engineer-elabs-infotech-pune-chennai-bengaluru-6-to-10-years-121226008730
+351,219,naukri,DevOps Engineer,Application SRE Engineer,Mid-Level,On-site,1,9,,14.92,2026-12-11,https://www.naukri.com/job-listings-application-sre-engineer-adroitent-hyderabad-pune-bengaluru-5-to-10-years-280826002845
+352,29,indeed,Cloud Engineer,Lead Cloud Engineer - KPI,Lead/Manager,Hybrid,1,1,,27.79,2026-12-14,https://in.indeed.com/viewjob?jk=8d4a848659a2c937
+353,220,indeed,Cloud Engineer,"Sr Engineer, Cloud Engineering",Senior,On-site,1,6,,20.55,2026-12-14,https://in.indeed.com/viewjob?jk=c90431d9f1a28fe0
+354,221,indeed,Cloud Engineer,Infrastructure Engineer III,Senior,Hybrid,1,5,,21.21,2026-12-14,https://in.indeed.com/viewjob?jk=3584f8caba292c8f
+355,222,indeed,Cloud Engineer,Security Engineer - Cloud Security and AI,Mid-Level,On-site,1,9,,18.57,2026-12-14,https://in.indeed.com/viewjob?jk=69e411deb80a1aec
+356,223,indeed,Cloud Engineer,Solution Architect,Staff/Architect,Hybrid,1,4,,25.3,2026-12-14,https://in.indeed.com/viewjob?jk=662552465ae91cfa
+357,224,indeed,Cloud Engineer,Senior Technology Consultants - Public Cloud (JR013422),Senior,Hybrid,1,5,,21.65,2026-12-14,https://in.indeed.com/viewjob?jk=5d81d76e9ab4028b
+358,9,indeed,Cloud Engineer,"Technical Marketing Engineer- TAC , IS-IS, BGP, NX-OS,, ACI",Mid-Level,On-site,1,6,,16.22,2026-12-14,https://in.indeed.com/viewjob?jk=b7fa0fb15b1b8478
+359,225,indeed,Cloud Engineer,Senior Security Engineer - Cloud & Infrastructure Security,Senior,On-site,1,7,,19.9,2026-12-14,https://in.indeed.com/viewjob?jk=9efc140459005b4e
+360,226,indeed,Cloud Engineer,CloudOps Signal AI - Contract - P2,Mid-Level,Hybrid,1,9,,15.51,2026-12-14,https://in.indeed.com/viewjob?jk=aa7e81d6d577069a
+361,9,indeed,Cloud Engineer,"Software Engineering Technical Leader (Control Plane, Networking Protocols | 10-15 years)",Mid-Level,Remote,1,2,,19.09,2026-12-14,https://in.indeed.com/viewjob?jk=132c3e01d0e84ee5
+362,227,indeed,Cloud Engineer,Murex Front Office Developer - Commodities,Mid-Level,On-site,4,4,,18.82,2026-12-14,https://in.indeed.com/viewjob?jk=4fd08352531243d3
+363,101,indeed,Cloud Engineer,SITE RELIABILITY ENGINEER L4,Mid-Level,On-site,1,8,,14.09,2026-12-13,https://in.indeed.com/viewjob?jk=5f537bff755a3a52
+364,106,indeed,Cloud Engineer,CR GCP Engineer,Mid-Level,On-site,1,7,,15.08,2026-12-13,https://in.indeed.com/viewjob?jk=249e7a12bd2dcff7
+365,228,indeed,Cloud Engineer,Engineering Manager,Lead/Manager,On-site,0,4,,20.88,2026-12-13,https://in.indeed.com/viewjob?jk=5355beb80102b464
+366,229,indeed,Cloud Engineer,Founders Associate,Mid-Level,On-site,4,0,,11.65,2026-12-12,https://in.indeed.com/viewjob?jk=cf97c87174ba2f30
+367,230,indeed,Cloud Engineer,Core Infrastructure Engineer,Mid-Level,On-site,1,1,,21.03,2026-12-12,https://in.indeed.com/viewjob?jk=f4374bc1b00d7876
+368,39,indeed,Cloud Engineer,Specialist Systems Engineer,Mid-Level,On-site,1,6,,13.19,2026-12-12,https://in.indeed.com/viewjob?jk=9c7432bcc54b3677
+369,231,indeed,Cloud Engineer,Senior Platform Engineer,Senior,On-site,1,4,,21.63,2026-12-11,https://in.indeed.com/viewjob?jk=e9748d04a56c7802
+370,232,indeed,Cloud Engineer,Lead Infrastructure Engineer-Network,Lead/Manager,On-site,1,2,,26.2,2026-12-11,https://in.indeed.com/viewjob?jk=3020edde59692d8a
+371,44,naukri,Cloud Engineer,Senior Cloud Infrastructure Engineer,Senior,On-site,1,7,24.0,19.87,2026-12-14,https://www.naukri.com/job-listings-senior-cloud-infrastructure-engineer-talentstream-bengaluru-5-to-9-years-141226025587
+372,233,naukri,Cloud Engineer,Web Application Firewall (WAF),Mid-Level,On-site,1,1,,22.64,2026-12-14,https://www.naukri.com/job-listings-web-application-firewall-waf-algoleap-technologies-pvt-ltd-bangalore-rural-7-to-10-years-141226024283
+373,186,naukri,Cloud Engineer,Enterprise Architect - EdTech Domain (Mandatory),Staff/Architect,On-site,0,11,,25.74,2026-12-14,https://www.naukri.com/job-listings-enterprise-architect-edtech-domain-mandatory-happiest-minds-technologies-bengaluru-17-to-25-years-241126010857
+374,60,naukri,Cloud Engineer,.Net lead,Lead/Manager,On-site,5,11,15.0,15.55,2026-12-14,https://www.naukri.com/job-listings-net-lead-kanary-staffing-chennai-bengaluru-8-to-13-years-141226022787
+375,53,naukri,Cloud Engineer,Java AWS Developer,Mid-Level,On-site,5,12,,16.1,2026-12-14,https://www.naukri.com/job-listings-java-aws-developer-infosys-hyderabad-bengaluru-mumbai-all-areas-5-to-10-years-081226007143
+376,53,naukri,Cloud Engineer,Java Aws Developer,Mid-Level,On-site,5,10,,13.74,2026-12-14,https://www.naukri.com/job-listings-java-aws-developer-infosys-bengaluru-delhi-ncr-mumbai-all-areas-5-to-10-years-041226028562
+377,53,naukri,Cloud Engineer,Amazon Connect,Mid-Level,On-site,4,2,,16.75,2026-12-14,https://www.naukri.com/job-listings-amazon-connect-infosys-hyderabad-bengaluru-mumbai-all-areas-1-to-5-years-061026025022
+378,234,naukri,Cloud Engineer,Senior Electrical Design Engineer,Senior,On-site,4,0,,15.95,2026-12-14,https://www.naukri.com/job-listings-senior-electrical-design-engineer-bien-consulting-services-bengaluru-9-to-13-years-141226020676
+379,235,naukri,Cloud Engineer,Engineer/Sr. Engineer - Product Development,Senior,On-site,4,0,,15.95,2026-12-14,https://www.naukri.com/job-listings-engineer-sr-engineer-product-development-tmeic-industrial-systems-india-private-limited-bengaluru-india-karnataka-2-to-5-years-141226020296
+380,218,naukri,Cloud Engineer,AI Infrastructure Architect,Staff/Architect,On-site,0,5,,24.91,2026-12-14,https://www.naukri.com/job-listings-ai-infrastructure-architect-elabs-infotech-pune-chennai-bengaluru-15-to-24-years-141226018898
+381,236,naukri,Cloud Engineer,Java Developer,Mid-Level,Hybrid,5,10,,15.35,2026-12-14,https://www.naukri.com/job-listings-java-developer-atain-bengaluru-5-to-9-years-141226018153
+382,237,naukri,Cloud Engineer,Asp.Net Mvc Developer,Mid-Level,On-site,5,6,,15.33,2026-12-14,https://www.naukri.com/job-listings-asp-net-mvc-developer-maximus-bengaluru-5-to-10-years-141226017890
+383,238,naukri,Cloud Engineer,Python Full Stack Developer,Mid-Level,On-site,5,4,17.5,15.69,2026-12-14,https://www.naukri.com/job-listings-python-full-stack-developer-tekpillar-pune-bengaluru-5-to-10-years-141226017562
+384,239,naukri,Cloud Engineer,Engineer / Sr Engineer Hardware Design,Senior,On-site,4,0,,15.95,2026-12-14,https://www.naukri.com/job-listings-engineer-sr-engineer-hardware-design-sanlayan-bengaluru-3-to-6-years-170926031782
+385,59,naukri,Cloud Engineer,Technical Architect-  Java,Staff/Architect,On-site,5,4,,25.35,2026-12-14,https://www.naukri.com/job-listings-technical-architect-java-serendipity-corporate-services-bengaluru-9-to-12-years-141226916290
+386,59,naukri,Cloud Engineer,Lead Java Developer-Bangalore,Lead/Manager,On-site,5,7,,17.85,2026-12-14,https://www.naukri.com/job-listings-lead-java-developer-bangalore-serendipity-corporate-services-pune-chennai-bengaluru-8-to-12-years-141226916285
+387,240,naukri,Cloud Engineer,Backend Java Developer,Mid-Level,On-site,5,4,17.25,16.86,2026-12-14,https://www.naukri.com/job-listings-backend-java-developer-insemi-technology-services-hyderabad-chennai-bengaluru-7-to-15-years-141226016126
+388,241,naukri,Cloud Engineer,Cloud Application Security Engineer - VAPT,Mid-Level,Hybrid,1,8,,19.14,2026-12-14,https://www.naukri.com/job-listings-cloud-application-security-engineer-vapt-sutherland-hyderabad-chennai-bengaluru-6-to-10-years-110826020525
+389,242,naukri,Cloud Engineer,Network Security Engineer L3,Mid-Level,On-site,1,4,16.0,17.78,2026-12-14,https://www.naukri.com/job-listings-network-security-engineer-l3-itc-infotech-bengaluru-8-to-13-years-141226014600
+390,243,naukri,Cloud Engineer,Dot Net Developer,Mid-Level,On-site,5,7,,16.38,2026-12-14,https://www.naukri.com/job-listings-dot-net-developer-ikrux-mysuru-bengaluru-4-to-8-years-141226009307
+391,53,naukri,Cloud Engineer,Amazon Connect Engineer,Mid-Level,On-site,4,2,,20.92,2026-12-14,https://www.naukri.com/job-listings-amazon-connect-engineer-infosys-pune-chennai-bengaluru-8-to-13-years-091126006517
+392,244,naukri,Cloud Engineer,Walk-in || Shock Absorber Design & Development Engineers,Mid-Level,On-site,4,0,,11.65,2026-12-14,https://www.naukri.com/job-listings-shock-absorber-design-development-engineers-larsen-toubro-l-t-pune-bengaluru-3-to-8-years-141226012919
+393,218,naukri,Cloud Engineer,Cloud Orchestration Engineer,Mid-Level,Hybrid,1,4,,18.02,2026-12-14,https://www.naukri.com/job-listings-cloud-orchestration-engineer-elabs-infotech-hyderabad-chennai-bengaluru-12-to-20-years-141226012583
+394,245,naukri,Cloud Engineer,Java Full Stack Developer,Mid-Level,On-site,5,6,17.75,16.45,2026-12-14,https://www.naukri.com/job-listings-java-full-stack-developer-xevyte-technologies-bengaluru-5-to-8-years-141226011936
+395,8,naukri,Cloud Engineer,Azure Cloud Engineer,Mid-Level,On-site,1,10,,12.95,2026-12-14,https://www.naukri.com/job-listings-azure-cloud-engineer-genpact-noida-hyderabad-bengaluru-7-to-12-years-041226021237
+396,8,naukri,Cloud Engineer,Cloud Architect Azure and AWS,Staff/Architect,On-site,1,9,,24.5,2026-12-14,https://www.naukri.com/job-listings-cloud-architect-azure-and-aws-genpact-noida-hyderabad-bengaluru-11-to-20-years-041226020043
+397,246,naukri,Cloud Engineer,Data Migration Specialist,Mid-Level,On-site,2,5,12.0,17.89,2026-12-14,https://www.naukri.com/job-listings-data-migration-specialist-telemax-bengaluru-4-to-8-years-141226011616
+398,247,naukri,Cloud Engineer,"Director, Head of Engineering,  Senior Engineering Manager",Staff/Architect,Hybrid,0,7,,26.74,2026-12-14,https://www.naukri.com/job-listings-director-head-of-engineering-senior-engineering-manager-iquanti-bengaluru-10-to-14-years-141226011152
+399,136,naukri,Cloud Engineer,Data Science Engineer- Senior Associate,Senior,On-site,2,2,,19.02,2026-12-14,https://www.naukri.com/job-listings-data-science-engineer-senior-associate-pwc-acceleration-center-india-kolkata-hyderabad-bengaluru-4-to-9-years-141226011048
+400,12,indeed,QA Automation Engineer,QA Engineer,Mid-Level,On-site,5,9,6.0,9.68,2026-12-14,https://in.indeed.com/viewjob?jk=51a8f0a40bd35670
+401,8,indeed,QA Automation Engineer,"Sr. Engineer, Testing & QA 4B",Senior,Remote,4,1,,20.26,2026-12-14,https://in.indeed.com/viewjob?jk=7c0c970f785572ef
+402,248,indeed,QA Automation Engineer,"Verification & Validation Engineer ( C# .NET, API - Test Automation)",Mid-Level,On-site,4,3,,16.28,2026-12-14,https://in.indeed.com/viewjob?jk=bab3ba7ac8fc49cc
+403,166,indeed,QA Automation Engineer,Senior Software Quality Assurance Engineer – Automation & Quality Engineering,Senior,On-site,4,7,,15.75,2026-12-14,https://in.indeed.com/viewjob?jk=6db0fab94aa72a1c
+404,45,indeed,QA Automation Engineer,Senior Test Lead - Embedded Software,Lead/Manager,On-site,4,3,,23.65,2026-12-14,https://in.indeed.com/viewjob?jk=fac2deb7db26822e
+405,249,indeed,QA Automation Engineer,Lead QA Engineer,Lead/Manager,On-site,5,6,,20.45,2026-12-12,https://in.indeed.com/viewjob?jk=a5354b3cda001453
+406,250,indeed,QA Automation Engineer,Senior SDET / QA Engineer – Agentic AI Platform,Senior,Remote,0,18,10.2,13.04,2026-12-12,https://in.indeed.com/viewjob?jk=dfb3f14e700e2910
+407,251,indeed,QA Automation Engineer,Systems Integration Engineer (OSS/BSS),Mid-Level,On-site,1,8,,15.69,2026-12-12,https://in.indeed.com/viewjob?jk=a1f37b3b00567e73
+408,252,indeed,QA Automation Engineer,SW Test Development Engineer 2,Mid-Level,On-site,4,8,,17.64,2026-12-11,https://in.indeed.com/viewjob?jk=3c66b6c0b53735f5
+409,21,indeed,QA Automation Engineer,Network Validation & Optical Qualification Engineer,Mid-Level,On-site,4,2,,20.95,2026-12-11,https://in.indeed.com/viewjob?jk=aea2040f5dec3acb
+410,21,indeed,QA Automation Engineer,Senior Network Validation & Optical Qualification Engineer,Senior,On-site,4,2,,20.57,2026-12-11,https://in.indeed.com/viewjob?jk=cd60dbc1a1f3448e
+411,253,indeed,QA Automation Engineer,"Associate Director, Software Engineering",Staff/Architect,Hybrid,1,7,33.3,29.65,2026-12-11,https://in.indeed.com/viewjob?jk=659d926bcf2a6578
+412,254,naukri,QA Automation Engineer,Quality Assurance and Automation Engineer,Mid-Level,On-site,4,3,11.5,13.16,2026-12-14,https://www.naukri.com/job-listings-quality-assurance-and-automation-engineer-valenta-ai-private-limited-mohali-bengaluru-delhi-ncr-5-to-7-years-141226026184
+413,255,naukri,QA Automation Engineer,QA Automation Engineer(Java+Playwright+Selenium)_Immediate,Mid-Level,On-site,5,8,12.5,12.02,2026-12-14,https://www.naukri.com/job-listings-qa-automation-engineer-java-playwright-selenium-immediate-kezan-consulting-gurugram-bengaluru-5-to-10-years-141226020710
+414,53,naukri,QA Automation Engineer,Api Tester,Mid-Level,On-site,5,11,12.5,14.05,2026-12-14,https://www.naukri.com/job-listings-api-tester-infosys-hyderabad-chennai-bengaluru-4-to-9-years-060826036655
+415,256,naukri,QA Automation Engineer,Engineer/ Senior Engineer- Service,Senior,On-site,4,0,,15.95,2026-12-14,https://www.naukri.com/job-listings-engineer-senior-engineer-service-kone-elevator-india-pvt-ltd-bengaluru-3-to-7-years-141226009185
+416,257,naukri,QA Automation Engineer,Multiple Vacancy - GCP/ AWS / Solution Architect/ PQC / AI engineer,Staff/Architect,On-site,4,6,,24.63,2026-12-14,https://www.naukri.com/job-listings-multiple-vacancy-gcp-aws-solution-architect-pqc-ai-engineer-black-and-white-business-solutions-hyderabad-gurugram-bengaluru-7-to-12-years-141226007185
+417,258,naukri,QA Automation Engineer,"IT Lead, IT Engineering/Senior IT Engineering",Lead/Manager,Hybrid,1,5,,21.13,2026-12-14,https://www.naukri.com/job-listings-it-lead-it-engineering-senior-it-engineering-logixhealth-coimbatore-bengaluru-9-to-12-years-211026009359
+418,259,naukri,QA Automation Engineer,MLOps Engineer,Mid-Level,On-site,1,11,,15.17,2026-12-14,https://www.naukri.com/job-listings-mlops-engineer-velocitai-digital-bengaluru-5-to-8-years-141226504262
+419,260,naukri,QA Automation Engineer,"Engineer, Sr. - Embedded Systems",Senior,Hybrid,4,1,,19.98,2026-12-14,https://www.naukri.com/job-listings-engineer-sr-embedded-systems-lam-research-bengaluru-2-to-7-years-141226504068
+420,223,naukri,QA Automation Engineer,uCMDB Engineer,Mid-Level,On-site,4,2,,16.86,2026-12-14,https://www.naukri.com/job-listings-ucmdb-engineer-ericsson-india-global-services-pvt-ltd-bengaluru-5-to-8-years-141226503810
+421,244,naukri,QA Automation Engineer,Design & Development Engineers- Pune (F2F Interview in Bangalore),Mid-Level,On-site,4,0,,11.65,2026-12-13,https://www.naukri.com/job-listings-design-development-engineers-pune-f2f-interview-in-bangalore-larsen-toubro-l-t-pune-bengaluru-3-to-8-years-131226004565
+422,41,naukri,QA Automation Engineer,Quality Assurance and Automation Engineer,Mid-Level,On-site,5,12,,14.85,2026-12-13,https://www.naukri.com/job-listings-quality-assurance-and-automation-engineer-optum-noida-hyderabad-bengaluru-3-to-8-years-131226002314
+423,261,naukri,QA Automation Engineer,"Java full stack Developer, Bangalore / Chennai",Mid-Level,On-site,5,9,,16.66,2026-12-12,https://www.naukri.com/job-listings-java-full-stack-developer-bangalore-chennai-augusta-infotech-chennai-bengaluru-5-to-9-years-121226008285
+424,262,indeed,Cybersecurity Analyst,Security Operations Center Analyst,Mid-Level,On-site,4,1,,20.53,2026-12-14,https://in.indeed.com/viewjob?jk=ff57aaf27bc5408a
+425,263,indeed,Cybersecurity Analyst,Security Analyst I,Mid-Level,On-site,1,4,,18.69,2026-12-14,https://in.indeed.com/viewjob?jk=cf206584b50da436
+426,264,indeed,Cybersecurity Analyst,Senior Cybersecurity Analyst,Senior,Remote,4,4,,18.12,2026-12-14,https://in.indeed.com/viewjob?jk=2cd96fb5918a3226
+427,265,indeed,Cybersecurity Analyst,Business Analyst – AI Solutions,Mid-Level,On-site,0,2,5.11,17.36,2026-12-14,https://in.indeed.com/viewjob?jk=4fe2724c36ed5247
+428,252,indeed,Cybersecurity Analyst,Sr Cybersecurity Analyst,Senior,On-site,4,1,,22.06,2026-12-11,https://in.indeed.com/viewjob?jk=1616efeac2820e59
+429,181,indeed,Cybersecurity Analyst,Lead Business Analyst - Security and ServiceNow,Lead/Manager,On-site,4,2,,25.13,2026-12-11,https://in.indeed.com/viewjob?jk=88e7a1ec487702dd
+430,266,naukri,Cybersecurity Analyst,FP&A Analyst-US Shift,Mid-Level,On-site,4,3,,15.67,2026-12-14,https://www.naukri.com/job-listings-fp-a-analyst-us-shift-winfort-pune-bengaluru-4-to-9-years-141226011571
+431,212,naukri,Cybersecurity Analyst,Data Scientist-Artificial Intelligence,Mid-Level,On-site,0,12,,15.64,2026-12-14,https://www.naukri.com/job-listings-data-scientist-artificial-intelligence-ibm-india-pvt-limited-bengaluru-20-to-22-years-141226904061
+432,212,naukri,Cybersecurity Analyst,Data Scientist-Artificial Intelligence,Mid-Level,On-site,0,13,,15.61,2026-12-14,https://www.naukri.com/job-listings-data-scientist-artificial-intelligence-ibm-india-pvt-limited-bengaluru-18-to-20-years-141226903969
+433,267,naukri,Cybersecurity Analyst,Data Scientist,Mid-Level,On-site,2,4,15.0,17.27,2026-12-14,https://www.naukri.com/job-listings-data-scientist-g-t-d-technologies-bengaluru-4-to-8-years-141226003496
+434,268,naukri,Cybersecurity Analyst,IND_Sr Analyst FDS&A,Mid-Level,On-site,4,1,,21.3,2026-12-14,https://www.naukri.com/job-listings-ind-sr-analyst-fds-a-lowes-services-india-private-limited-bengaluru-3-to-5-years-141226504284
+435,269,naukri,Cybersecurity Analyst,EDD Analyst,Mid-Level,Hybrid,4,0,,9.49,2026-12-14,https://www.naukri.com/job-listings-edd-analyst-bluevine-bengaluru-3-to-5-years-141226504026
+436,270,naukri,Cybersecurity Analyst,Data Scientist,Mid-Level,On-site,2,10,,16.79,2026-12-14,https://www.naukri.com/job-listings-data-scientist-zorba-ai-bengaluru-hybrid-4-to-8-years-141226503983
+437,271,naukri,Cybersecurity Analyst,Analyst,Mid-Level,On-site,4,0,,11.65,2026-12-14,https://www.naukri.com/job-listings-analyst-xoom-inc-bengaluru-1-to-6-years-141226503460
+438,272,naukri,Cybersecurity Analyst,One Identity Manager Developer,Lead/Manager,On-site,4,4,,20.1,2026-12-14,https://www.naukri.com/job-listings-one-identity-manager-developer-cyber-identity-solutions-bengaluru-5-to-10-years-141226502256
+439,257,naukri,Cybersecurity Analyst,Data Scientist,Mid-Level,On-site,4,3,27.5,24.46,2026-12-12,https://www.naukri.com/job-listings-data-scientist-black-and-white-business-solutions-bengaluru-8-to-12-years-121226011248
+440,257,naukri,Cybersecurity Analyst,Data Scientist,Mid-Level,On-site,4,3,27.5,24.46,2026-12-12,https://www.naukri.com/job-listings-data-scientist-black-and-white-business-solutions-bengaluru-8-to-13-years-121226010671
+441,160,indeed,Project Manager,Project Manager,Lead/Manager,Hybrid,3,2,,21.36,2026-12-14,https://in.indeed.com/viewjob?jk=9e944d4b7683472b
+442,273,indeed,Project Manager,Junior Project Manager,Junior,On-site,3,0,3.6,5.04,2026-12-14,https://in.indeed.com/viewjob?jk=275f920b7479e2ba
+443,7,indeed,Project Manager,Technical Project Manager,Lead/Manager,On-site,4,0,11.72,12.95,2026-12-14,https://in.indeed.com/viewjob?jk=b668273c43610614
+444,274,indeed,Project Manager,STC Solutions Project Manager,Lead/Manager,On-site,3,0,,8.28,2026-12-14,https://in.indeed.com/viewjob?jk=72a10ca6757a01b7
+445,98,indeed,Project Manager,Technical Project Manager,Lead/Manager,Hybrid,2,11,15.5,17.3,2026-12-14,https://in.indeed.com/viewjob?jk=b036776294c460f7
+446,8,indeed,Project Manager,Enterprise Sr. Project Manager 4D,Lead/Manager,Remote,4,1,,25.98,2026-12-14,https://in.indeed.com/viewjob?jk=8f4260f2665c486f
+447,275,indeed,Project Manager,Business Development Manager – Project Sales (Lighting),Lead/Manager,On-site,3,0,7.0,8.28,2026-12-14,https://in.indeed.com/viewjob?jk=e366d0d5c5488bd6
+448,276,indeed,Project Manager,Business Development Manager (Interior Desiging Projects),Lead/Manager,On-site,4,0,,12.95,2026-12-14,https://in.indeed.com/viewjob?jk=5754afb2afd5d7c5
+449,277,indeed,Project Manager,"Assistant, Project Coordination",Mid-Level,Hybrid,3,1,,19.85,2026-12-14,https://in.indeed.com/viewjob?jk=fd87da87122ef018
+450,278,indeed,Project Manager,Clinical Project Coordinator,Mid-Level,On-site,4,0,,11.65,2026-12-14,https://in.indeed.com/viewjob?jk=c1a47093a5e2654f
+451,277,indeed,Project Manager,"Principal Consultant, Project Management",Staff/Architect,Remote,3,2,,24.35,2026-12-14,https://in.indeed.com/viewjob?jk=6bc0a724d4fe07af
+452,220,indeed,Project Manager,"Project Lead, IT Prog/Proj Mgmt",Lead/Manager,On-site,3,0,,8.28,2026-12-14,https://in.indeed.com/viewjob?jk=8ed0b9e936bad652
+453,279,indeed,Project Manager,Marketing Project Manager,Lead/Manager,Hybrid,3,3,,22.28,2026-12-14,https://in.indeed.com/viewjob?jk=5469174b07856c7c
+454,29,indeed,Project Manager,Project Design Engineer,Mid-Level,Remote,4,0,,6.25,2026-12-14,https://in.indeed.com/viewjob?jk=48fea0774eec1b64
+455,280,indeed,Project Manager,Senior Project Lead,Lead/Manager,On-site,4,0,,12.95,2026-12-14,https://in.indeed.com/viewjob?jk=54afe1df6e5e1f4b
+456,281,indeed,Project Manager,Project Management Specialist,Mid-Level,On-site,3,1,,16.73,2026-12-14,https://in.indeed.com/viewjob?jk=c999c8964b236d26
+457,282,indeed,Project Manager,"Project Coordinator, Cardiac Solutions",Mid-Level,Remote,3,0,,5.63,2026-12-14,https://in.indeed.com/viewjob?jk=b5026bf60b5dc97d
+458,277,indeed,Project Manager,"Senior Consultant, Project Controls",Senior,Hybrid,3,2,,16.9,2026-12-14,https://in.indeed.com/viewjob?jk=fad23a1c43579539
+459,277,indeed,Project Manager,"Principal Engineer, Project Management",Staff/Architect,Hybrid,3,1,,27.1,2026-12-14,https://in.indeed.com/viewjob?jk=37aed6210e86c507
+460,101,indeed,Project Manager,PMO EXECUTIVE L1,Mid-Level,On-site,3,0,,5.85,2026-12-13,https://in.indeed.com/viewjob?jk=30fe55d2e328811a
+461,283,indeed,Project Manager,HVAC Project Engineer/Manager,Lead/Manager,On-site,3,0,8.4,8.28,2026-12-13,https://in.indeed.com/viewjob?jk=05d6dae6d1af8acf
+462,5,indeed,Project Manager,HW Project Manager for Comfort actuators,Lead/Manager,On-site,4,0,,12.95,2026-12-13,https://in.indeed.com/viewjob?jk=ebc71d20c2a879df
+463,5,indeed,Project Manager,Technical project manager (Spm-E) (MS/ENG-HWP3-XC),Lead/Manager,On-site,4,0,,12.95,2026-12-13,https://in.indeed.com/viewjob?jk=c9c33f37f3860a45
+464,284,indeed,Project Manager,Project Manager,Lead/Manager,On-site,3,0,,8.28,2026-12-12,https://in.indeed.com/viewjob?jk=4f4e799ac256eddd
+465,285,indeed,Project Manager,Construction Project Manager,Lead/Manager,On-site,3,0,6.28,8.28,2026-12-12,https://in.indeed.com/viewjob?jk=956670b55b059c22
+466,100,indeed,Project Manager,Senior Project Manager Purchasing,Lead/Manager,On-site,3,0,,8.28,2026-12-12,https://in.indeed.com/viewjob?jk=99cda61af793cbdd
+467,17,indeed,Project Manager,Project Status Manager,Lead/Manager,On-site,4,0,,12.95,2026-12-11,https://in.indeed.com/viewjob?jk=7529b731dd2fca50
+468,286,indeed,Project Manager,Project Coordinator,Mid-Level,On-site,3,0,4.2,5.85,2026-12-11,https://in.indeed.com/viewjob?jk=45b9f8eb6721fcf1
+469,287,indeed,Project Manager,Global Procurement - PMO Senior Specialist,Senior,Hybrid,3,0,,9.86,2026-12-11,https://in.indeed.com/viewjob?jk=82600722bd563bb3
+470,288,indeed,Project Manager,Senior Project Manager Design,Lead/Manager,On-site,3,1,,22.73,2026-12-11,https://in.indeed.com/viewjob?jk=8fb8af29dea563db
+471,289,indeed,Project Manager,Project Buyer (4-8 Years),Senior,On-site,3,0,,9.76,2026-12-11,https://in.indeed.com/viewjob?jk=8059b77a293d7db1
+472,290,indeed,Project Manager,Senior Oracle Fusion Project Manager,Lead/Manager,On-site,3,2,,22.44,2026-12-11,https://in.indeed.com/viewjob?jk=cf17191a8273bb5a
+473,291,naukri,Project Manager,Finishing Engineer,Mid-Level,On-site,3,0,4.0,5.85,2026-12-14,https://www.naukri.com/job-listings-finishing-engineer-meicon-group-bengaluru-2-to-3-years-141226025698
+474,291,naukri,Project Manager,Planning & QS Engineer (High Rise Residential),Mid-Level,On-site,3,0,7.5,5.85,2026-12-14,https://www.naukri.com/job-listings-planning-qs-engineer-high-rise-residential-meicon-group-bengaluru-5-to-10-years-141226024465
+475,292,naukri,Project Manager,CLOUD Finops / Program Manager,Lead/Manager,Hybrid,3,5,,20.97,2026-12-14,https://www.naukri.com/job-listings-cloud-finops-program-manager-jsm-consulting-inc-pune-bengaluru-mumbai-all-areas-8-to-12-years-141226024184
+476,230,naukri,Project Manager,Project Manager Customer Deal Desk Japanese Language Expert,Lead/Manager,On-site,4,0,15.0,12.95,2026-12-14,https://www.naukri.com/job-listings-project-manager-customer-deal-desk-japanese-language-expert-oracle-bengaluru-10-to-20-years-141226023833
+477,293,naukri,Project Manager,Technical Programme Manager,Lead/Manager,On-site,4,0,,12.95,2026-12-14,https://www.naukri.com/job-listings-technical-programme-manager-tesco-bengaluru-8-to-13-years-141226023408
+478,294,naukri,Project Manager,Operational Excellence Manager,Lead/Manager,On-site,3,0,,8.28,2026-12-14,https://www.naukri.com/job-listings-operational-excellence-manager-bvr-people-consulting-bengaluru-10-to-16-years-141226023304
+479,293,naukri,Project Manager,Technical Programme Manager- Tagetik or Anaplan OR EPM or SaaS Platfo,Lead/Manager,On-site,4,0,,12.95,2026-12-14,https://www.naukri.com/job-listings-technical-programme-manager-tagetik-or-anaplan-or-epm-or-saas-platfo-tesco-bengaluru-7-to-12-years-141226023170
+480,230,naukri,Project Manager,"Project Manager Customer Deal Desk, German Language",Lead/Manager,On-site,4,0,13.0,12.95,2026-12-14,https://www.naukri.com/job-listings-project-manager-customer-deal-desk-german-language-oracle-bengaluru-6-to-11-years-141226023169
+481,180,naukri,Project Manager,Scan2BIM Analyst I,Mid-Level,Hybrid,3,1,,17.51,2026-12-14,https://www.naukri.com/job-listings-scan2bim-analyst-i-ws-atkins-india-private-limited-bengaluru-3-to-6-years-141226922587
+482,295,naukri,Project Manager,Site Engineer  - Real Estate,Mid-Level,On-site,3,0,,5.85,2026-12-14,https://www.naukri.com/job-listings-site-engineer-real-estate-vista-spaces-bengaluru-4-to-6-years-141226922329
+483,296,naukri,Project Manager,Account Manager Civil Industry,Lead/Manager,On-site,3,0,10.0,8.28,2026-12-14,https://www.naukri.com/job-listings-account-manager-civil-industry-multi-recruit-bengaluru-10-to-20-years-230626031988
+484,8,naukri,Project Manager,"Technical Program Manager, Bangalore",Lead/Manager,On-site,3,0,,8.28,2026-12-14,https://www.naukri.com/job-listings-technical-program-manager-bangalore-genpact-bengaluru-15-to-22-years-270826029642
+485,53,naukri,Project Manager,"Atlassian, Jira (Immediate Joiners)",Mid-Level,On-site,4,4,,18.07,2026-12-14,https://www.naukri.com/job-listings-atlassian-jira-immediate-joiners-infosys-pune-bengaluru-mumbai-all-areas-5-to-9-years-301026026967
+486,297,naukri,Project Manager,Interior Project Manager,Lead/Manager,On-site,3,0,,8.28,2026-12-14,https://www.naukri.com/job-listings-interior-project-manager-ciao-green-mumbai-gurugram-bengaluru-5-to-10-years-260826014923
+487,298,naukri,Project Manager,Project Manager - Plotted Development,Lead/Manager,On-site,3,0,13.5,8.28,2026-12-14,https://www.naukri.com/job-listings-project-manager-plotted-development-oraiyan-groups-bengaluru-6-to-11-years-141226019807
+488,118,naukri,Project Manager,SAP Functional Project Manager with Public Cloud,Lead/Manager,On-site,3,0,,8.28,2026-12-14,https://www.naukri.com/job-listings-sap-functional-project-manager-with-public-cloud-capgemini-pune-bengaluru-mumbai-all-areas-10-to-18-years-170726028235
+489,299,naukri,Project Manager,Civil Construction Manager,Lead/Manager,On-site,3,0,6.5,8.28,2026-12-14,https://www.naukri.com/job-listings-civil-construction-manager-novel-office-bengaluru-3-to-6-years-301126004699
+490,299,naukri,Project Manager,Civil Project Manager - US Construction,Lead/Manager,On-site,3,0,6.5,8.28,2026-12-14,https://www.naukri.com/job-listings-civil-project-manager-us-construction-novel-office-bengaluru-3-to-6-years-041125927813
+491,300,naukri,Project Manager,Program Manager,Lead/Manager,On-site,4,0,,12.95,2026-12-14,https://www.naukri.com/job-listings-program-manager-avant-garde-corporate-services-private-limited-bengaluru-12-to-17-years-141226918884
+492,301,naukri,Project Manager,Manager / Senior Manager Projects,Lead/Manager,On-site,3,0,,8.28,2026-12-14,https://www.naukri.com/job-listings-manager-senior-manager-projects-godrej-chemicals-bengaluru-15-to-23-years-141226017549
+493,302,naukri,Project Manager,Site Supervisor,Mid-Level,On-site,3,0,,5.85,2026-12-14,https://www.naukri.com/job-listings-site-supervisor-kreatecube-bengaluru-1-to-5-years-141226917491
+494,303,naukri,Project Manager,Seo Manager,Lead/Manager,Remote,4,4,,19.03,2026-12-14,https://www.naukri.com/job-listings-seo-manager-wishup-bengaluru-5-to-10-years-091026000482
+495,303,naukri,Project Manager,Senior Customer Success Manager,Lead/Manager,Remote,4,0,,9.02,2026-12-14,https://www.naukri.com/job-listings-senior-customer-success-manager-wishup-bengaluru-3-to-8-years-100526000656
+496,303,naukri,Project Manager,Head Human Resource,Staff/Architect,Remote,4,1,,27.8,2026-12-14,https://www.naukri.com/job-listings-head-human-resource-wishup-bengaluru-9-to-14-years-151026031949
+497,304,naukri,Project Manager,Program Manager/ CSM,Lead/Manager,Hybrid,1,3,22.5,21.98,2026-12-14,https://www.naukri.com/job-listings-program-manager-csm-syndrome-newedge-bengaluru-15-to-24-years-141226013678
+498,195,naukri,Project Manager,Deputy Manager - HR Projects,Lead/Manager,On-site,3,0,,8.28,2026-12-14,https://www.naukri.com/job-listings-deputy-manager-hr-projects-tvs-credit-services-ltd-bengaluru-4-to-6-years-141226012756
+499,305,naukri,Project Manager,Senior Project Manager - Aziro,Lead/Manager,Hybrid,3,1,,24.49,2026-12-14,https://www.naukri.com/job-listings-senior-project-manager-aziro-aziro-noida-pune-bengaluru-8-to-13-years-141226010798
+500,306,naukri,Project Manager,SAP Project Manager,Lead/Manager,On-site,4,0,,12.95,2026-12-14,https://www.naukri.com/job-listings-sap-project-manager-lumbini-elite-solutions-services-kolkata-mumbai-bengaluru-10-to-15-years-141226010146
+501,307,naukri,Project Manager,Team Lead-Client Servicing,Lead/Manager,On-site,3,1,,24.67,2026-12-14,https://www.naukri.com/job-listings-team-lead-client-servicing-unitedlex-gurugram-bengaluru-4-to-8-years-140126015531
+502,308,naukri,Project Manager,Technical Project Manager(data engineer),Lead/Manager,On-site,3,1,27.5,24.67,2026-12-14,https://www.naukri.com/job-listings-technical-project-manager-data-engineer-infinityquest-it-services-chennai-bengaluru-10-to-19-years-291026030201
+503,195,naukri,Project Manager,Senior Program Manager - Product Portfolio & Digital Transformation,Lead/Manager,Hybrid,4,2,,22.4,2026-12-14,https://www.naukri.com/job-listings-senior-program-manager-product-portfolio-digital-transformation-tvs-credit-services-ltd-bengaluru-12-to-15-years-051026021993
+504,233,naukri,Project Manager,ERP Cutover Consultant,Mid-Level,On-site,3,0,,5.85,2026-12-14,https://www.naukri.com/job-listings-erp-cutover-consultant-algoleap-technologies-pvt-ltd-bangalore-rural-7-to-10-years-141226008935
+505,142,naukri,Project Manager,Technical Specialist,Mid-Level,On-site,0,4,20.0,18.63,2026-12-14,https://www.naukri.com/job-listings-technical-specialist-varite-hyderabad-chennai-bengaluru-8-to-12-years-141226008812
+506,307,naukri,Project Manager,Team Lead eDiscovery - Client Service,Lead/Manager,Remote,3,1,,24.25,2026-12-14,https://www.naukri.com/job-listings-team-lead-ediscovery-client-service-unitedlex-gurugram-bengaluru-4-to-8-years-131125025089
+507,53,naukri,Project Manager,Api Automation Tester (4-7 Years)- Hydb,Senior,On-site,4,3,12.75,15.98,2026-12-14,https://www.naukri.com/job-listings-api-automation-tester-4-7-years-hydb-infosys-hyderabad-chennai-bengaluru-4-to-7-years-031226014330
+508,53,naukri,Project Manager,Api Automation Tester (7-10)-Hydb,Mid-Level,On-site,4,1,15.0,17.84,2026-12-14,https://www.naukri.com/job-listings-api-automation-tester-7-10-hydb-infosys-hyderabad-chennai-bengaluru-7-to-10-years-031226015009
+509,309,naukri,Project Manager,Quantity Surveyor,Mid-Level,On-site,3,0,,5.85,2026-12-14,https://www.naukri.com/job-listings-quantity-surveyor-gopalan-enterprises-bengaluru-4-to-6-years-141126009043
+510,101,naukri,Project Manager,Salesforce Project Manager,Lead/Manager,On-site,4,1,32.5,28.23,2026-12-14,https://www.naukri.com/job-listings-salesforce-project-manager-wipro-pune-chennai-bengaluru-10-to-15-years-141226007636
+511,211,naukri,Project Manager,Package Consultant-SAP HANA Analytics,Mid-Level,On-site,4,1,,19.38,2026-12-14,https://www.naukri.com/job-listings-package-consultant-sap-hana-analytics-net-connect-hyderabad-bengaluru-6-to-9-years-141226006765
+512,211,naukri,Project Manager,IN Project Manager - ADM,Lead/Manager,On-site,3,0,,8.28,2026-12-14,https://www.naukri.com/job-listings-in-project-manager-adm-net-connect-bengaluru-5-to-6-years-141226006604
+513,310,naukri,Project Manager,Walk-in || Siebel CRM Deployment Executive,Mid-Level,On-site,4,0,2.5,11.65,2026-12-14,https://www.naukri.com/job-listings-siebel-crm-deployment-executive-t-m-services-consulting-bengaluru-0-to-4-years-141226006339
+514,311,naukri,Project Manager,SAP Project / Program manager,Lead/Manager,On-site,4,0,,12.95,2026-12-14,https://www.naukri.com/job-listings-sap-project-program-manager-tech-mahindra-bengaluru-12-to-22-years-100726010639
+515,311,naukri,Project Manager,SAP AMS Program Manager,Lead/Manager,On-site,4,0,32.5,12.95,2026-12-14,https://www.naukri.com/job-listings-sap-ams-program-manager-tech-mahindra-pune-bengaluru-mumbai-all-areas-15-to-24-years-230326011572
+516,312,naukri,Project Manager,Application Engineer,Mid-Level,On-site,1,8,,15.99,2026-12-14,https://www.naukri.com/job-listings-application-engineer-naukri-assist-bengaluru-8-to-15-years-141226006256
+517,313,naukri,Project Manager,Windchill ESI PLM Technical Consultant,Mid-Level,On-site,4,3,,17.53,2026-12-14,https://www.naukri.com/job-listings-windchill-esi-plm-technical-consultant-sellcraft-global-solutions-bengaluru-6-to-8-years-141226006209
+518,314,indeed,Project Manager,Project Co-ordinator,Mid-Level,On-site,3,0,6.0,5.85,2026-12-14,https://in.indeed.com/viewjob?jk=7728f6b5e1f2c1af
+519,315,indeed,Project Manager,Manager - Placement & Alumni,Lead/Manager,On-site,4,0,13.5,12.95,2026-12-14,https://in.indeed.com/viewjob?jk=6f11e5bb8d15409e
+520,316,indeed,Project Manager,Program Manager,Lead/Manager,On-site,3,0,4.8,8.28,2026-12-14,https://in.indeed.com/viewjob?jk=e9de41aeef90fb3a
+521,317,indeed,Project Manager,"Lead, Customer Experience Program Manager",Lead/Manager,On-site,4,1,,24.34,2026-12-14,https://in.indeed.com/viewjob?jk=b6b24f01ceb4d95f
+522,318,indeed,Project Manager,Head Operations - Real Estate,Staff/Architect,On-site,3,0,16.2,13.84,2026-12-14,https://in.indeed.com/viewjob?jk=d09e8b3b90f99367
+523,319,indeed,Project Manager,Admin Executive,Mid-Level,On-site,4,0,5.0,11.65,2026-12-14,https://in.indeed.com/viewjob?jk=f88f4041bcbfcf6a
+524,320,indeed,Project Manager,Senior Client Servicing Executive,Senior,On-site,4,0,9.0,15.95,2026-12-14,https://in.indeed.com/viewjob?jk=4f1cf7c6b7f6451a
+525,321,indeed,Project Manager,QC MANAGER,Lead/Manager,On-site,3,0,10.2,8.28,2026-12-14,https://in.indeed.com/viewjob?jk=ff3b2a11f93b206a
+526,322,indeed,Project Manager,Client Acquisition & Relationship Executive,Mid-Level,On-site,4,0,4.2,11.65,2026-12-14,https://in.indeed.com/viewjob?jk=b5d71d3f09ce4595
+527,101,indeed,Project Manager,President,Mid-Level,On-site,4,0,,11.65,2026-12-14,https://in.indeed.com/viewjob?jk=51c5558caa98e093
+528,323,indeed,Project Manager,Communications Manager and Management Support,Lead/Manager,On-site,4,0,,12.95,2026-12-14,https://in.indeed.com/viewjob?jk=87a6c93d70c2cc0d
+529,45,indeed,Project Manager,Business Analyst,Mid-Level,On-site,4,0,,11.65,2026-12-14,https://in.indeed.com/viewjob?jk=0448c0a832f6e2a7
+530,324,indeed,Project Manager,Procurement Manager,Lead/Manager,On-site,4,0,12.5,12.95,2026-12-14,https://in.indeed.com/viewjob?jk=993617a2cb264bcd
+531,325,indeed,Project Manager,Assistant Manager Business Development,Lead/Manager,On-site,4,0,8.0,12.95,2026-12-14,https://in.indeed.com/viewjob?jk=03b9c6a3425387bf
+532,326,indeed,Project Manager,Sales Manager,Lead/Manager,On-site,4,0,12.6,12.95,2026-12-14,https://in.indeed.com/viewjob?jk=6bbc61573fd996ba
+533,327,indeed,Project Manager,"Channel Sales Manager, KEYA The Urban Forest",Lead/Manager,On-site,3,0,9.0,8.28,2026-12-14,https://in.indeed.com/viewjob?jk=3a38e30c4fd3c19f
+534,328,indeed,Project Manager,Asst. Manager - HR,Lead/Manager,On-site,4,0,6.6,12.95,2026-12-14,https://in.indeed.com/viewjob?jk=ebc7bfe5c68c5d9d
+535,329,indeed,Project Manager,Technical Business Development Engineer,Mid-Level,On-site,3,0,8.82,5.85,2026-12-14,https://in.indeed.com/viewjob?jk=4fe4c94b4f36f360
+536,330,indeed,Project Manager,Business Development Manager (BDM),Lead/Manager,On-site,4,0,6.0,12.95,2026-12-14,https://in.indeed.com/viewjob?jk=693b9221ce59d38e
+537,144,indeed,Project Manager,Senior Program Manager,Lead/Manager,Hybrid,4,0,,11.57,2026-12-14,https://in.indeed.com/viewjob?jk=a29719df79034f69
+538,331,indeed,Project Manager,Horticulture Executive,Mid-Level,On-site,3,0,4.5,5.85,2026-12-14,https://in.indeed.com/viewjob?jk=eb933c60ff54ba31
+539,332,indeed,Project Manager,Business Development Associate,Mid-Level,On-site,4,0,3.9,11.65,2026-12-14,https://in.indeed.com/viewjob?jk=1338c87f454b983b
+540,333,indeed,Project Manager,Guest Relation Executive,Mid-Level,On-site,3,0,4.38,5.85,2026-12-13,https://in.indeed.com/viewjob?jk=3d2fbf111f8262ea
+541,334,indeed,Project Manager,General Manager,Lead/Manager,On-site,4,0,12.3,12.95,2026-12-12,https://in.indeed.com/viewjob?jk=23d807b5b1c24af5
+542,176,indeed,Project Manager,Associate Director | Program Manager | Bengaluru | Engineering | Platform Development & Integration,Staff/Architect,Hybrid,3,5,,25.97,2026-12-12,https://in.indeed.com/viewjob?jk=ce1dae2d80eaccf3
+543,335,indeed,Project Manager,Business Development Manager-EV Charging Station,Lead/Manager,On-site,4,0,7.2,12.95,2026-12-12,https://in.indeed.com/viewjob?jk=792c4039e528fafc
+544,336,indeed,Project Manager,Site Coordinator,Mid-Level,On-site,3,0,3.72,5.85,2026-12-12,https://in.indeed.com/viewjob?jk=3c03f7e60234b187
+545,38,indeed,Project Manager,Program Director,Staff/Architect,Hybrid,3,0,,14.44,2026-12-11,https://in.indeed.com/viewjob?jk=f4b8d26a159f2acd
+546,337,indeed,Project Manager,Program Manager,Lead/Manager,On-site,3,1,,24.67,2026-12-11,https://in.indeed.com/viewjob?jk=1e9d8be99874088a
+547,164,indeed,Project Manager,Associate Consultant,Mid-Level,On-site,4,0,,11.65,2026-12-11,https://in.indeed.com/viewjob?jk=b0b297d1ec751ba5
+548,338,naukri,Project Manager,Senior Servicenow Developer,Senior,On-site,4,0,,15.95,2026-12-14,https://www.naukri.com/job-listings-senior-servicenow-developer-net2source-llp-hyderabad-bengaluru-7-to-10-years-141226021792
+549,215,naukri,Project Manager,Power Bi Developer,Mid-Level,On-site,2,3,,15.94,2026-12-14,https://www.naukri.com/job-listings-power-bi-developer-onzestt-services-hyderabad-bengaluru-india-5-to-10-years-141226019710
+550,215,naukri,Project Manager,Python Automation Engineer,Mid-Level,On-site,5,4,,18.24,2026-12-14,https://www.naukri.com/job-listings-python-automation-engineer-onzestt-services-bengaluru-6-to-11-years-141226019448
+551,75,naukri,Project Manager,Pmo Lead,Lead/Manager,On-site,4,4,,21.03,2026-12-14,https://www.naukri.com/job-listings-pmo-lead-peoplexm-technologies-bengaluru-10-to-15-years-141226019049
+552,312,naukri,Project Manager,Solution Architect - Skills and Reusability,Staff/Architect,On-site,0,2,,22.64,2026-12-14,https://www.naukri.com/job-listings-solution-architect-skills-and-reusability-naukri-assist-bengaluru-12-to-18-years-141226013131
+553,339,naukri,Project Manager,Autosar Software Integrator,Mid-Level,On-site,4,0,,11.65,2026-12-14,https://www.naukri.com/job-listings-autosar-software-integrator-tata-elxsi-bengaluru-4-to-8-years-260626015790
+554,339,naukri,Project Manager,Autosar Architect / SME,Staff/Architect,On-site,4,1,,27.93,2026-12-14,https://www.naukri.com/job-listings-autosar-architect-sme-tata-elxsi-bengaluru-10-to-15-years-011026031641
+555,340,naukri,Project Manager,Guidewire BillingCenter Developer,Mid-Level,On-site,5,8,,11.64,2026-12-14,https://www.naukri.com/job-listings-guidewire-billingcenter-developer-axiom-global-technologies-bengaluru-4-to-9-years-051126037400
+556,341,naukri,Project Manager,Senior Scrum Master,Senior,Hybrid,4,2,,17.74,2026-12-14,https://www.naukri.com/job-listings-senior-scrum-master-sg-india-bengaluru-4-to-8-years-141226009074
+557,53,naukri,Project Manager,Sap Abap Consultant,Mid-Level,On-site,4,1,,21.94,2026-12-14,https://www.naukri.com/job-listings-sap-abap-consultant-infosys-kolkata-chennai-bengaluru-5-to-10-years-111226039278
+558,53,naukri,Project Manager,Sap Abap Developer,Mid-Level,On-site,4,1,,21.94,2026-12-14,https://www.naukri.com/job-listings-sap-abap-developer-infosys-noida-kolkata-bengaluru-5-to-10-years-141226008142
+559,53,naukri,Project Manager,Sap Security Consultant,Mid-Level,On-site,4,0,,11.65,2026-12-14,https://www.naukri.com/job-listings-sap-security-consultant-infosys-noida-pune-bengaluru-5-to-10-years-141226008269
+560,53,naukri,Project Manager,Sap Abap Developer,Mid-Level,On-site,4,1,,21.94,2026-12-14,https://www.naukri.com/job-listings-sap-abap-developer-infosys-kolkata-chennai-bengaluru-5-to-10-years-071226016818
+561,53,naukri,Project Manager,Sap Abap Developer,Mid-Level,On-site,4,1,,21.94,2026-12-14,https://www.naukri.com/job-listings-sap-abap-developer-infosys-chennai-coimbatore-bengaluru-5-to-10-years-111126022381
+562,53,naukri,Project Manager,Sap Abap Developer,Mid-Level,On-site,4,1,,21.94,2026-12-14,https://www.naukri.com/job-listings-sap-abap-developer-infosys-kolkata-chennai-bengaluru-2-to-7-years-051126036234
+563,53,naukri,Project Manager,Sap Abap Consultant,Mid-Level,On-site,4,1,,21.94,2026-12-14,https://www.naukri.com/job-listings-sap-abap-consultant-infosys-hyderabad-chennai-bengaluru-2-to-7-years-201126029549
+564,211,naukri,Project Manager,IN Project Administrator - Project Support,Mid-Level,On-site,3,0,,5.85,2026-12-14,https://www.naukri.com/job-listings-in-project-administrator-project-support-net-connect-bengaluru-3-to-6-years-141226008128
+565,342,naukri,Project Manager,Salesforce LWC- Senior Consultant,Senior,On-site,4,3,,21.67,2026-12-14,https://www.naukri.com/job-listings-salesforce-lwc-senior-consultant-deloitte-us-india-offices-hyderabad-pune-bengaluru-6-to-9-years-141226007676
+566,212,naukri,Project Manager,Project Manager-SAP HANA,Lead/Manager,On-site,4,1,,28.23,2026-12-14,https://www.naukri.com/job-listings-project-manager-sap-hana-ibm-india-pvt-limited-bengaluru-14-to-20-years-141226903906
+567,338,naukri,Project Manager,Senior Infrastructure Engineer,Senior,Hybrid,1,7,,17.23,2026-12-14,https://www.naukri.com/job-listings-senior-infrastructure-engineer-net2source-llp-bengaluru-10-to-15-years-141226003234
+568,215,naukri,Project Manager,MES Analytics Consultant,Mid-Level,On-site,1,2,,19.88,2026-12-13,https://www.naukri.com/job-listings-mes-analytics-consultant-onzestt-services-bengaluru-5-to-10-years-131226003595
+569,215,naukri,Project Manager,C# .NET Technical Lead,Lead/Manager,On-site,5,1,,23.05,2026-12-12,https://www.naukri.com/job-listings-c-net-technical-lead-onzestt-services-bengaluru-8-to-13-years-121226012485
+570,215,naukri,Project Manager,Electrical Industrial Control Panel,Mid-Level,On-site,4,0,,11.65,2026-12-12,https://www.naukri.com/job-listings-electrical-industrial-control-panel-onzestt-services-bengaluru-5-to-10-years-121226012431
+571,215,naukri,Project Manager,Enovia Developer,Mid-Level,On-site,5,5,,18.07,2026-12-12,https://www.naukri.com/job-listings-enovia-developer-onzestt-services-hyderabad-chennai-bengaluru-4-to-9-years-121226011070
+572,343,naukri,Project Manager,Salesforce Architect,Staff/Architect,On-site,4,2,22.5,23.78,2026-12-12,https://www.naukri.com/job-listings-salesforce-architect-frontial-technologies-bengaluru-7-to-12-years-121226008757
+573,140,naukri,Project Manager,Service Delivery Lead / Manager - Presales,Lead/Manager,On-site,4,3,,20.93,2026-12-11,https://www.naukri.com/job-listings-service-delivery-lead-manager-presales-tiger-analytics-chennai-bengaluru-10-to-15-years-111226040452
+574,344,naukri,Project Manager,Project Manager ( Immediate Joiner),Lead/Manager,Hybrid,3,1,,24.49,2026-12-11,https://www.naukri.com/job-listings-project-manager-immediate-joiner-snapbizz-cloudtech-bengaluru-2-to-3-years-111226040208
+575,345,naukri,Project Manager,Digital Experience & Journey Manager,Lead/Manager,On-site,4,1,,23.33,2026-12-11,https://www.naukri.com/job-listings-digital-experience-journey-manager-hdfc-bank-mumbai-bengaluru-11-to-15-years-111226040037
