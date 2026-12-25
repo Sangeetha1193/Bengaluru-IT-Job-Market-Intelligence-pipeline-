@@ -1,395 +1,342 @@
 company_id,company_name
-1,Appzeon
-2,Optum
-3,Tesco
-4,JPMorganChase
-5,NatWest Group
-6,Digital Visibility Concepts (DVC)
-7,BT Group
-8,GWC Data.ai
-9,Moody's
-10,NIKE
-11,United Airlines
-12,HCLTech
-13,Atria Institute of Technology
-14,UST
-15,HENSOLDT India LTD
-16,ROHDE & SCHWARZ GmbH & Co. KG
-17,Apple
-18,Greendzine Technologies
-19,Siddhanam Consultancy Services
-20,Ajath Infotech Pvt.Ltd
-21,Deloitte
-22,Bayer
-23,ICC Staffing Services
-24,Streamline Healthcare Solutions
-25,Ansira
-26,Q2ebanking
-27,Kyndryl
-28,Goldman Sachs
-29,Unisys
-30,Dell Technologies
-31,Sainik Zone
-32,DataArt
-33,Relevance Lab
-34,Scopely
-35,Satyukt Analytics
-36,Quest Global
-37,GE Vernova
-38,ClanX
-39,Guidewire
-40,NVIDIA
-41,Uber
-42,Novotree Minds Consulting
-43,GSN Consulting
-44,Accion Labs
-45,Veripark
-46,Select Source International
-47,Obox Hr Solution
-48,MBit
-49,Resource Excellence India
-50,Infosys
-51,Ample Enterprise Technologies
-52,Hi Tides Consulting
-53,Evnek
-54,Nobl Q
-55,Sage It
-56,Ontime Global
-57,Kalki Communication Technologies
-58,Orcapod Consulting Services
-59,Lecan Solutions
-60,Mancraft Consulting
-61,Seacross Recruitment Services
-62,Capgemini
-63,Cirruslabs
-64,Oracle
-65,Allegis Global Solutions (AGS)
-66,Tech Mahindra
-67,Independent Recruitment Consultant (freelancer)
-68,Boutiqaat Services
-69,Teknuova
-70,Vaspp Technologies
-71,EchoStar
-72,Arrow Electronics
-73,Google
-74,Hatti Food
-75,Everbridge
-76,GE HealthCare
-77,EY
-78,Pearson
-79,Rippling
-80,Bread Financial
-81,Clann Staffing
-82,NetApp
-83,ExxonMobil
-84,Cognizant
-85,Amazon.com
-86,Elsevier
-87,NeST Digital
-88,RELX Group
-89,Shining Stars Institution & travels
-90,Herbalife
-91,Symphoni Hr
-92,PlanetSpark
-93,ADROITENT
-94,Standard Chartered Bank
-95,State Street
-96,Persistent Systems
-97,NUDES Architectures
-98,eBay
-99,GSSTech Group
-100,Thazar Services LLP
-101,Fujitsu
-102,Pegasystems
-103,Luxoft
-104,Varthana
-105,LTM Limited
-106,Sage
-107,Cargill
-108,TE Connectivity
-109,Wipro
-110,Prudential Plc
-111,Disney (India) Private Limited
-112,Genpact
-113,PayPal
-114,Elanco
-115,Revivzglobal
-116,Career Click
-117,VGreenTek
-118,PwC Acceleration Center India
-119,Kanary Staffing
-120,PwC India
-121,Quess IT Solutions
-122,Deloitte Shared Services India
-123,Tiger Analytics
-124,Indium Software
-125,Rarr Technologies
-126,Shell Infotech
-127,The Glove
-128,Happiest Minds Technologies
-129,Lancesoft
-130,L&T Technology Services(Intelliswift )
-131,EXL
-132,Taal Tech India
-133,Tecnoprism
-134,Visa Consolidated Support Services India
-135,Okta
-136,Talentstream
-137,Qualcomm
-138,Société Générale
-139,Sourcedear
-140,Weekday
-141,Smytten
-142,Sécheron Hasler Group
-143,Jacobs
-144,MUFG
-145,10decoders
-146,Navan
-147,World Resources Institute
-148,Dualmindz
-149,Deutsche Bank
-150,Levi Strauss
-151,Medidata Solutions
-152,GE Aerospace
-153,Gainwell Technologies LLC
-154,Haleon
-155,Citi
-156,Allica Bank
-157,Innover Digital
-158,Bct Consulting
-159,Exiger Technologies
-160,HR India Solutions
-161,Workplace Options
-162,Twin Health
-163,Coupang
-164,Sprinklr
-165,Target
-166,Coupang Internal
-167,Mobility Global
-168,Fidelity International
-169,American Express
-170,"CAI (Computer Aid, Inc.)"
-171,EXL Service
-172,Visa
-173,Rubrik
-174,JB Poindexter (India) Private Limited
-175,Loop Health
-176,Honeywell
-177,Thomson Reuters
-178,NAVEX
-179,Airbus
-180,ABB
-181,Capco
-182,Candescent (Digital First Holdings LLC)
-183,Aim Multiskills Jobs
-184,Creative Hands HR
-185,AtkinsRéalis
-186,Thyrocare
-187,Qualitest
-188,Voya India
-189,Estuate Software
-190,Renaissance Academy Of Wisdom
-191,Talentbridge
-192,Apexon
-193,KPI Partners
-194,Erudio Technologies
-195,Orogoo Services INC
-196,Solventum
-197,Intel Corporation
-198,TueSpot Solutions
-199,Alcon
-200,Palo Alto Networks
-201,Forterro
-202,Broadridge
-203,Sigmoid
-204,Amantya Technologies
-205,Motherson Technology Services Limited
-206,Bootlabs
-207,Nagarro
-208,Hexaware Technologies
-209,Kasmo Cloud Solutions
-210,Benovymed Healthcare
-211,Impelsys
-212,Navikenz India
-213,Darahaas Global Services
-214,Sanjivani Edge
-215,Digicrew Chennai Office
-216,Accenture
-217,Epam Systems
-218,Black And White Business Solutions
-219,Timecode Technologies
-220,Atyeti
-221,Axcess Tech Systems India
-222,Everforth Quinnox
-223,Kaplan
-224,MongoDB
-225,LiveWire Coimbatore - Hope College | Sundarapuram
-226,Ericsson
-227,JFrog
-228,Tarento Technologies Pvt. Ltd.
-229,Hire Sphere
-230,FCT
-231,Eurofins GSC IT DC
-232,CloudVictor
-233,Microland
-234,Openturf
-235,Cisco
-236,MrMed
-237,Photon
-238,TVS Motor
-239,Sutherland
-240,Vervenest Technologies
-241,CAI Software
-242,KIDDE-DEUGRA Brandschutzsysteme GmbH
-243,MillerKnoll
-244,AMETEK
-245,Rockwell Automation
-246,West Pharmaceutical Services
-247,Millennium Management
-248,Haparz
-249,SentinelOne
-250,Alteryx
-251,Chevron
-252,Nespresso
-253,Machinify India
-254,Broadcom
-255,Microchip Technology
-256,Millennium Consulting
-257,Augusta Infotech
-258,ToppersEdge.com India
-259,Machfox Hydraulics And Lubrication Systems
-260,Advance Career Solutions
-261,Medi Assist
-262,Evolvea Consultancy Kolar
-263,LTM
-264,Volvo Group
-265,Cigna
-266,GROTH
-267,Aco Technology Centre
-268,Netsmart Technologies
-269,Glocal Manpower
-270,Nexa Core
-271,Synopsys
-272,Apcell Infotech
-273,Collabera Talent Solutions
-274,VI SON
-275,Jade Global
-276,Airwallex
-277,RSM
-278,IG Group
-279,Siemens
-280,CloudSek
-281,Avanade
-282,Information Services Group
-283,YASH Technologies
-284,Mphasis
-285,IBM
-286,Acesoft Labs
-287,Eloelo
-288,Rzr
-289,MUFG Bank
-290,Iflowtech Solutions
-291,Iqvia Biotech
-292,Erayaa Builders & Developer
-293,Renus Tech
-294,Forsys
-295,BMW Techworks India
-296,Amakshar Technology
-297,Birlasoft
-298,Randstad
-299,Vipany Global
-300,Xoom
-301,Orchestra Technology
-302,Chubb Fire & Security
-303,Credvest India Pvt Ltd
-304,tvasta project management consultants
-305,Hitachi Energy
-306,Dezy
-307,Fabton Infraprojects Pvt Ltd
-308,Teradyne
-309,Creative Khichdi
-310,JLL
-311,Aptiv
-312,Westernacher Consulting
-313,Meraki Labs
-314,Flexilogins
-315,Presstonic Engineering Limited
-316,Prime Mind Global private Limited
-317,Yatnavat Technologies Private Limited
-318,Illumina
-319,Increff
-320,Avnet
-321,Infineon Technologies
-322,Thakral One
-323,GeekyAnts
-324,Cytiva
-325,ALSTOM
-326,Trane Technologies
-327,Amadeus
-328,Vodafone
-329,Emerson
-330,Newpage Digital Healthcare solutions
-331,Burgeon It Services
-332,Jyothi Electricals
-333,Digital Instruments And Control Systems
-334,2coms
-335,Rosetta Resorts And Holiday Homes
-336,Milltec Machinery
-337,Raise
-338,Larsen & Toubro (L&T)
-339,Tata Consulting Engineers
-340,Innovationm
-341,Iitjobs Inc.
-342,Metaphor Infotech Mumbai
-343,Eilglobal It Solutions And Services
-344,Kroll
-345,FIS
-346,Meesho
-347,P Vineela & Co
-348,Covenantminds
-349,Teamware Solutions
-350,Applied Materials
-351,Matrix Hr Technologies
-352,Indian Institute of Science (IISC)
-353,Ceasefire
-354,Amberstone Properties
-355,Regional Rehabilitation Centre - Bangalore Baptist Hospital
-356,Ntech IT Solutions Private Limited
-357,Bureau Veritas
-358,S M Engineering Solutions
-359,Centre for Developmental Education
-360,Antique Network Solutions Pvt.Ltd
-361,Vanshika's Nature's Harmony
-362,HAPBCO CONSTRUCTIONS
-363,Recruit AI Assist
-364,Grab
-365,PhonePe
-366,Capstone Global
-367,RightTutor
-368,Admitworks
-369,ZeOmega Infotech Pvt Ltd
-370,Kotak Securities Ltd
-371,Bosch
-372,Servu Facilities Management
-373,Hammer and Nail
-374,Talent Aquisition Consultant
-375,GGE Services Pvt Ltd
-376,Adobe
-377,RSM's India Global Capability Center
-378,Primus Global Technologies
-379,Alankit
-380,Absika Solutions
-381,PJP Foods India
-382,SOBHA
-383,Sampoorna Consultants
-384,Inspiration Manpower Consultancy
-385,Dbiz.ai
-386,Trukker Technologies
-387,SKY Top Builders
-388,Singlax Consulting Services Thane
-389,Actalent Services
-390,CareerFit.ai
-391,Novel Office
-392,Fabton Infraprojects
-393,Jindal Aluminium
-394,Miles Education
+1,OBOX HR Solutions
+2,Cisco
+3,Exostar India
+4,Xeroadss Pvt Ltd
+5,Goldman Sachs
+6,fine tech
+7,Nirvana Insurance
+8,KIDDE-DEUGRA Brandschutzsysteme GmbH
+9,Appzeon
+10,Standard Chartered Bank
+11,Tesco
+12,United Airlines
+13,HCLTech
+14,JPMorganChase
+15,NatWest Group
+16,Appiness Interactive
+17,Atria Institute of Technology
+18,BT Group
+19,NIKE
+20,Moody's
+21,Sage
+22,Avention Technologies Private Limited
+23,Wipro
+24,Digital Visibility Concepts (DVC)
+25,HENSOLDT India LTD
+26,PayPal
+27,Quest Global
+28,ROHDE & SCHWARZ GmbH & Co. KG
+29,Siemens Healthineers
+30,Coducer Technologies Private Limited
+31,Greendzine Technologies
+32,Apple
+33,Kyndryl
+34,Bayer
+35,Q2ebanking
+36,Infosys
+37,Epam Systems
+38,Systemstar Infotech India
+39,Dayananda. R
+40,Seacross Recruitment Services
+41,Zinnov
+42,Codeforce 360
+43,Capgemini
+44,GE VERNOVA
+45,F5
+46,Luxoft
+47,Cloute Technologies Pvt. Ltd
+48,Deloitte
+49,Vaspp Technologies
+50,Oracle
+51,Techila Global Services
+52,EazyTech Software
+53,UST
+54,EchoStar
+55,Micron Technology
+56,Google
+57,NVIDIA
+58,Arrow Electronics
+59,CAST AI
+60,Kimchi
+61,Everbridge
+62,GE HealthCare
+63,Clann Staffing
+64,EY
+65,Pearson
+66,Bread Financial
+67,NetApp
+68,Allegis Group
+69,Workis Solution
+70,Ignites Human Capital
+71,PlanetSpark
+72,Srivango
+73,Deloitte Shared Services India
+74,Centre Data For Public Good
+75,Philips
+76,State Street
+77,Persistent Systems
+78,eBay
+79,NUDES Architectures
+80,GSSTech Group
+81,Varthana
+82,Fujitsu
+83,Thazar Services LLP
+84,LTM Limited
+85,Target
+86,Cargill
+87,TE Connectivity
+88,Prudential Plc
+89,Disney (India) Private Limited
+90,Genpact
+91,Elanco
+92,Celonis
+93,Wipfli India
+94,Datamatics
+95,Ness Digital Engineering
+96,GSN Consulting
+97,BLJ Tech Geeks
+98,SRS Infoway
+99,Aveva
+100,Processautometa Llp
+101,Bajaj Finance
+102,Vsquare Systems
+103,Cirruslabs
+104,Varite
+105,Onzestt Services
+106,Millennium Consulting
+107,Nokia
+108,Infosys BPM
+109,IBM
+110,call 2 connect pvt ltd
+111,HSBC
+112,FedEx
+113,InMobi
+114,Netskope
+115,PriceLabs
+116,Aivar Innovations
+117,Société Générale
+118,Sourcedear
+119,Weekday
+120,Smytten
+121,Sécheron Hasler Group
+122,Jacobs
+123,10decoders
+124,MUFG
+125,Navan
+126,World Resources Institute
+127,Dualmindz
+128,Deutsche Bank
+129,Medidata Solutions
+130,ICC Staffing Services
+131,Amazon.com
+132,Levi Strauss
+133,Sigma Allied Services
+134,Gokaldas Exports
+135,AtkinsRéalis
+136,GlobalFoundries
+137,Novo
+138,DRG Analytics & Insights Private Limited
+139,Arctic Wolf Networks
+140,Twin Health
+141,Workplace Options
+142,Coupang
+143,Haleon
+144,Coupang Internal
+145,Sprinklr
+146,JLL
+147,Mobility Global
+148,Fidelity International
+149,EXL Service
+150,"CAI (Computer Aid, Inc.)"
+151,American Express
+152,Visa
+153,Rubrik
+154,JB Poindexter (India) Private Limited
+155,Thyrocare
+156,Synopsys
+157,Atyeti
+158,CIEL HR
+159,Kantar
+160,Hitachi Energy
+161,Applied Materials
+162,JioMart B2B (Reliance Cash & Carry Limited) [formerly METRO Cash & Carry India]
+163,TAC Security
+164,Accenture
+165,Microland
+166,Beckman Coulter Life Sciences
+167,Orogoo Services INC
+168,TueSpot Solutions
+169,Intel Corporation
+170,Solventum
+171,Alcon
+172,Forterro
+173,Palo Alto Networks
+174,Maven Tech Services Hyderabad
+175,Sunfire Technologies
+176,Nagarro
+177,Simreka
+178,Intel
+179,Synechron
+180,Optimum Solutions
+181,Kpmg Delivery Network
+182,Amantya Technologies
+183,Motherson Technology Services Limited
+184,Bootlabs
+185,Qualcomm
+186,Hexaware Technologies
+187,Kasmo Cloud Solutions
+188,Benovymed Healthcare
+189,NTT DATA
+190,LiveWire Coimbatore - Hope College | Sundarapuram
+191,MongoDB
+192,Kaplan
+193,Tarento Technologies Pvt. Ltd.
+194,Hire Sphere
+195,Revivzglobal
+196,Litmus7 System Consulting
+197,FCT
+198,Magna International
+199,Ace Recruit
+200,Navanaami Projects
+201,Motorola Solutions
+202,Omron Automation
+203,Sathya Talent Solutions
+204,Tiger Analytics
+205,Mantra Digital
+206,Check Point Software Technologies
+207,Lumen
+208,Version 1
+209,AMETEK
+210,MillerKnoll
+211,Rockwell Automation
+212,West Pharmaceutical Services
+213,Deltek
+214,Millennium Management
+215,Haparz
+216,SentinelOne
+217,Alteryx
+218,Chevron
+219,Sankhyana Consultancy Services
+220,Alegeus
+221,PwC Acceleration Center India
+222,Sutherland
+223,Augusta Infotech
+224,Accion Labs
+225,ToppersEdge.com India
+226,Machfox Hydraulics And Lubrication Systems
+227,Advance Career Solutions
+228,Medi Assist
+229,Evolvea Consultancy Kolar
+230,LTM
+231,Netsmart Technologies
+232,Glocal Manpower
+233,Visa Consolidated Support Services India
+234,Nexa Core
+235,EPAM Systems
+236,Ripplehire
+237,Airwallex
+238,RSM
+239,IG Group
+240,Siemens
+241,S&P Global Market Intelligence
+242,Bct Consulting
+243,LatentView
+244,Iflowtech Solutions
+245,Symphoni Hr
+246,Mphasis
+247,Happiest Minds Technologies
+248,Acesoft Labs
+249,Eloelo
+250,Rzr
+251,MUFG Bank
+252,Iqvia Biotech
+253,Erayaa Builders & Developer
+254,Renus Tech
+255,BMW Techworks India
+256,Amakshar Technology
+257,Birlasoft
+258,PALIATH INTERIORS PVT LTD
+259,Credvest India Pvt Ltd
+260,Brimbus Production Pvt Ltd
+261,ASAPP
+262,Infineon Technologies
+263,Ivoria Design Studio
+264,DXC Technology
+265,tvasta project management consultants
+266,Dezy
+267,APEE Infratech India Pvt Ltd ( Formerly AP Electricals and Engineers )
+268,Anarock Property Consultants
+269,Teradyne
+270,Sigmoid
+271,Meraki Labs
+272,Volvo Group
+273,Aptiv
+274,ExxonMobil
+275,Flexilogins
+276,EPIROC
+277,Talent Corner Hr Services
+278,CGI
+279,Taal Tech India
+280,Tata Consulting Engineers
+281,R1 RCM
+282,Hitachi Digital Services
+283,Rren Consultants And Contractors
+284,BrandMuscle
+285,Tata Projects
+286,Search Advisers Services Guj
+287,Utilitaas Valueplus Pvt Ltd
+288,AmpUltravolt  Engineers Pvt ltd 
+289,Mars Telecom Systems
+290,Deluxe Media
+291,Tredence
+292,Team Konsult
+293,Tata Elxsi
+294,Cushman & Wakefield
+295,MIPL Global
+296,Panigrahana Weddings
+297,Ridhi Vivanta
+298,Bosch
+299,Buildx Interior Products Private Limited
+300,FIlmbaker
+301,VEN CONSULTING INDIA PVT LTD
+302,Rippling
+303,Honeywell
+304,Frelancer
+305,Regional Rehabilitation Centre - Bangalore Baptist Hospital
+306,Ntech IT Solutions Private Limited
+307,E3 Mobility Pvt Ltd
+308,Morgan Stanley
+309,Chubb Fire & Security
+310,Advitiix Technovate Pvt Ltd
+311,S M Engineering Solutions
+312,Centre for Developmental Education
+313,Antique Network Solutions Pvt.Ltd
+314,Vanshika's Nature's Harmony
+315,HAPBCO CONSTRUCTIONS
+316,THINK ADVERTIZING MEDIA
+317,Amberstone Properties
+318,Mahindra & Mahindra Ltd
+319,"Er. PERUMAL MANIMEKALAI MATRIC SCHOOL, KONERIPALLI, HOSUR"
+320,PadelPark India
+321,FuGenEd(An Incubation Center) 
+322,Sagacious Infosystems Pvt Ltd
+323,Golden Opportunities
+324,People Impact
+325,Zepto
+326,Vertvista
+327,Caterpillar Inc
+328,Burgeon It Services
+329,Jyothi Electricals
+330,RSM's India Global Capability Center
+331,Raise
+332,Milltec Machinery
+333,Qualitest
+334,Iitjobs Inc.
+335,Estuate Software
+336,Okta
+337,Primus Global Technologies
+338,Alankit
+339,Absika Solutions
+340,Metaphor Infotech Mumbai
+341,Eilglobal It Solutions And Services
